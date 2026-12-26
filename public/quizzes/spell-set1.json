@@ -1,0 +1,187 @@
+[
+  {
+    "id": "spell-001",
+    "type": "spell",
+    "prompt": "Spell (to speak) — eu — present",
+    "answer": "falo"
+  },
+  {
+    "id": "spell-002",
+    "type": "spell",
+    "prompt": "Spell (to eat) — tu — present",
+    "answer": "comes"
+  },
+  {
+    "id": "spell-003",
+    "type": "spell",
+    "prompt": "Spell (to live) — você — present",
+    "answer": "vive"
+  },
+  {
+    "id": "spell-004",
+    "type": "spell",
+    "prompt": "Spell (to go) — nós — present",
+    "answer": "vamos"
+  },
+  {
+    "id": "spell-005",
+    "type": "spell",
+    "prompt": "Spell (to work) — vocês — present",
+    "answer": "trabalham"
+  },
+
+  {
+    "id": "spell-006",
+    "type": "spell",
+    "prompt": "Spell (to see) — eu — past",
+    "answer": "vi"
+  },
+  {
+    "id": "spell-007",
+    "type": "spell",
+    "prompt": "Spell (to buy) — tu — past",
+    "answer": "compraste"
+  },
+  {
+    "id": "spell-008",
+    "type": "spell",
+    "prompt": "Spell (to learn) — você — past",
+    "answer": "aprendeu"
+  },
+  {
+    "id": "spell-009",
+    "type": "spell",
+    "prompt": "Spell (to leave) — nós — past",
+    "answer": "saímos"
+  },
+  {
+    "id": "spell-010",
+    "type": "spell",
+    "prompt": "Spell (to arrive) — vocês — past",
+    "answer": "chegaram"
+  },
+
+  {
+    "id": "spell-011",
+    "type": "spell",
+    "prompt": "Spell (to do) — eu — future",
+    "answer": "farei"
+  },
+  {
+    "id": "spell-012",
+    "type": "spell",
+    "prompt": "Spell (to study) — tu — future",
+    "answer": "estudarás"
+  },
+  {
+    "id": "spell-013",
+    "type": "spell",
+    "prompt": "Spell (to say) — você — future",
+    "answer": "dirá"
+  },
+  {
+    "id": "spell-014",
+    "type": "spell",
+    "prompt": "Spell (to travel) — nós — future",
+    "answer": "viajaremos"
+  },
+  {
+    "id": "spell-015",
+    "type": "spell",
+    "prompt": "Spell (to help) — vocês — future",
+    "answer": "ajudarão"
+  },
+
+  {
+    "id": "spell-016",
+    "type": "spell",
+    "prompt": "Spell (to like) — eu — present",
+    "answer": "gosto"
+  },
+  {
+    "id": "spell-017",
+    "type": "spell",
+    "prompt": "Spell (to drink) — tu — present",
+    "answer": "bebes"
+  },
+  {
+    "id": "spell-018",
+    "type": "spell",
+    "prompt": "Spell (to write) — você — present",
+    "answer": "escreve"
+  },
+  {
+    "id": "spell-019",
+    "type": "spell",
+    "prompt": "Spell (to read) — nós — present",
+    "answer": "lemos"
+  },
+  {
+    "id": "spell-020",
+    "type": "spell",
+    "prompt": "Spell (to open) — vocês — present",
+    "answer": "abrem"
+  },
+
+  {
+    "id": "spell-021",
+    "type": "spell",
+    "prompt": "Spell (to run) — eu — past",
+    "answer": "corri"
+  },
+  {
+    "id": "spell-022",
+    "type": "spell",
+    "prompt": "Spell (to lose) — tu — past",
+    "answer": "perdeste"
+  },
+  {
+    "id": "spell-023",
+    "type": "spell",
+    "prompt": "Spell (to win) — você — past",
+    "answer": "ganhou"
+  },
+  {
+    "id": "spell-024",
+    "type": "spell",
+    "prompt": "Spell (to bring) — nós — past",
+    "answer": "trouxemos"
+  },
+  {
+    "id": "spell-025",
+    "type": "spell",
+    "prompt": "Spell (to sell) — vocês — past",
+    "answer": "venderam"
+  },
+
+  {
+    "id": "spell-026",
+    "type": "spell",
+    "prompt": "Spell (to be) — eu — future",
+    "answer": "serei"
+  },
+  {
+    "id": "spell-027",
+    "type": "spell",
+    "prompt": "Spell (to have) — tu — future",
+    "answer": "terás"
+  },
+  {
+    "id": "spell-028",
+    "type": "spell",
+    "prompt": "Spell (to make) — você — future",
+    "answer": "fará"
+  },
+  {
+    "id": "spell-029",
+    "type": "spell",
+    "prompt": "Spell (to know) — nós — future",
+    "answer": "saberemos"
+  },
+  {
+    "id": "spell-030",
+    "type": "spell",
+    "prompt": "Spell (to come) — vocês — future",
+    "answer": "virão"
+  }
+]

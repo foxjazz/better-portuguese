@@ -1,0 +1,102 @@
+[
+  {
+    "id": "ip1-1",
+    "en": "I paid for that.",
+    "beforeBlank": "Eu ",
+    "afterBlank": " por isso.",
+    "correctVerb": "paguei",
+    "infinitive": "pagar",
+    "tense": "past",
+    "fullPt": "Eu paguei por isso."
+  },
+  {
+    "id": "ip1-2",
+    "en": "Do you want to pay?",
+    "beforeBlank": "Tu ",
+    "afterBlank": " pagar?",
+    "correctVerb": "queres",
+    "infinitive": "querer",
+    "tense": "present",
+    "fullPt": "Tu queres pagar?"
+  },
+  {
+    "id": "ip1-3",
+    "en": "I already finished dinner.",
+    "beforeBlank": "Eu já ",
+    "afterBlank": " o jantar.",
+    "correctVerb": "acabei",
+    "infinitive": "acabar",
+    "tense": "past",
+    "fullPt": "Eu já acabei o jantar."
+  },
+  {
+    "id": "ip1-4",
+    "en": "Put the package over the gate.",
+    "beforeBlank": "",
+    "afterBlank": " a encomenda por cima do portão.",
+    "correctVerb": "Põe",
+    "infinitive": "pôr",
+    "tense": "command (tu)",
+    "fullPt": "Põe a encomenda por cima do portão."
+  },
+  {
+    "id": "ip1-5",
+    "en": "I put the package there.",
+    "beforeBlank": "Eu ",
+    "afterBlank": " a encomenda lá.",
+    "correctVerb": "pus",
+    "infinitive": "pôr",
+    "tense": "past",
+    "fullPt": "Eu pus a encomenda lá."
+  },
+  {
+    "id": "ip1-6",
+    "en": "I left the keys on the table.",
+    "beforeBlank": "Eu ",
+    "afterBlank": " as chaves na mesa.",
+    "correctVerb": "deixei",
+    "infinitive": "deixar",
+    "tense": "past",
+    "fullPt": "Eu deixei as chaves na mesa."
+  },
+  {
+    "id": "ip1-7",
+    "en": "Can you open the door?",
+    "beforeBlank": "Tu ",
+    "afterBlank": " abrir a porta?",
+    "correctVerb": "podes",
+    "infinitive": "poder",
+    "tense": "present",
+    "fullPt": "Tu podes abrir a porta?"
+  },
+  {
+    "id": "ip1-8",
+    "en": "We already ate lunch.",
+    "beforeBlank": "Nós já ",
+    "afterBlank": " o almoço.",
+    "correctVerb": "comemos",
+    "infinitive": "comer",
+    "tense": "past",
+    "fullPt": "Nós já comemos o almoço."
+  },
+  {
+    "id": "ip1-9",
+    "en": "I brought the bags inside.",
+    "beforeBlank": "Eu ",
+    "afterBlank": " os sacos para dentro.",
+    "correctVerb": "trouxe",
+    "infinitive": "trazer",
+    "tense": "past",
+    "fullPt": "Eu trouxe os sacos para dentro."
+  },
+  {
+    "id": "ip1-10",
+    "en": "Close the window, please.",
+    "beforeBlank": "",
+    "afterBlank": " a janela, por favor.",
+    "correctVerb": "Fecha",
+    "infinitive": "fechar",
+    "tense": "command (tu)",
+    "fullPt": "Fecha a janela, por favor."
+  }
+]

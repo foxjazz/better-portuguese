@@ -1,0 +1,186 @@
+{
+  "id": "pt-a2-match-set-02",
+  "title": "Match Verbs – Mixed Tenses & Pronouns (Set 2)",
+  "questions": [
+    {
+      "id": "match-02-01",
+      "type": "match",
+      "prompt": "Match the Portuguese verbs to their English meaning",
+      "left": [
+        { "id": "l1", "text": "eu trabalho" },
+        { "id": "l2", "text": "tu moras" },
+        { "id": "l3", "text": "você aprende" },
+        { "id": "l4", "text": "nós viajamos" }
+      ],
+      "right": [
+        { "id": "r1", "text": "I work" },
+        { "id": "r2", "text": "you live" },
+        { "id": "r3", "text": "you learn" },
+        { "id": "r4", "text": "we travel" }
+      ],
+      "correctPairs": { "l1": "r1", "l2": "r2", "l3": "r3", "l4": "r4" }
+    },
+    {
+      "id": "match-02-02",
+      "type": "match",
+      "prompt": "Match the Portuguese verbs to their English meaning",
+      "left": [
+        { "id": "l5", "text": "vocês estudam" },
+        { "id": "l6", "text": "eu leio" },
+        { "id": "l7", "text": "nós escrevemos" },
+        { "id": "l8", "text": "tu corres" }
+      ],
+      "right": [
+        { "id": "r5", "text": "you all study" },
+        { "id": "r6", "text": "I read" },
+        { "id": "r7", "text": "we write" },
+        { "id": "r8", "text": "you run" }
+      ],
+      "correctPairs": { "l5": "r5", "l6": "r6", "l7": "r7", "l8": "r8" }
+    },
+    {
+      "id": "match-02-03",
+      "type": "match",
+      "prompt": "Match the Portuguese verbs to their English meaning",
+      "left": [
+        { "id": "l9", "text": "eu comprei" },
+        { "id": "l10", "text": "tu vendeste" },
+        { "id": "l11", "text": "você pagou" },
+        { "id": "l12", "text": "nós escolhemos" }
+      ],
+      "right": [
+        { "id": "r9", "text": "I bought" },
+        { "id": "r10", "text": "you sold" },
+        { "id": "r11", "text": "you paid" },
+        { "id": "r12", "text": "we chose" }
+      ],
+      "correctPairs": { "l9": "r9", "l10": "r10", "l11": "r11", "l12": "r12" }
+    },
+    {
+      "id": "match-02-04",
+      "type": "match",
+      "prompt": "Match the Portuguese verbs to their English meaning",
+      "left": [
+        { "id": "l13", "text": "eu vou sair" },
+        { "id": "l14", "text": "tu vais chegar" },
+        { "id": "l15", "text": "você vai ligar" },
+        { "id": "l16", "text": "nós vamos esperar" }
+      ],
+      "right": [
+        { "id": "r13", "text": "I am going to leave" },
+        { "id": "r14", "text": "you are going to arrive" },
+        { "id": "r15", "text": "you are going to call" },
+        { "id": "r16", "text": "we are going to wait" }
+      ],
+      "correctPairs": { "l13": "r13", "l14": "r14", "l15": "r15", "l16": "r16" }
+    },
+    {
+      "id": "match-02-05",
+      "type": "match",
+      "prompt": "Match the Portuguese verbs to their English meaning",
+      "left": [
+        { "id": "l17", "text": "vocês chegaram" },
+        { "id": "l18", "text": "eu dormi" },
+        { "id": "l19", "text": "nós vimos" },
+        { "id": "l20", "text": "tu bebeste" }
+      ],
+      "right": [
+        { "id": "r17", "text": "you all arrived" },
+        { "id": "r18", "text": "I slept" },
+        { "id": "r19", "text": "we saw" },
+        { "id": "r20", "text": "you drank" }
+      ],
+      "correctPairs": { "l17": "r17", "l18": "r18", "l19": "r19", "l20": "r20" }
+    },
+    {
+      "id": "match-02-06",
+      "type": "match",
+      "prompt": "Match the Portuguese verbs to their English meaning",
+      "left": [
+        { "id": "l21", "text": "eu posso" },
+        { "id": "l22", "text": "tu queres" },
+        { "id": "l23", "text": "você precisa" },
+        { "id": "l24", "text": "nós devemos" }
+      ],
+      "right": [
+        { "id": "r21", "text": "I can" },
+        { "id": "r22", "text": "you want" },
+        { "id": "r23", "text": "you need" },
+        { "id": "r24", "text": "we must" }
+      ],
+      "correctPairs": { "l21": "r21", "l22": "r22", "l23": "r23", "l24": "r24" }
+    },
+    {
+      "id": "match-02-07",
+      "type": "match",
+      "prompt": "Match the Portuguese verbs to their English meaning",
+      "left": [
+        { "id": "l25", "text": "eu estive" },
+        { "id": "l26", "text": "tu foste" },
+        { "id": "l27", "text": "você ficou" },
+        { "id": "l28", "text": "nós éramos" }
+      ],
+      "right": [
+        { "id": "r25", "text": "I was (temporary)" },
+        { "id": "r26", "text": "you went" },
+        { "id": "r27", "text": "you stayed" },
+        { "id": "r28", "text": "we were" }
+      ],
+      "correctPairs": { "l25": "r25", "l26": "r26", "l27": "r27", "l28": "r28" }
+    },
+    {
+      "id": "match-02-08",
+      "type": "match",
+      "prompt": "Match the Portuguese verbs to their English meaning",
+      "left": [
+        { "id": "l29", "text": "eu gosto" },
+        { "id": "l30", "text": "tu sabes" },
+        { "id": "l31", "text": "você pensa" },
+        { "id": "l32", "text": "nós esperamos" }
+      ],
+      "right": [
+        { "id": "r29", "text": "I like" },
+        { "id": "r30", "text": "you know" },
+        { "id": "r31", "text": "you think" },
+        { "id": "r32", "text": "we hope / wait" }
+      ],
+      "correctPairs": { "l29": "r29", "l30": "r30", "l31": "r31", "l32": "r32" }
+    },
+    {
+      "id": "match-02-09",
+      "type": "match",
+      "prompt": "Match the Portuguese verbs to their English meaning",
+      "left": [
+        { "id": "l33", "text": "eu trago" },
+        { "id": "l34", "text": "tu dizes" },
+        { "id": "l35", "text": "vocês fazem" },
+        { "id": "l36", "text": "nós conhecemos" }
+      ],
+      "right": [
+        { "id": "r33", "text": "I bring" },
+        { "id": "r34", "text": "you say" },
+        { "id": "r35", "text": "you all do" },
+        { "id": "r36", "text": "we know" }
+      ],
+      "correctPairs": { "l33": "r33", "l34": "r34", "l35": "r35", "l36": "r36" }
+    },
+    {
+      "id": "match-02-10",
+      "type": "match",
+      "prompt": "Match the Portuguese verbs to their English meaning",
+      "left": [
+        { "id": "l37", "text": "eu vi" },
+        { "id": "l38", "text": "tu ouviste" },
+        { "id": "l39", "text": "vocês falaram" },
+        { "id": "l40", "text": "nós aprendemos" }
+      ],
+      "right": [
+        { "id": "r37", "text": "I saw" },
+        { "id": "r38", "text": "you heard" },
+        { "id": "r39", "text": "you all spoke" },
+        { "id": "r40", "text": "we learned" }
+      ],
+      "correctPairs": { "l37": "r37", "l38": "r38", "l39": "r39", "l40": "r40" }
+    }
+  ]
+}

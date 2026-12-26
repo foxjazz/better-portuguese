@@ -1,0 +1,187 @@
+[
+  {
+    "id": "spell-211",
+    "type": "spell",
+    "prompt": "Spell (to arrive) — eu — present",
+    "answer": "chego"
+  },
+  {
+    "id": "spell-212",
+    "type": "spell",
+    "prompt": "Spell (to wait) — tu — present",
+    "answer": "esperas"
+  },
+  {
+    "id": "spell-213",
+    "type": "spell",
+    "prompt": "Spell (to decide) — você — present",
+    "answer": "decide"
+  },
+  {
+    "id": "spell-214",
+    "type": "spell",
+    "prompt": "Spell (to prepare) — nós — present",
+    "answer": "preparamos"
+  },
+  {
+    "id": "spell-215",
+    "type": "spell",
+    "prompt": "Spell (to follow) — vocês — present",
+    "answer": "seguem"
+  },
+
+  {
+    "id": "spell-216",
+    "type": "spell",
+    "prompt": "Spell (to leave) — eu — past",
+    "answer": "saí"
+  },
+  {
+    "id": "spell-217",
+    "type": "spell",
+    "prompt": "Spell (to open) — tu — past",
+    "answer": "abriste"
+  },
+  {
+    "id": "spell-218",
+    "type": "spell",
+    "prompt": "Spell (to close) — você — past",
+    "answer": "fechou"
+  },
+  {
+    "id": "spell-219",
+    "type": "spell",
+    "prompt": "Spell (to start) — nós — past",
+    "answer": "começámos"
+  },
+  {
+    "id": "spell-220",
+    "type": "spell",
+    "prompt": "Spell (to stop) — vocês — past",
+    "answer": "pararam"
+  },
+
+  {
+    "id": "spell-221",
+    "type": "spell",
+    "prompt": "Spell (to understand) — eu — future",
+    "answer": "entenderei"
+  },
+  {
+    "id": "spell-222",
+    "type": "spell",
+    "prompt": "Spell (to choose) — tu — future",
+    "answer": "escolherás"
+  },
+  {
+    "id": "spell-223",
+    "type": "spell",
+    "prompt": "Spell (to change) — você — future",
+    "answer": "mudará"
+  },
+  {
+    "id": "spell-224",
+    "type": "spell",
+    "prompt": "Spell (to organize) — nós — future",
+    "answer": "organizaremos"
+  },
+  {
+    "id": "spell-225",
+    "type": "spell",
+    "prompt": "Spell (to improve) — vocês — future",
+    "answer": "melhorarão"
+  },
+
+  {
+    "id": "spell-226",
+    "type": "spell",
+    "prompt": "Spell (to search) — eu — present",
+    "answer": "procuro"
+  },
+  {
+    "id": "spell-227",
+    "type": "spell",
+    "prompt": "Spell (to accept) — tu — present",
+    "answer": "aceitas"
+  },
+  {
+    "id": "spell-228",
+    "type": "spell",
+    "prompt": "Spell (to refuse) — você — present",
+    "answer": "recusa"
+  },
+  {
+    "id": "spell-229",
+    "type": "spell",
+    "prompt": "Spell (to share) — nós — present",
+    "answer": "partilhamos"
+  },
+  {
+    "id": "spell-230",
+    "type": "spell",
+    "prompt": "Spell (to protect) — vocês — present",
+    "answer": "protegem"
+  },
+
+  {
+    "id": "spell-231",
+    "type": "spell",
+    "prompt": "Spell (to receive) — eu — past",
+    "answer": "recebi"
+  },
+  {
+    "id": "spell-232",
+    "type": "spell",
+    "prompt": "Spell (to send) — tu — past",
+    "answer": "enviaste"
+  },
+  {
+    "id": "spell-233",
+    "type": "spell",
+    "prompt": "Spell (to invite) — você — past",
+    "answer": "convidou"
+  },
+  {
+    "id": "spell-234",
+    "type": "spell",
+    "prompt": "Spell (to travel) — nós — past",
+    "answer": "viajámos"
+  },
+  {
+    "id": "spell-235",
+    "type": "spell",
+    "prompt": "Spell (to return) — vocês — past",
+    "answer": "voltaram"
+  },
+
+  {
+    "id": "spell-236",
+    "type": "spell",
+    "prompt": "Spell (to help) — eu — future",
+    "answer": "ajudarei"
+  },
+  {
+    "id": "spell-237",
+    "type": "spell",
+    "prompt": "Spell (to learn) — tu — future",
+    "answer": "aprenderás"
+  },
+  {
+    "id": "spell-238",
+    "type": "spell",
+    "prompt": "Spell (to discover) — você — future",
+    "answer": "descobrirá"
+  },
+  {
+    "id": "spell-239",
+    "type": "spell",
+    "prompt": "Spell (to grow) — nós — future",
+    "answer": "cresceremos"
+  },
+  {
+    "id": "spell-240",
+    "type": "spell",
+    "prompt": "Spell (to succeed) — vocês — future",
+    "answer": "terão sucesso"
+  }
+]

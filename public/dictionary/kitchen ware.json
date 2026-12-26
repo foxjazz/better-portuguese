@@ -1,0 +1,22 @@
+[ 
+{ "pt": "faca", "en": "knife", "example": "Be careful when using a sharp knife.", "category": "kitchen ware", "sub-category": "cutlery" },
+{ "pt": "garfo", "en": "fork", "example": "Use a fork to eat your salad.", "category": "kitchen ware", "sub-category": "cutlery" },
+{ "pt": "colher", "en": "spoon", "example": "I need a spoon to eat my soup.", "category": "kitchen ware", "sub-category": "cutlery" },
+{ "pt": "prato", "en": "plate", "example": "Place the food on a clean plate.", "category": "kitchen ware", "sub-category": "dinnerware" },
+{ "pt": "tigela", "en": "bowl", "example": "She served the cereal in a bowl.", "category": "kitchen ware", "sub-category": "dinnerware" },
+{ "pt": "copo", "en": "glass", "example": "He drank a glass of water.", "category": "kitchen ware", "sub-category": "drinkware" },
+{ "pt": "caneca", "en": "mug", "example": "I enjoy drinking coffee from my favorite mug.", "category": "kitchen ware", "sub-category": "drinkware" },
+{ "pt": "panela", "en": "pot", "example": "The soup is cooking in the pot.", "category": "kitchen ware", "sub-category": "cookware" },
+{ "pt": "garrafa","en":"bottle","example":"She filled the bottle with water.","category":"kitchen ware","sub-category":"drinkware"},
+{ "pt": "frigideira", "en": "pan",  "example":  "She fried the eggs in a non-stick pan.",  "category":  "kitchen ware",  "sub-category":  "cookware"  },
+{ "pt": "tábua de cortar", "en": "cutting board", "example": "Use a cutting board to chop vegetables.", "category": "kitchen ware", "sub-category": "cookware" },
+{ "pt": "liquidificador", "en": "blender", "example": "I made a smoothie using the blender.", "category": "kitchen ware", "sub-category": "appliances" },
+{ "pt": "forno", "en": "oven", "example": "The cake is baking in the oven.", "category": "kitchen ware", "sub-category": "appliances" },
+{ "pt": "micro-ondas", "en": "microwave", "example": "I heated my lunch in the microwave.", "category": "kitchen ware", "sub-category": "appliances" },
+{ "pt": "geladeira", "en": "refrigerator", "example": "Keep perishable food in the refrigerator.", "category": "kitchen ware", "sub-category": "appliances" },
+{ "pt": "máquina de lavar louça",  "en":  "dishwasher",  "example":  "The dishwasher saves time on cleaning dishes.",  "category":  "kitchen ware",  "sub-category":  "appliances"  },
+{ "pt": "espátula", "en": "spatula", "example": "Use a spatula to flip the pancakes.", "category": "kitchen ware", "sub-category": "utensils" },
+{ "pt": "concha", "en": "ladle", "example": "Serve the soup with a ladle.", "category": "kitchen ware", "sub-category": "utensils" },
+{ "pt": "batedor", "en": "whisk", "example": "Whisk the eggs until they are fluffy.", "category": "kitchen ware", "sub-category": "utensils" },
+{ "pt": "ralador", "en": "grater", "example": "Grate the cheese using a fine grater.", "category": "kitchen ware", "sub-category": "utensils" }
+]

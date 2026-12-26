@@ -1,0 +1,187 @@
+[
+  {
+    "id": "spell-151",
+    "type": "spell",
+    "prompt": "Spell (to see) — eu — present",
+    "answer": "vejo"
+  },
+  {
+    "id": "spell-152",
+    "type": "spell",
+    "prompt": "Spell (to bring) — tu — present",
+    "answer": "trazes"
+  },
+  {
+    "id": "spell-153",
+    "type": "spell",
+    "prompt": "Spell (to choose) — você — present",
+    "answer": "escolhe"
+  },
+  {
+    "id": "spell-154",
+    "type": "spell",
+    "prompt": "Spell (to decide) — nós — present",
+    "answer": "decidimos"
+  },
+  {
+    "id": "spell-155",
+    "type": "spell",
+    "prompt": "Spell (to answer) — vocês — present",
+    "answer": "respondem"
+  },
+
+  {
+    "id": "spell-156",
+    "type": "spell",
+    "prompt": "Spell (to give) — eu — past",
+    "answer": "dei"
+  },
+  {
+    "id": "spell-157",
+    "type": "spell",
+    "prompt": "Spell (to take) — tu — past",
+    "answer": "tomaste"
+  },
+  {
+    "id": "spell-158",
+    "type": "spell",
+    "prompt": "Spell (to find) — você — past",
+    "answer": "achou"
+  },
+  {
+    "id": "spell-159",
+    "type": "spell",
+    "prompt": "Spell (to arrive) — nós — past",
+    "answer": "chegámos"
+  },
+  {
+    "id": "spell-160",
+    "type": "spell",
+    "prompt": "Spell (to leave) — vocês — past",
+    "answer": "saíram"
+  },
+
+  {
+    "id": "spell-161",
+    "type": "spell",
+    "prompt": "Spell (to do) — eu — future",
+    "answer": "farei"
+  },
+  {
+    "id": "spell-162",
+    "type": "spell",
+    "prompt": "Spell (to say) — tu — future",
+    "answer": "dirás"
+  },
+  {
+    "id": "spell-163",
+    "type": "spell",
+    "prompt": "Spell (to see) — você — future",
+    "answer": "verá"
+  },
+  {
+    "id": "spell-164",
+    "type": "spell",
+    "prompt": "Spell (to come) — nós — future",
+    "answer": "viremos"
+  },
+  {
+    "id": "spell-165",
+    "type": "spell",
+    "prompt": "Spell (to have) — vocês — future",
+    "answer": "terão"
+  },
+
+  {
+    "id": "spell-166",
+    "type": "spell",
+    "prompt": "Spell (to live) — eu — present",
+    "answer": "vivo"
+  },
+  {
+    "id": "spell-167",
+    "type": "spell",
+    "prompt": "Spell (to work) — tu — present",
+    "answer": "trabalhas"
+  },
+  {
+    "id": "spell-168",
+    "type": "spell",
+    "prompt": "Spell (to study) — você — present",
+    "answer": "estuda"
+  },
+  {
+    "id": "spell-169",
+    "type": "spell",
+    "prompt": "Spell (to practice) — nós — present",
+    "answer": "praticamos"
+  },
+  {
+    "id": "spell-170",
+    "type": "spell",
+    "prompt": "Spell (to help) — vocês — present",
+    "answer": "ajudam"
+  },
+
+  {
+    "id": "spell-171",
+    "type": "spell",
+    "prompt": "Spell (to buy) — eu — past",
+    "answer": "comprei"
+  },
+  {
+    "id": "spell-172",
+    "type": "spell",
+    "prompt": "Spell (to sell) — tu — past",
+    "answer": "vendeste"
+  },
+  {
+    "id": "spell-173",
+    "type": "spell",
+    "prompt": "Spell (to pay) — você — past",
+    "answer": "pagou"
+  },
+  {
+    "id": "spell-174",
+    "type": "spell",
+    "prompt": "Spell (to save) — nós — past",
+    "answer": "poupámos"
+  },
+  {
+    "id": "spell-175",
+    "type": "spell",
+    "prompt": "Spell (to spend) — vocês — past",
+    "answer": "gastaram"
+  },
+
+  {
+    "id": "spell-176",
+    "type": "spell",
+    "prompt": "Spell (to learn) — eu — future",
+    "answer": "aprenderei"
+  },
+  {
+    "id": "spell-177",
+    "type": "spell",
+    "prompt": "Spell (to change) — tu — future",
+    "answer": "mudarás"
+  },
+  {
+    "id": "spell-178",
+    "type": "spell",
+    "prompt": "Spell (to continue) — você — future",
+    "answer": "continuará"
+  },
+  {
+    "id": "spell-179",
+    "type": "spell",
+    "prompt": "Spell (to win) — nós — future",
+    "answer": "venceremos"
+  },
+  {
+    "id": "spell-180",
+    "type": "spell",
+    "prompt": "Spell (to travel) — vocês — future",
+    "answer": "viajarão"
+  }
+]

@@ -1,0 +1,59 @@
+[
+  {
+    "trees_and_plants": [
+      { "pt": "árvore", "en": "tree", "example": "The tall tree provides shade.", "category": "plants", "sub-category": "trees" },
+      { "pt": "planta", "en": "plant", "example": "Water the plant every day.", "category": "plants", "sub-category": "plants" },
+      { "pt": "flor", "en": "flower", "example": "The flower smells beautiful.", "category": "plants", "sub-category": "flowers" },
+      { "pt": "relva", "en": "grass", "example": "Green grass covers the field.", "category": "plants", "sub-category": "plants" },
+      { "pt": "erva", "en": "herb", "example": "Herb seasoning improves taste.", "category": "plants", "sub-category": "herbs" },
+      { "pt": "arbusto", "en": "bush / shrub", "example": "The bush grows in the garden.", "category": "plants", "sub-category": "plants" },
+      { "pt": "carvalho", "en": "oak", "example": "The oak tree is sturdy.", "category": "plants", "sub-category": "trees" },
+      { "pt": "pinheiro", "en": "pine tree", "example": "Pine trees grow in forests.", "category": "plants", "sub-category": "trees" },
+      { "pt": "oliveira", "en": "olive tree", "example": "The olive tree produces fruit.", "category": "plants", "sub-category": "trees" },
+      { "pt": "laranjeira", "en": "orange tree", "example": "The orange tree blooms in spring.", "category": "plants", "sub-category": "trees" },
+      { "pt": "limoeiro", "en": "lemon tree", "example": "The lemon tree has yellow fruits.", "category": "plants", "sub-category": "trees" },
+      { "pt": "macieira", "en": "apple tree", "example": "The apple tree grows apples.", "category": "plants", "sub-category": "trees" },
+      { "pt": "pereira", "en": "pear tree", "example": "The pear tree bears fruit.", "category": "plants", "sub-category": "trees" },
+      { "pt": "figueira", "en": "fig tree", "example": "The fig tree thrives in warm climates.", "category": "plants", "sub-category": "trees" },
+      { "pt": "videira", "en": "grapevine", "example": "The grapevine produces wine grapes.", "category": "plants", "sub-category": "plants" },
+      { "pt": "roseira", "en": "rose bush", "example": "The rose bush has beautiful flowers.", "category": "plants", "sub-category": "flowers" },
+      { "pt": "hortelã", "en": "mint", "example": "Mint leaves flavor tea.", "category": "plants", "sub-category": "herbs" },
+      { "pt": "manjericão", "en": "basil", "example": "Basil adds flavor to pasta.", "category": "plants", "sub-category": "herbs" },
+      { "pt": "alecrim", "en": "rosemary", "example": "Rosemary enhances the meat dish.", "category": "plants", "sub-category": "herbs" },
+      { "pt": "tomilho", "en": "thyme", "example": "Thyme is a fragrant herb.", "category": "plants", "sub-category": "herbs" },
+      { "pt": "coentros", "en": "coriander / cilantro", "example": "Cilantro garnishes the soup.", "category": "plants", "sub-category": "herbs" },
+      { "pt": "alface", "en": "lettuce", "example": "Lettuce is fresh and crispy.", "category": "plants", "sub-category": "plants" },
+      { "pt": "tomateiro", "en": "tomato plant", "example": "The tomato plant grows vegetables.", "category": "plants", "sub-category": "plants" },
+      { "pt": "pepino", "en": "cucumber", "example": "Cucumber is cool and refreshing.", "category": "plants", "sub-category": "plants" },
+      { "pt": "cenoura", "en": "carrot", "example": "The carrot is orange and crunchy.", "category": "plants", "sub-category": "plants" }
+    ]
+  },
+  {
+    "tools": [
+      { "pt": "ferramenta", "en": "tool", "example": "A tool helps with the job.", "category": "tools", "sub-category": "tools" },
+      { "pt": "pá", "en": "shovel", "example": "Use the shovel to dig.", "category": "tools", "sub-category": "tools" },
+      { "pt": "enxada", "en": "hoe", "example": "The hoe breaks up soil.", "category": "tools", "sub-category": "tools" },
+      { "pt": "ancinho", "en": "rake", "example": "The rake gathers leaves.", "category": "tools", "sub-category": "tools" },
+      { "pt": "tesoura de poda", "en": "pruning shears", "example": "Pruning shears trim branches.", "category": "tools", "sub-category": "tools" },
+      { "pt": "serrote", "en": "hand saw", "example": "The hand saw cuts wood.", "category": "tools", "sub-category": "tools" },
+      { "pt": "martelo", "en": "hammer", "example": "Use the hammer to drive nails.", "category": "tools", "sub-category": "tools" },
+      { "pt": "pregos", "en": "nails", "example": "Nails hold the board together.", "category": "tools", "sub-category": "tools" },
+      { "pt": "parafusos", "en": "screws", "example": "Screws secure the furniture.", "category": "tools", "sub-category": "tools" },
+      { "pt": "chave de fendas", "en": "screwdriver", "example": "The screwdriver tightens screws.", "category": "tools", "sub-category": "tools" },
+      { "pt": "berbequim", "en": "drill", "example": "The drill makes holes.", "category": "tools", "sub-category": "tools" },
+      { "pt": "nível", "en": "level", "example": "The level checks if surface is even.", "category": "tools", "sub-category": "tools" },
+      { "pt": "trena", "en": "measuring tape", "example": "Measuring tape shows dimensions.", "category": "tools", "sub-category": "tools" },
+      { "pt": "lixa", "en": "sandpaper", "example": "Sandpaper smooths the wood.", "category": "tools", "sub-category": "tools" },
+      { "pt": "plaina", "en": "hand plane", "example": "The hand plane shapes wood.", "category": "tools", "sub-category": "tools" },
+      { "pt": "formão", "en": "chisel", "example": "The chisel carves details.", "category": "tools", "sub-category": "tools" },
+      { "pt": "serra elétrica", "en": "electric saw", "example": "The electric saw cuts quickly.", "category": "tools", "sub-category": "tools" },
+      { "pt": "luvas", "en": "gloves", "example": "Gloves protect your hands.", "category": "tools", "sub-category": "tools" },
+      { "pt": "óculos de proteção", "en": "safety glasses", "example": "Safety glasses protect your eyes.", "category": "tools", "sub-category": "tools" },
+      { "pt": "bancada", "en": "workbench", "example": "The workbench is sturdy.", "category": "tools", "sub-category": "tools" },
+      { "pt": "madeira", "en": "wood", "example": "Wood is a natural material.", "category": "tools", "sub-category": "materials" },
+      { "pt": "tábua", "en": "wooden board", "example": "The wooden board is smooth.", "category": "tools", "sub-category": "materials" },
+      { "pt": "parafusadeira", "en": "power screwdriver", "example": "The power screwdriver is convenient.", "category": "tools", "sub-category": "tools" }
+    ]
+  }
+]
+

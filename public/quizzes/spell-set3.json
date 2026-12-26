@@ -1,0 +1,187 @@
+[
+  {
+    "id": "spell-061",
+    "type": "spell",
+    "prompt": "Spell (to walk) — eu — present",
+    "answer": "ando"
+  },
+  {
+    "id": "spell-062",
+    "type": "spell",
+    "prompt": "Spell (to travel) — tu — present",
+    "answer": "viajas"
+  },
+  {
+    "id": "spell-063",
+    "type": "spell",
+    "prompt": "Spell (to teach) — você — present",
+    "answer": "ensina"
+  },
+  {
+    "id": "spell-064",
+    "type": "spell",
+    "prompt": "Spell (to learn) — nós — present",
+    "answer": "aprendemos"
+  },
+  {
+    "id": "spell-065",
+    "type": "spell",
+    "prompt": "Spell (to use) — vocês — present",
+    "answer": "usam"
+  },
+
+  {
+    "id": "spell-066",
+    "type": "spell",
+    "prompt": "Spell (to arrive) — eu — past",
+    "answer": "cheguei"
+  },
+  {
+    "id": "spell-067",
+    "type": "spell",
+    "prompt": "Spell (to call) — tu — past",
+    "answer": "ligaste"
+  },
+  {
+    "id": "spell-068",
+    "type": "spell",
+    "prompt": "Spell (to meet) — você — past",
+    "answer": "conheceu"
+  },
+  {
+    "id": "spell-069",
+    "type": "spell",
+    "prompt": "Spell (to sit) — nós — past",
+    "answer": "sentámo-nos"
+  },
+  {
+    "id": "spell-070",
+    "type": "spell",
+    "prompt": "Spell (to fall) — vocês — past",
+    "answer": "caíram"
+  },
+
+  {
+    "id": "spell-071",
+    "type": "spell",
+    "prompt": "Spell (to open) — eu — future",
+    "answer": "abrirei"
+  },
+  {
+    "id": "spell-072",
+    "type": "spell",
+    "prompt": "Spell (to choose) — tu — future",
+    "answer": "escolherás"
+  },
+  {
+    "id": "spell-073",
+    "type": "spell",
+    "prompt": "Spell (to send) — você — future",
+    "answer": "enviará"
+  },
+  {
+    "id": "spell-074",
+    "type": "spell",
+    "prompt": "Spell (to help) — nós — future",
+    "answer": "ajudaremos"
+  },
+  {
+    "id": "spell-075",
+    "type": "spell",
+    "prompt": "Spell (to accept) — vocês — future",
+    "answer": "aceitarão"
+  },
+
+  {
+    "id": "spell-076",
+    "type": "spell",
+    "prompt": "Spell (to listen) — eu — present",
+    "answer": "ouço"
+  },
+  {
+    "id": "spell-077",
+    "type": "spell",
+    "prompt": "Spell (to clean) — tu — present",
+    "answer": "limpas"
+  },
+  {
+    "id": "spell-078",
+    "type": "spell",
+    "prompt": "Spell (to cook) — você — present",
+    "answer": "cozinha"
+  },
+  {
+    "id": "spell-079",
+    "type": "spell",
+    "prompt": "Spell (to prepare) — nós — present",
+    "answer": "preparamos"
+  },
+  {
+    "id": "spell-080",
+    "type": "spell",
+    "prompt": "Spell (to fix) — vocês — present",
+    "answer": "arranjam"
+  },
+
+  {
+    "id": "spell-081",
+    "type": "spell",
+    "prompt": "Spell (to sell) — eu — past",
+    "answer": "vendi"
+  },
+  {
+    "id": "spell-082",
+    "type": "spell",
+    "prompt": "Spell (to build) — tu — past",
+    "answer": "construíste"
+  },
+  {
+    "id": "spell-083",
+    "type": "spell",
+    "prompt": "Spell (to break) — você — past",
+    "answer": "partiu"
+  },
+  {
+    "id": "spell-084",
+    "type": "spell",
+    "prompt": "Spell (to wait) — nós — past",
+    "answer": "esperámos"
+  },
+  {
+    "id": "spell-085",
+    "type": "spell",
+    "prompt": "Spell (to laugh) — vocês — past",
+    "answer": "riram"
+  },
+
+  {
+    "id": "spell-086",
+    "type": "spell",
+    "prompt": "Spell (to believe) — eu — future",
+    "answer": "acreditarei"
+  },
+  {
+    "id": "spell-087",
+    "type": "spell",
+    "prompt": "Spell (to stay) — tu — future",
+    "answer": "ficarás"
+  },
+  {
+    "id": "spell-088",
+    "type": "spell",
+    "prompt": "Spell (to know) — você — future",
+    "answer": "saberá"
+  },
+  {
+    "id": "spell-089",
+    "type": "spell",
+    "prompt": "Spell (to win) — nós — future",
+    "answer": "ganharemos"
+  },
+  {
+    "id": "spell-090",
+    "type": "spell",
+    "prompt": "Spell (to leave) — vocês — future",
+    "answer": "partirão"
+  }
+]

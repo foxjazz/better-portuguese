@@ -1,0 +1,187 @@
+[
+  {
+    "id": "spell-091",
+    "type": "spell",
+    "prompt": "Spell (to look) — eu — present",
+    "answer": "olho"
+  },
+  {
+    "id": "spell-092",
+    "type": "spell",
+    "prompt": "Spell (to carry) — tu — present",
+    "answer": "levas"
+  },
+  {
+    "id": "spell-093",
+    "type": "spell",
+    "prompt": "Spell (to need) — você — present",
+    "answer": "precisa"
+  },
+  {
+    "id": "spell-094",
+    "type": "spell",
+    "prompt": "Spell (to plan) — nós — present",
+    "answer": "planeamos"
+  },
+  {
+    "id": "spell-095",
+    "type": "spell",
+    "prompt": "Spell (to protect) — vocês — present",
+    "answer": "protegem"
+  },
+
+  {
+    "id": "spell-096",
+    "type": "spell",
+    "prompt": "Spell (to enter) — eu — past",
+    "answer": "entrei"
+  },
+  {
+    "id": "spell-097",
+    "type": "spell",
+    "prompt": "Spell (to follow) — tu — past",
+    "answer": "seguiste"
+  },
+  {
+    "id": "spell-098",
+    "type": "spell",
+    "prompt": "Spell (to notice) — você — past",
+    "answer": "reparou"
+  },
+  {
+    "id": "spell-099",
+    "type": "spell",
+    "prompt": "Spell (to prepare) — nós — past",
+    "answer": "preparámos"
+  },
+  {
+    "id": "spell-100",
+    "type": "spell",
+    "prompt": "Spell (to escape) — vocês — past",
+    "answer": "escaparam"
+  },
+
+  {
+    "id": "spell-101",
+    "type": "spell",
+    "prompt": "Spell (to search) — eu — future",
+    "answer": "procurarei"
+  },
+  {
+    "id": "spell-102",
+    "type": "spell",
+    "prompt": "Spell (to choose) — tu — future",
+    "answer": "optarás"
+  },
+  {
+    "id": "spell-103",
+    "type": "spell",
+    "prompt": "Spell (to continue) — você — future",
+    "answer": "continuará"
+  },
+  {
+    "id": "spell-104",
+    "type": "spell",
+    "prompt": "Spell (to organize) — nós — future",
+    "answer": "organizaremos"
+  },
+  {
+    "id": "spell-105",
+    "type": "spell",
+    "prompt": "Spell (to improve) — vocês — future",
+    "answer": "melhorarão"
+  },
+
+  {
+    "id": "spell-106",
+    "type": "spell",
+    "prompt": "Spell (to like) — eu — present",
+    "answer": "agrado"
+  },
+  {
+    "id": "spell-107",
+    "type": "spell",
+    "prompt": "Spell (to help) — tu — present",
+    "answer": "ajudas"
+  },
+  {
+    "id": "spell-108",
+    "type": "spell",
+    "prompt": "Spell (to control) — você — present",
+    "answer": "controla"
+  },
+  {
+    "id": "spell-109",
+    "type": "spell",
+    "prompt": "Spell (to repeat) — nós — present",
+    "answer": "repetimos"
+  },
+  {
+    "id": "spell-110",
+    "type": "spell",
+    "prompt": "Spell (to explain) — vocês — present",
+    "answer": "explicam"
+  },
+
+  {
+    "id": "spell-111",
+    "type": "spell",
+    "prompt": "Spell (to stop) — eu — past",
+    "answer": "parei"
+  },
+  {
+    "id": "spell-112",
+    "type": "spell",
+    "prompt": "Spell (to turn) — tu — past",
+    "answer": "viraste"
+  },
+  {
+    "id": "spell-113",
+    "type": "spell",
+    "prompt": "Spell (to change) — você — past",
+    "answer": "mudou"
+  },
+  {
+    "id": "spell-114",
+    "type": "spell",
+    "prompt": "Spell (to rest) — nós — past",
+    "answer": "descansámos"
+  },
+  {
+    "id": "spell-115",
+    "type": "spell",
+    "prompt": "Spell (to arrive) — vocês — past",
+    "answer": "chegaram"
+  },
+
+  {
+    "id": "spell-116",
+    "type": "spell",
+    "prompt": "Spell (to try) — eu — future",
+    "answer": "tentarei"
+  },
+  {
+    "id": "spell-117",
+    "type": "spell",
+    "prompt": "Spell (to learn) — tu — future",
+    "answer": "aprenderás"
+  },
+  {
+    "id": "spell-118",
+    "type": "spell",
+    "prompt": "Spell (to remember) — você — future",
+    "answer": "lembrará"
+  },
+  {
+    "id": "spell-119",
+    "type": "spell",
+    "prompt": "Spell (to prepare) — nós — future",
+    "answer": "prepararemos"
+  },
+  {
+    "id": "spell-120",
+    "type": "spell",
+    "prompt": "Spell (to meet) — vocês — future",
+    "answer": "encontrarão"
+  }
+]

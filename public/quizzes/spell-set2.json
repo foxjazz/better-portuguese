@@ -1,0 +1,517 @@
+[
+  {
+    "id": "spell-031",
+    "type": "spell",
+    "prompt": "Spell (to think) — eu — present",
+    "answer": "penso"
+  },
+  {
+    "id": "spell-032",
+    "type": "spell",
+    "prompt": "Spell (to understand) — tu — present",
+    "answer": "entendes"
+  },
+  {
+    "id": "spell-033",
+    "type": "spell",
+    "prompt": "Spell (to need) — você — present",
+    "answer": "precisa"
+  },
+  {
+    "id": "spell-034",
+    "type": "spell",
+    "prompt": "Spell (to wait) — nós — present",
+    "answer": "esperamos"
+  },
+  {
+    "id": "spell-035",
+    "type": "spell",
+    "prompt": "Spell (to pay) — vocês — present",
+    "answer": "pagam"
+  },
+
+  {
+    "id": "spell-036",
+    "type": "spell",
+    "prompt": "Spell (to find) — eu — past",
+    "answer": "encontrei"
+  },
+  {
+    "id": "spell-037",
+    "type": "spell",
+    "prompt": "Spell (to forget) — tu — past",
+    "answer": "esqueceste"
+  },
+  {
+    "id": "spell-038",
+    "type": "spell",
+    "prompt": "Spell (to remember) — você — past",
+    "answer": "lembrou"
+  },
+  {
+    "id": "spell-039",
+    "type": "spell",
+    "prompt": "Spell (to choose) — nós — past",
+    "answer": "escolhemos"
+  },
+  {
+    "id": "spell-040",
+    "type": "spell",
+    "prompt": "Spell (to sleep) — vocês — past",
+    "answer": "dormiram"
+  },
+
+  {
+    "id": "spell-041",
+    "type": "spell",
+    "prompt": "Spell (to change) — eu — future",
+    "answer": "mudarei"
+  },
+  {
+    "id": "spell-042",
+    "type": "spell",
+    "prompt": "Spell (to decide) — tu — future",
+    "answer": "decidirás"
+  },
+  {
+    "id": "spell-043",
+    "type": "spell",
+    "prompt": "Spell (to arrive) — você — future",
+    "answer": "chegará"
+  },
+  {
+    "id": "spell-044",
+    "type": "spell",
+    "prompt": "Spell (to start) — nós — future",
+    "answer": "começaremos"
+  },
+  {
+    "id": "spell-045",
+    "type": "spell",
+    "prompt": "Spell (to finish) — vocês — future",
+    "answer": "terminarão"
+  },
+
+  {
+    "id": "spell-046",
+    "type": "spell",
+    "prompt": "Spell (to believe) — eu — present",
+    "answer": "acredito"
+  },
+  {
+    "id": "spell-047",
+    "type": "spell",
+    "prompt": "Spell (to answer) — tu — present",
+    "answer": "respondes"
+  },
+  {
+    "id": "spell-048",
+    "type": "spell",
+    "prompt": "Spell (to enter) — você — present",
+    "answer": "entra"
+  },
+  {
+    "id": "spell-049",
+    "type": "spell",
+    "prompt": "Spell (to leave) — nós — present",
+    "answer": "saímos"
+  },
+  {
+    "id": "spell-050",
+    "type": "spell",
+    "prompt": "Spell (to close) — vocês — present",
+    "answer": "fecham"
+  },
+
+  {
+    "id": "spell-051",
+    "type": "spell",
+    "prompt": "Spell (to ask) — eu — past",
+    "answer": "perguntei"
+  },
+  {
+    "id": "spell-052",
+    "type": "spell",
+    "prompt": "Spell (to answer) — tu — past",
+    "answer": "respondeste"
+  },
+  {
+    "id": "spell-053",
+    "type": "spell",
+    "prompt": "Spell (to explain) — você — past",
+    "answer": "explicou"
+  },
+  {
+    "id": "spell-054",
+    "type": "spell",
+    "prompt": "Spell (to try) — nós — past",
+    "answer": "tentámos"
+  },
+  {
+    "id": "spell-055",
+    "type": "spell",
+    "prompt": "Spell (to drive) — vocês — past",
+    "answer": "conduziram"
+  },
+
+  {
+    "id": "spell-056",
+    "type": "spell",
+    "prompt": "Spell (to see) — eu — future",
+    "answer": "verei"
+  },
+  {
+    "id": "spell-057",
+    "type": "spell",
+    "prompt": "Spell (to hear) — tu — future",
+    "answer": "ouvirás"
+  },
+  {
+    "id": "spell-058",
+    "type": "spell",
+    "prompt": "Spell (to bring) — você — future",
+    "answer": "trará"
+  },
+  {
+    "id": "spell-059",
+    "type": "spell",
+    "prompt": "Spell (to stay) — nós — future",
+    "answer": "ficaremos"
+  },
+  {
+    "id": "spell-060",
+    "type": "spell",
+    "prompt": "Spell (to return) — vocês — future",
+    "answer": "voltarão"
+  },
+  {
+    "verb": "chamar",
+    "translation": "to call",
+    "conjugations": {
+      "eu": { "present": "chamo", "past": "chamei", "future": "chamarei" },
+      "tu": { "present": "chamas", "past": "chamaste", "future": "chamarás" },
+      "você": { "present": "chama", "past": "chamou", "future": "chamará" },
+      "nós": { "present": "chamamos", "past": "chamámos", "future": "chamaremos" },
+      "vocês": { "present": "chamam", "past": "chamaram", "future": "chamarão" }
+    }
+  },
+  {
+    "verb": "gostar",
+    "translation": "to like",
+    "conjugations": {
+      "eu": { "present": "gosto", "past": "gostei", "future": "gostarei" },
+      "tu": { "present": "gostas", "past": "gostaste", "future": "gostarás" },
+      "você": { "present": "gosta", "past": "gostou", "future": "gostará" },
+      "nós": { "present": "gostamos", "past": "gostámos", "future": "gostaremos" },
+      "vocês": { "present": "gostam", "past": "gostaram", "future": "gostarão" }
+    }
+  },
+  {
+    "verb": "comprar",
+    "translation": "to buy",
+    "conjugations": {
+      "eu": { "present": "compro", "past": "comprei", "future": "comprarei" },
+      "tu": { "present": "compras", "past": "compraste", "future": "comprarás" },
+      "você": { "present": "compra", "past": "comprou", "future": "comprará" },
+      "nós": { "present": "compramos", "past": "comprámos", "future": "compraremos" },
+      "vocês": { "present": "compram", "past": "compraram", "future": "comprarão" }
+    }
+  },
+  {
+    "verb": "entrar",
+    "translation": "to enter",
+    "conjugations": {
+      "eu": { "present": "entro", "past": "entrei", "future": "entrarei" },
+      "tu": { "present": "entras", "past": "entraste", "future": "entrarás" },
+      "você": { "present": "entra", "past": "entrou", "future": "entrará" },
+      "nós": { "present": "entramos", "past": "entrámos", "future": "entraremos" },
+      "vocês": { "present": "entram", "past": "entraram", "future": "entrarão" }
+    }
+  },
+  {
+    "verb": "chegar",
+    "translation": "to arrive",
+    "conjugations": {
+      "eu": { "present": "chego", "past": "cheguei", "future": "chegarei" },
+      "tu": { "present": "chegas", "past": "chegaste", "future": "chegarás" },
+      "você": { "present": "chega", "past": "chegou", "future": "chegará" },
+      "nós": { "present": "chegamos", "past": "chegámos", "future": "chegaremos" },
+      "vocês": { "present": "chegam", "past": "chegaram", "future": "chegarão" }
+    }
+  },
+  {
+    "verb": "levar",
+    "translation": "to take",
+    "conjugations": {
+      "eu": { "present": "levo", "past": "levei", "future": "levarei" },
+      "tu": { "present": "levas", "past": "levaste", "future": "levarás" },
+      "você": { "present": "leva", "past": "levou", "future": "levará" },
+      "nós": { "present": "levamos", "past": "levámos", "future": "levaremos" },
+      "vocês": { "present": "levam", "past": "levaram", "future": "levarão" }
+    }
+  },
+  {
+    "verb": "deixar",
+    "translation": "to leave / let",
+    "conjugations": {
+      "eu": { "present": "deixo", "past": "deixei", "future": "deixarei" },
+      "tu": { "present": "deixas", "past": "deixaste", "future": "deixarás" },
+      "você": { "present": "deixa", "past": "deixou", "future": "deixará" },
+      "nós": { "present": "deixamos", "past": "deixámos", "future": "deixaremos" },
+      "vocês": { "present": "deixam", "past": "deixaram", "future": "deixarão" }
+    }
+  },
+  {
+    "verb": "ajudar",
+    "translation": "to help",
+    "conjugations": {
+      "eu": { "present": "ajudo", "past": "ajudei", "future": "ajudarei" },
+      "tu": { "present": "ajudas", "past": "ajudaste", "future": "ajudarás" },
+      "você": { "present": "ajuda", "past": "ajudou", "future": "ajudará" },
+      "nós": { "present": "ajudamos", "past": "ajudámos", "future": "ajudaremos" },
+      "vocês": { "present": "ajudam", "past": "ajudaram", "future": "ajudarão" }
+    }
+  },
+  {
+    "verb": "perguntar",
+    "translation": "to ask",
+    "conjugations": {
+      "eu": { "present": "pergunto", "past": "perguntei", "future": "perguntarei" },
+      "tu": { "present": "perguntas", "past": "perguntaste", "future": "perguntarás" },
+      "você": { "present": "pergunta", "past": "perguntou", "future": "perguntará" },
+      "nós": { "present": "perguntamos", "past": "perguntámos", "future": "perguntaremos" },
+      "vocês": { "present": "perguntam", "past": "perguntaram", "future": "perguntarão" }
+    }
+  },
+  {
+    "verb": "esperar",
+    "translation": "to wait / hope",
+    "conjugations": {
+      "eu": { "present": "espero", "past": "esperei", "future": "esperarei" },
+      "tu": { "present": "esperas", "past": "esperaste", "future": "esperarás" },
+      "você": { "present": "espera", "past": "esperou", "future": "esperará" },
+      "nós": { "present": "esperamos", "past": "esperámos", "future": "esperaremos" },
+      "vocês": { "present": "esperam", "past": "esperaram", "future": "esperarão" }
+    }
+  },
+  {
+    "verb": "olhar",
+    "translation": "to look",
+    "conjugations": {
+      "eu": { "present": "olho", "past": "olhei", "future": "olharei" },
+      "tu": { "present": "olhas", "past": "olhaste", "future": "olharás" },
+      "você": { "present": "olha", "past": "olhou", "future": "olhará" },
+      "nós": { "present": "olhamos", "past": "olhámos", "future": "olharemos" },
+      "vocês": { "present": "olham", "past": "olharam", "future": "olharão" }
+    }
+  },
+  {
+    "verb": "passar",
+    "translation": "to pass / spend (time)",
+    "conjugations": {
+      "eu": { "present": "passo", "past": "passei", "future": "passarei" },
+      "tu": { "present": "passas", "past": "passaste", "future": "passarás" },
+      "você": { "present": "passa", "past": "passou", "future": "passará" },
+      "nós": { "present": "passamos", "past": "passámos", "future": "passaremos" },
+      "vocês": { "present": "passam", "past": "passaram", "future": "passarão" }
+    }
+  },
+  {
+    "verb": "usar",
+    "translation": "to use",
+    "conjugations": {
+      "eu": { "present": "uso", "past": "usei", "future": "usarei" },
+      "tu": { "present": "usas", "past": "usaste", "future": "usarás" },
+      "você": { "present": "usa", "past": "usou", "future": "usará" },
+      "nós": { "present": "usamos", "past": "usámos", "future": "usaremos" },
+      "vocês": { "present": "usam", "past": "usaram", "future": "usarão" }
+    }
+  },
+  {
+    "verb": "encontrar",
+    "translation": "to find / meet",
+    "conjugations": {
+      "eu": { "present": "encontro", "past": "encontrei", "future": "encontrarei" },
+      "tu": { "present": "encontras", "past": "encontraste", "future": "encontrarás" },
+      "você": { "present": "encontra", "past": "encontrou", "future": "encontrará" },
+      "nós": { "present": "encontramos", "past": "encontrámos", "future": "encontraremos" },
+      "vocês": { "present": "encontram", "past": "encontraram", "future": "encontrarão" }
+    }
+  },
+  {
+    "verb": "mostrar",
+    "translation": "to show",
+    "conjugations": {
+      "eu": { "present": "mostro", "past": "mostrei", "future": "mostrarei" },
+      "tu": { "present": "mostras", "past": "mostraste", "future": "mostrarás" },
+      "você": { "present": "mostra", "past": "mostrou", "future": "mostrará" },
+      "nós": { "present": "mostramos", "past": "mostrámos", "future": "mostraremos" },
+      "vocês": { "present": "mostram", "past": "mostraram", "future": "mostrarão" }
+    }
+  },
+  {
+    "verb": "tentar",
+    "translation": "to try",
+    "conjugations": {
+      "eu": { "present": "tento", "past": "tentei", "future": "tentarei" },
+      "tu": { "present": "tentas", "past": "tentaste", "future": "tentarás" },
+      "você": { "present": "tenta", "past": "tentou", "future": "tentará" },
+      "nós": { "present": "tentamos", "past": "tentámos", "future": "tentaremos" },
+      "vocês": { "present": "tentam", "past": "tentaram", "future": "tentarão" }
+    }
+  },
+  {
+    "verb": "terminar",
+    "translation": "to finish",
+    "conjugations": {
+      "eu": { "present": "termino", "past": "terminei", "future": "terminarei" },
+      "tu": { "present": "terminas", "past": "terminaste", "future": "terminarás" },
+      "você": { "present": "termina", "past": "terminou", "future": "terminará" },
+      "nós": { "present": "terminamos", "past": "terminámos", "future": "terminaremos" },
+      "vocês": { "present": "terminam", "past": "terminaram", "future": "terminarão" }
+    }
+  },
+  {
+    "verb": "mudar",
+    "translation": "to change",
+    "conjugations": {
+      "eu": { "present": "mudo", "past": "mudei", "future": "mudarei" },
+      "tu": { "present": "mudas", "past": "mudaste", "future": "mudarás" },
+      "você": { "present": "muda", "past": "mudou", "future": "mudará" },
+      "nós": { "present": "mudamos", "past": "mudámos", "future": "mudaremos" },
+      "vocês": { "present": "mudam", "past": "mudaram", "future": "mudarão" }
+    }
+  },
+  {
+    "verb": "viajar",
+    "translation": "to travel",
+    "conjugations": {
+      "eu": { "present": "viajo", "past": "viajei", "future": "viajarei" },
+      "tu": { "present": "viajas", "past": "viajaste", "future": "viajarás" },
+      "você": { "present": "viaja", "past": "viajou", "future": "viajará" },
+      "nós": { "present": "viajamos", "past": "viajámos", "future": "viajaremos" },
+      "vocês": { "present": "viajam", "past": "viajaram", "future": "viajarão" }
+    }
+  },
+  {
+    "verb": "visitar",
+    "translation": "to visit",
+    "conjugations": {
+      "eu": { "present": "visito", "past": "visitei", "future": "visitarei" },
+      "tu": { "present": "visitas", "past": "visitaste", "future": "visitarás" },
+      "você": { "present": "visita", "past": "visitou", "future": "visitará" },
+      "nós": { "present": "visitamos", "past": "visitámos", "future": "visitaremos" },
+      "vocês": { "present": "visitam", "past": "visitaram", "future": "visitarão" }
+    }
+  },
+  {
+    "verb": "voltar",
+    "translation": "to return",
+    "conjugations": {
+      "eu": { "present": "volto", "past": "voltei", "future": "voltarei" },
+      "tu": { "present": "voltas", "past": "voltaste", "future": "voltarás" },
+      "você": { "present": "volta", "past": "voltou", "future": "voltará" },
+      "nós": { "present": "voltamos", "past": "voltámos", "future": "voltaremos" },
+      "vocês": { "present": "voltam", "past": "voltaram", "future": "voltarão" }
+    }
+  },
+  {
+    "verb": "precisar",
+    "translation": "to need",
+    "conjugations": {
+      "eu": { "present": "preciso", "past": "precisei", "future": "precisarei" },
+      "tu": { "present": "precisas", "past": "precisaste", "future": "precisarás" },
+      "você": { "present": "precisa", "past": "precisou", "future": "precisará" },
+      "nós": { "present": "precisamos", "past": "precisámos", "future": "precisaremos" },
+      "vocês": { "present": "precisam", "past": "precisaram", "future": "precisarão" }
+    }
+  },
+  {
+    "verb": "aceitar",
+    "translation": "to accept",
+    "conjugations": {
+      "eu": { "present": "aceito", "past": "aceitei", "future": "aceitarei" },
+      "tu": { "present": "aceitas", "past": "aceitaste", "future": "aceitarás" },
+      "você": { "present": "aceita", "past": "aceitou", "future": "aceitará" },
+      "nós": { "present": "aceitamos", "past": "aceitámos", "future": "aceitaremos" },
+      "vocês": { "present": "aceitam", "past": "aceitaram", "future": "aceitarão" }
+    }
+  },
+  {
+    "verb": "recusar",
+    "translation": "to refuse",
+    "conjugations": {
+      "eu": { "present": "recuso", "past": "recusei", "future": "recusarei" },
+      "tu": { "present": "recusas", "past": "recusaste", "future": "recusarás" },
+      "você": { "present": "recusa", "past": "recusou", "future": "recusará" },
+      "nós": { "present": "recusamos", "past": "recusámos", "future": "recusaremos" },
+      "vocês": { "present": "recusam", "past": "recusaram", "future": "recusarão" }
+    }
+  },
+  {
+    "verb": "limpar",
+    "translation": "to clean",
+    "conjugations": {
+      "eu": { "present": "limpo", "past": "limpei", "future": "limparei" },
+      "tu": { "present": "limpas", "past": "limpaste", "future": "limparás" },
+      "você": { "present": "limpa", "past": "limpou", "future": "limpará" },
+      "nós": { "present": "limpamos", "past": "limpámos", "future": "limparemos" },
+      "vocês": { "present": "limpam", "past": "limparam", "future": "limparão" }
+    }
+  },
+  {
+    "verb": "cozinhar",
+    "translation": "to cook",
+    "conjugations": {
+      "eu": { "present": "cozinho", "past": "cozinhei", "future": "cozinharei" },
+      "tu": { "present": "cozinhas", "past": "cozinhaste", "future": "cozinharás" },
+      "você": { "present": "cozinha", "past": "cozinhou", "future": "cozinhará" },
+      "nós": { "present": "cozinhamos", "past": "cozinhámos", "future": "cozinharemos" },
+      "vocês": { "present": "cozinham", "past": "cozinharam", "future": "cozinharão" }
+    }
+  },
+  {
+    "verb": "cantar",
+    "translation": "to sing",
+    "conjugations": {
+      "eu": { "present": "canto", "past": "cantei", "future": "cantarei" },
+      "tu": { "present": "cantas", "past": "cantaste", "future": "cantarás" },
+      "você": { "present": "canta", "past": "cantou", "future": "cantará" },
+      "nós": { "present": "cantamos", "past": "cantámos", "future": "cantaremos" },
+      "vocês": { "present": "cantam", "past": "cantaram", "future": "cantarão" }
+    }
+  },
+  {
+    "verb": "dançar",
+    "translation": "to dance",
+    "conjugations": {
+      "eu": { "present": "danço", "past": "dancei", "future": "dançarei" },
+      "tu": { "present": "danças", "past": "dançaste", "future": "dançarás" },
+      "você": { "present": "dança", "past": "dançou", "future": "dançará" },
+      "nós": { "present": "dançamos", "past": "dançámos", "future": "dançaremos" },
+      "vocês": { "present": "dançam", "past": "dançaram", "future": "dançarão" }
+    }
+  },
+  {
+    "verb": "brincar",
+    "translation": "to play",
+    "conjugations": {
+      "eu": { "present": "brinco", "past": "brinquei", "future": "brincarei" },
+      "tu": { "present": "brincas", "past": "brincaste", "future": "brincarás" },
+      "você": { "present": "brinca", "past": "brincou", "future": "brincará" },
+      "nós": { "present": "brincamos", "past": "brincámos", "future": "brincaremos" },
+      "vocês": { "present": "brincam", "past": "brincaram", "future": "brincarão" }
+    }
+  },
+  {
+    "verb": "desligar",
+    "translation": "to turn off",
+    "conjugations": {
+      "eu": { "present": "desligo", "past": "desliguei", "future": "desligarei" },
+      "tu": { "present": "desligas", "past": "desligaste", "future": "desligarás" },
+      "você": { "present": "desliga", "past": "desligou", "future": "desligará" },
+      "nós": { "present": "desligamos", "past": "desligámos", "future": "desligaremos" },
+      "vocês": { "present": "desligam", "past": "desligaram", "future": "desligarão" }
+    }
+  }
+]

@@ -1,0 +1,162 @@
+{
+  "quizzes": [
+    {
+      "id": "pt-a2-present-001",
+      "title": "Presente — Verbos comuns (Eu)",
+      "questions": [
+        { "id": "pres-001", "type": "mcq", "prompt": "Presente (eu): falar", "choices": [{"id":"a","text":"falo"},{"id":"b","text":"falei"},{"id":"c","text":"falarei"},{"id":"d","text":"vou falar"}], "correctChoiceId":"a" },
+        { "id": "pres-002", "type": "mcq", "prompt": "Presente (eu): comer", "choices": [{"id":"a","text":"comi"},{"id":"b","text":"como"},{"id":"c","text":"comerei"},{"id":"d","text":"vou comer"}], "correctChoiceId":"b" },
+        { "id": "pres-003", "type": "mcq", "prompt": "Presente (eu): beber", "choices": [{"id":"a","text":"beberei"},{"id":"b","text":"bebo"},{"id":"c","text":"bebi"},{"id":"d","text":"vou beber"}], "correctChoiceId":"b" },
+        { "id": "pres-004", "type": "mcq", "prompt": "Presente (eu): trabalhar", "choices": [{"id":"a","text":"trabalhei"},{"id":"b","text":"trabalho"},{"id":"c","text":"trabalharei"},{"id":"d","text":"vou trabalhar"}], "correctChoiceId":"b" },
+        { "id": "pres-005", "type": "mcq", "prompt": "Presente (eu): estudar", "choices": [{"id":"a","text":"estudarei"},{"id":"b","text":"estudo"},{"id":"c","text":"estudei"},{"id":"d","text":"vou estudar"}], "correctChoiceId":"b" },
+        { "id": "pres-006", "type": "mcq", "prompt": "Presente (eu): ler", "choices": [{"id":"a","text":"leio"},{"id":"b","text":"li"},{"id":"c","text":"lerei"},{"id":"d","text":"vou ler"}], "correctChoiceId":"a" },
+        { "id": "pres-007", "type": "mcq", "prompt": "Presente (eu): escrever", "choices": [{"id":"a","text":"escrevi"},{"id":"b","text":"escrevo"},{"id":"c","text":"escreverei"},{"id":"d","text":"vou escrever"}], "correctChoiceId":"b" },
+        { "id": "pres-008", "type": "mcq", "prompt": "Presente (eu): abrir", "choices": [{"id":"a","text":"abri"},{"id":"b","text":"abro"},{"id":"c","text":"abrirei"},{"id":"d","text":"vou abrir"}], "correctChoiceId":"b" },
+        { "id": "pres-009", "type": "mcq", "prompt": "Presente (eu): fechar", "choices": [{"id":"a","text":"fechei"},{"id":"b","text":"fecho"},{"id":"c","text":"fecharei"},{"id":"d","text":"vou fechar"}], "correctChoiceId":"b" },
+        { "id": "pres-010", "type": "mcq", "prompt": "Presente (eu): entrar", "choices": [{"id":"a","text":"entro"},{"id":"b","text":"entrei"},{"id":"c","text":"entrarei"},{"id":"d","text":"vou entrar"}], "correctChoiceId":"a" },
+        { "id": "pres-011", "type": "mcq", "prompt": "Presente (eu): sair", "choices": [{"id":"a","text":"saí"},{"id":"b","text":"saio"},{"id":"c","text":"sairei"},{"id":"d","text":"vou sair"}], "correctChoiceId":"b" },
+        { "id": "pres-012", "type": "mcq", "prompt": "Presente (eu): comprar", "choices": [{"id":"a","text":"compro"},{"id":"b","text":"comprei"},{"id":"c","text":"comprarei"},{"id":"d","text":"vou comprar"}], "correctChoiceId":"a" },
+        { "id": "pres-013", "type": "mcq", "prompt": "Presente (eu): pagar", "choices": [{"id":"a","text":"paguei"},{"id":"b","text":"pago"},{"id":"c","text":"pagarei"},{"id":"d","text":"vou pagar"}], "correctChoiceId":"b" },
+        { "id": "pres-014", "type": "mcq", "prompt": "Presente (eu): pedir", "choices": [{"id":"a","text":"peço"},{"id":"b","text":"pedi"},{"id":"c","text":"pedirei"},{"id":"d","text":"vou pedir"}], "correctChoiceId":"a" },
+        { "id": "pres-015", "type": "mcq", "prompt": "Presente (eu): dizer", "choices": [{"id":"a","text":"digo"},{"id":"b","text":"disse"},{"id":"c","text":"direi"},{"id":"d","text":"vou dizer"}], "correctChoiceId":"a" },
+        { "id": "pres-016", "type": "mcq", "prompt": "Presente (eu): fazer", "choices": [{"id":"a","text":"fiz"},{"id":"b","text":"faço"},{"id":"c","text":"farei"},{"id":"d","text":"vou fazer"}], "correctChoiceId":"b" },
+        { "id": "pres-017", "type": "mcq", "prompt": "Presente (eu): ir", "choices": [{"id":"a","text":"vou"},{"id":"b","text":"fui"},{"id":"c","text":"irei"},{"id":"d","text":"vou ir"}], "correctChoiceId":"a" },
+        { "id": "pres-018", "type": "mcq", "prompt": "Presente (eu): vir", "choices": [{"id":"a","text":"vim"},{"id":"b","text":"venho"},{"id":"c","text":"virei"},{"id":"d","text":"vou vir"}], "correctChoiceId":"b" },
+        { "id": "pres-019", "type": "mcq", "prompt": "Presente (eu): ver", "choices": [{"id":"a","text":"vejo"},{"id":"b","text":"vi"},{"id":"c","text":"verei"},{"id":"d","text":"vou ver"}], "correctChoiceId":"a" },
+        { "id": "pres-020", "type": "mcq", "prompt": "Presente (eu): ouvir", "choices": [{"id":"a","text":"ouvi"},{"id":"b","text":"ouço"},{"id":"c","text":"ouvirei"},{"id":"d","text":"vou ouvir"}], "correctChoiceId":"b" },
+        { "id": "pres-021", "type": "mcq", "prompt": "Presente (eu): trazer", "choices": [{"id":"a","text":"trouxe"},{"id":"b","text":"trago"},{"id":"c","text":"trarei"},{"id":"d","text":"vou trazer"}], "correctChoiceId":"b" },
+        { "id": "pres-022", "type": "mcq", "prompt": "Presente (eu): pôr", "choices": [{"id":"a","text":"pus"},{"id":"b","text":"ponho"},{"id":"c","text":"porei"},{"id":"d","text":"vou pôr"}], "correctChoiceId":"b" },
+        { "id": "pres-023", "type": "mcq", "prompt": "Presente (eu): dar", "choices": [{"id":"a","text":"dou"},{"id":"b","text":"dei"},{"id":"c","text":"darei"},{"id":"d","text":"vou dar"}], "correctChoiceId":"a" },
+        { "id": "pres-024", "type": "mcq", "prompt": "Presente (eu): ter", "choices": [{"id":"a","text":"tive"},{"id":"b","text":"tenho"},{"id":"c","text":"terei"},{"id":"d","text":"vou ter"}], "correctChoiceId":"b" },
+        { "id": "pres-025", "type": "mcq", "prompt": "Presente (eu): estar", "choices": [{"id":"a","text":"estive"},{"id":"b","text":"estou"},{"id":"c","text":"estarei"},{"id":"d","text":"vou estar"}], "correctChoiceId":"b" },
+        { "id": "pres-026", "type": "mcq", "prompt": "Presente (eu): ser", "choices": [{"id":"a","text":"sou"},{"id":"b","text":"fui"},{"id":"c","text":"serei"},{"id":"d","text":"vou ser"}], "correctChoiceId":"a" },
+        { "id": "pres-027", "type": "mcq", "prompt": "Presente (eu): poder", "choices": [{"id":"a","text":"posso"},{"id":"b","text":"pude"},{"id":"c","text":"poderei"},{"id":"d","text":"vou poder"}], "correctChoiceId":"a" },
+        { "id": "pres-028", "type": "mcq", "prompt": "Presente (eu): querer", "choices": [{"id":"a","text":"quero"},{"id":"b","text":"quis"},{"id":"c","text":"quererei"},{"id":"d","text":"vou querer"}], "correctChoiceId":"a" },
+        { "id": "pres-029", "type": "mcq", "prompt": "Presente (eu): saber", "choices": [{"id":"a","text":"sei"},{"id":"b","text":"soube"},{"id":"c","text":"saberei"},{"id":"d","text":"vou saber"}], "correctChoiceId":"a" },
+        { "id": "pres-030", "type": "mcq", "prompt": "Presente (eu): conhecer", "choices": [{"id":"a","text":"conheço"},{"id":"b","text":"conheci"},{"id":"c","text":"conhecerei"},{"id":"d","text":"vou conhecer"}], "correctChoiceId":"a" },
+        { "id": "pres-031", "type": "mcq", "prompt": "Presente (eu): viver", "choices": [{"id":"a","text":"vivi"},{"id":"b","text":"vivo"},{"id":"c","text":"viverei"},{"id":"d","text":"vou viver"}], "correctChoiceId":"b" },
+        { "id": "pres-032", "type": "mcq", "prompt": "Presente (eu): chamar-se", "choices": [{"id":"a","text":"chamo-me"},{"id":"b","text":"chamei-me"},{"id":"c","text":"chamar-me-ei"},{"id":"d","text":"vou chamar-me"}], "correctChoiceId":"a" },
+        { "id": "pres-033", "type": "mcq", "prompt": "Presente (eu): sentar-se", "choices": [{"id":"a","text":"sentei-me"},{"id":"b","text":"sento-me"},{"id":"c","text":"sentar-me-ei"},{"id":"d","text":"vou sentar-me"}], "correctChoiceId":"b" },
+        { "id": "pres-034", "type": "mcq", "prompt": "Presente (eu): levantar-se", "choices": [{"id":"a","text":"levanto-me"},{"id":"b","text":"levantei-me"},{"id":"c","text":"levantarei-me"},{"id":"d","text":"vou levantar-me"}], "correctChoiceId":"a" }
+      ]
+    },
+
+    {
+      "id": "pt-a2-past-001",
+      "title": "Pretérito Perfeito — Verbos comuns (Eu)",
+      "questions": [
+        { "id": "past-001", "type": "mcq", "prompt": "Pretérito perfeito (eu): falar", "choices": [{"id":"a","text":"falo"},{"id":"b","text":"falei"},{"id":"c","text":"falarei"},{"id":"d","text":"vou falar"}], "correctChoiceId":"b" },
+        { "id": "past-002", "type": "mcq", "prompt": "Pretérito perfeito (eu): comer", "choices": [{"id":"a","text":"comi"},{"id":"b","text":"como"},{"id":"c","text":"comerei"},{"id":"d","text":"vou comer"}], "correctChoiceId":"a" },
+        { "id": "past-003", "type": "mcq", "prompt": "Pretérito perfeito (eu): beber", "choices": [{"id":"a","text":"bebi"},{"id":"b","text":"bebo"},{"id":"c","text":"beberei"},{"id":"d","text":"vou beber"}], "correctChoiceId":"a" },
+        { "id": "past-004", "type": "mcq", "prompt": "Pretérito perfeito (eu): trabalhar", "choices": [{"id":"a","text":"trabalho"},{"id":"b","text":"trabalhei"},{"id":"c","text":"trabalharei"},{"id":"d","text":"vou trabalhar"}], "correctChoiceId":"b" },
+        { "id": "past-005", "type": "mcq", "prompt": "Pretérito perfeito (eu): estudar", "choices": [{"id":"a","text":"estudo"},{"id":"b","text":"estudei"},{"id":"c","text":"estudarei"},{"id":"d","text":"vou estudar"}], "correctChoiceId":"b" },
+        { "id": "past-006", "type": "mcq", "prompt": "Pretérito perfeito (eu): ler", "choices": [{"id":"a","text":"li"},{"id":"b","text":"leio"},{"id":"c","text":"lerei"},{"id":"d","text":"vou ler"}], "correctChoiceId":"a" },
+        { "id": "past-007", "type": "mcq", "prompt": "Pretérito perfeito (eu): escrever", "choices": [{"id":"a","text":"escrevi"},{"id":"b","text":"escrevo"},{"id":"c","text":"escreverei"},{"id":"d","text":"vou escrever"}], "correctChoiceId":"a" },
+        { "id": "past-008", "type": "mcq", "prompt": "Pretérito perfeito (eu): abrir", "choices": [{"id":"a","text":"abri"},{"id":"b","text":"abro"},{"id":"c","text":"abrirei"},{"id":"d","text":"vou abrir"}], "correctChoiceId":"a" },
+        { "id": "past-009", "type": "mcq", "prompt": "Pretérito perfeito (eu): fechar", "choices": [{"id":"a","text":"fecho"},{"id":"b","text":"fechei"},{"id":"c","text":"fecharei"},{"id":"d","text":"vou fechar"}], "correctChoiceId":"b" },
+        { "id": "past-010", "type": "mcq", "prompt": "Pretérito perfeito (eu): entrar", "choices": [{"id":"a","text":"entro"},{"id":"b","text":"entrei"},{"id":"c","text":"entrarei"},{"id":"d","text":"vou entrar"}], "correctChoiceId":"b" },
+        { "id": "past-011", "type": "mcq", "prompt": "Pretérito perfeito (eu): sair", "choices": [{"id":"a","text":"saí"},{"id":"b","text":"saio"},{"id":"c","text":"sairei"},{"id":"d","text":"vou sair"}], "correctChoiceId":"a" },
+        { "id": "past-012", "type": "mcq", "prompt": "Pretérito perfeito (eu): comprar", "choices": [{"id":"a","text":"compro"},{"id":"b","text":"comprei"},{"id":"c","text":"comprarei"},{"id":"d","text":"vou comprar"}], "correctChoiceId":"b" },
+        { "id": "past-013", "type": "mcq", "prompt": "Pretérito perfeito (eu): pagar", "choices": [{"id":"a","text":"pago"},{"id":"b","text":"paguei"},{"id":"c","text":"pagarei"},{"id":"d","text":"vou pagar"}], "correctChoiceId":"b" },
+        { "id": "past-014", "type": "mcq", "prompt": "Pretérito perfeito (eu): pedir", "choices": [{"id":"a","text":"peço"},{"id":"b","text":"pedi"},{"id":"c","text":"pedirei"},{"id":"d","text":"vou pedir"}], "correctChoiceId":"b" },
+        { "id": "past-015", "type": "mcq", "prompt": "Pretérito perfeito (eu): dizer", "choices": [{"id":"a","text":"digo"},{"id":"b","text":"disse"},{"id":"c","text":"direi"},{"id":"d","text":"vou dizer"}], "correctChoiceId":"b" },
+        { "id": "past-016", "type": "mcq", "prompt": "Pretérito perfeito (eu): fazer", "choices": [{"id":"a","text":"faço"},{"id":"b","text":"fiz"},{"id":"c","text":"farei"},{"id":"d","text":"vou fazer"}], "correctChoiceId":"b" },
+        { "id": "past-017", "type": "mcq", "prompt": "Pretérito perfeito (eu): ir", "choices": [{"id":"a","text":"vou"},{"id":"b","text":"fui"},{"id":"c","text":"irei"},{"id":"d","text":"vou ir"}], "correctChoiceId":"b" },
+        { "id": "past-018", "type": "mcq", "prompt": "Pretérito perfeito (eu): vir", "choices": [{"id":"a","text":"venho"},{"id":"b","text":"vim"},{"id":"c","text":"virei"},{"id":"d","text":"vou vir"}], "correctChoiceId":"b" },
+        { "id": "past-019", "type": "mcq", "prompt": "Pretérito perfeito (eu): ver", "choices": [{"id":"a","text":"vejo"},{"id":"b","text":"vi"},{"id":"c","text":"verei"},{"id":"d","text":"vou ver"}], "correctChoiceId":"b" },
+        { "id": "past-020", "type": "mcq", "prompt": "Pretérito perfeito (eu): ouvir", "choices": [{"id":"a","text":"ouço"},{"id":"b","text":"ouvi"},{"id":"c","text":"ouvirei"},{"id":"d","text":"vou ouvir"}], "correctChoiceId":"b" },
+        { "id": "past-021", "type": "mcq", "prompt": "Pretérito perfeito (eu): trazer", "choices": [{"id":"a","text":"trago"},{"id":"b","text":"trouxe"},{"id":"c","text":"trarei"},{"id":"d","text":"vou trazer"}], "correctChoiceId":"b" },
+        { "id": "past-022", "type": "mcq", "prompt": "Pretérito perfeito (eu): pôr", "choices": [{"id":"a","text":"ponho"},{"id":"b","text":"pus"},{"id":"c","text":"porei"},{"id":"d","text":"vou pôr"}], "correctChoiceId":"b" },
+        { "id": "past-023", "type": "mcq", "prompt": "Pretérito perfeito (eu): dar", "choices": [{"id":"a","text":"dou"},{"id":"b","text":"dei"},{"id":"c","text":"darei"},{"id":"d","text":"vou dar"}], "correctChoiceId":"b" },
+        { "id": "past-024", "type": "mcq", "prompt": "Pretérito perfeito (eu): ter", "choices": [{"id":"a","text":"tenho"},{"id":"b","text":"tive"},{"id":"c","text":"terei"},{"id":"d","text":"vou ter"}], "correctChoiceId":"b" },
+        { "id": "past-025", "type": "mcq", "prompt": "Pretérito perfeito (eu): estar", "choices": [{"id":"a","text":"estou"},{"id":"b","text":"estive"},{"id":"c","text":"estarei"},{"id":"d","text":"vou estar"}], "correctChoiceId":"b" },
+        { "id": "past-026", "type": "mcq", "prompt": "Pretérito perfeito (eu): ser", "choices": [{"id":"a","text":"sou"},{"id":"b","text":"fui"},{"id":"c","text":"serei"},{"id":"d","text":"vou ser"}], "correctChoiceId":"b" },
+        { "id": "past-027", "type": "mcq", "prompt": "Pretérito perfeito (eu): poder", "choices": [{"id":"a","text":"posso"},{"id":"b","text":"pude"},{"id":"c","text":"poderei"},{"id":"d","text":"vou poder"}], "correctChoiceId":"b" },
+        { "id": "past-028", "type": "mcq", "prompt": "Pretérito perfeito (eu): querer", "choices": [{"id":"a","text":"quero"},{"id":"b","text":"quis"},{"id":"c","text":"quererei"},{"id":"d","text":"vou querer"}], "correctChoiceId":"b" },
+        { "id": "past-029", "type": "mcq", "prompt": "Pretérito perfeito (eu): saber", "choices": [{"id":"a","text":"sei"},{"id":"b","text":"soube"},{"id":"c","text":"saberei"},{"id":"d","text":"vou saber"}], "correctChoiceId":"b" },
+        { "id": "past-030", "type": "mcq", "prompt": "Pretérito perfeito (eu): conhecer", "choices": [{"id":"a","text":"conheço"},{"id":"b","text":"conheci"},{"id":"c","text":"conhecerei"},{"id":"d","text":"vou conhecer"}], "correctChoiceId":"b" },
+        { "id": "past-031", "type": "mcq", "prompt": "Pretérito perfeito (eu): viver", "choices": [{"id":"a","text":"vivo"},{"id":"b","text":"vivi"},{"id":"c","text":"viverei"},{"id":"d","text":"vou viver"}], "correctChoiceId":"b" },
+        { "id": "past-032", "type": "mcq", "prompt": "Pretérito perfeito (eu): sentar-se", "choices": [{"id":"a","text":"sento-me"},{"id":"b","text":"sentei-me"},{"id":"c","text":"sentar-me-ei"},{"id":"d","text":"vou sentar-me"}], "correctChoiceId":"b" },
+        { "id": "past-033", "type": "mcq", "prompt": "Pretérito perfeito (eu): levantar-se", "choices": [{"id":"a","text":"levanto-me"},{"id":"b","text":"levantei-me"},{"id":"c","text":"levantarei-me"},{"id":"d","text":"vou levantar-me"}], "correctChoiceId":"b" }
+      ]
+    },
+
+    {
+      "id": "pt-a2-future-001",
+      "title": "Futuro — Futuro simples (Eu)",
+      "questions": [
+        { "id": "fut-001", "type": "mcq", "prompt": "Futuro (eu): falar", "choices": [{"id":"a","text":"falo"},{"id":"b","text":"falei"},{"id":"c","text":"falarei"},{"id":"d","text":"vou falar"}], "correctChoiceId":"c" },
+        { "id": "fut-002", "type": "mcq", "prompt": "Futuro (eu): comer", "choices": [{"id":"a","text":"comerei"},{"id":"b","text":"como"},{"id":"c","text":"comi"},{"id":"d","text":"vou comer"}], "correctChoiceId":"a" },
+        { "id": "fut-003", "type": "mcq", "prompt": "Futuro (eu): beber", "choices": [{"id":"a","text":"bebi"},{"id":"b","text":"beberei"},{"id":"c","text":"bebo"},{"id":"d","text":"vou beber"}], "correctChoiceId":"b" },
+        { "id": "fut-004", "type": "mcq", "prompt": "Futuro (eu): trabalhar", "choices": [{"id":"a","text":"trabalharei"},{"id":"b","text":"trabalho"},{"id":"c","text":"trabalhei"},{"id":"d","text":"vou trabalhar"}], "correctChoiceId":"a" },
+        { "id": "fut-005", "type": "mcq", "prompt": "Futuro (eu): estudar", "choices": [{"id":"a","text":"estudarei"},{"id":"b","text":"estudo"},{"id":"c","text":"estudei"},{"id":"d","text":"vou estudar"}], "correctChoiceId":"a" },
+        { "id": "fut-006", "type": "mcq", "prompt": "Futuro (eu): ler", "choices": [{"id":"a","text":"li"},{"id":"b","text":"leio"},{"id":"c","text":"lerei"},{"id":"d","text":"vou ler"}], "correctChoiceId":"c" },
+        { "id": "fut-007", "type": "mcq", "prompt": "Futuro (eu): escrever", "choices": [{"id":"a","text":"escreverei"},{"id":"b","text":"escrevo"},{"id":"c","text":"escrevi"},{"id":"d","text":"vou escrever"}], "correctChoiceId":"a" },
+        { "id": "fut-008", "type": "mcq", "prompt": "Futuro (eu): abrir", "choices": [{"id":"a","text":"abro"},{"id":"b","text":"abri"},{"id":"c","text":"abrirei"},{"id":"d","text":"vou abrir"}], "correctChoiceId":"c" },
+        { "id": "fut-009", "type": "mcq", "prompt": "Futuro (eu): fechar", "choices": [{"id":"a","text":"fecho"},{"id":"b","text":"fechei"},{"id":"c","text":"fecharei"},{"id":"d","text":"vou fechar"}], "correctChoiceId":"c" },
+        { "id": "fut-010", "type": "mcq", "prompt": "Futuro (eu): entrar", "choices": [{"id":"a","text":"entro"},{"id":"b","text":"entrei"},{"id":"c","text":"entrarei"},{"id":"d","text":"vou entrar"}], "correctChoiceId":"c" },
+        { "id": "fut-011", "type": "mcq", "prompt": "Futuro (eu): sair", "choices": [{"id":"a","text":"saio"},{"id":"b","text":"saí"},{"id":"c","text":"sairei"},{"id":"d","text":"vou sair"}], "correctChoiceId":"c" },
+        { "id": "fut-012", "type": "mcq", "prompt": "Futuro (eu): comprar", "choices": [{"id":"a","text":"compro"},{"id":"b","text":"comprei"},{"id":"c","text":"comprarei"},{"id":"d","text":"vou comprar"}], "correctChoiceId":"c" },
+        { "id": "fut-013", "type": "mcq", "prompt": "Futuro (eu): pagar", "choices": [{"id":"a","text":"pago"},{"id":"b","text":"paguei"},{"id":"c","text":"pagarei"},{"id":"d","text":"vou pagar"}], "correctChoiceId":"c" },
+        { "id": "fut-014", "type": "mcq", "prompt": "Futuro (eu): pedir", "choices": [{"id":"a","text":"peço"},{"id":"b","text":"pedi"},{"id":"c","text":"pedirei"},{"id":"d","text":"vou pedir"}], "correctChoiceId":"c" },
+        { "id": "fut-015", "type": "mcq", "prompt": "Futuro (eu): dizer", "choices": [{"id":"a","text":"digo"},{"id":"b","text":"disse"},{"id":"c","text":"direi"},{"id":"d","text":"vou dizer"}], "correctChoiceId":"c" },
+        { "id": "fut-016", "type": "mcq", "prompt": "Futuro (eu): fazer", "choices": [{"id":"a","text":"faço"},{"id":"b","text":"fiz"},{"id":"c","text":"farei"},{"id":"d","text":"vou fazer"}], "correctChoiceId":"c" },
+        { "id": "fut-017", "type": "mcq", "prompt": "Futuro (eu): ir", "choices": [{"id":"a","text":"vou"},{"id":"b","text":"fui"},{"id":"c","text":"irei"},{"id":"d","text":"vou ir"}], "correctChoiceId":"c" },
+        { "id": "fut-018", "type": "mcq", "prompt": "Futuro (eu): vir", "choices": [{"id":"a","text":"venho"},{"id":"b","text":"vim"},{"id":"c","text":"virei"},{"id":"d","text":"vou vir"}], "correctChoiceId":"c" },
+        { "id": "fut-019", "type": "mcq", "prompt": "Futuro (eu): ver", "choices": [{"id":"a","text":"vejo"},{"id":"b","text":"vi"},{"id":"c","text":"verei"},{"id":"d","text":"vou ver"}], "correctChoiceId":"c" },
+        { "id": "fut-020", "type": "mcq", "prompt": "Futuro (eu): ouvir", "choices": [{"id":"a","text":"ouço"},{"id":"b","text":"ouvi"},{"id":"c","text":"ouvirei"},{"id":"d","text":"vou ouvir"}], "correctChoiceId":"c" },
+        { "id": "fut-021", "type": "mcq", "prompt": "Futuro (eu): trazer", "choices": [{"id":"a","text":"trago"},{"id":"b","text":"trouxe"},{"id":"c","text":"trarei"},{"id":"d","text":"vou trazer"}], "correctChoiceId":"c" },
+        { "id": "fut-022", "type": "mcq", "prompt": "Futuro (eu): pôr", "choices": [{"id":"a","text":"ponho"},{"id":"b","text":"pus"},{"id":"c","text":"porei"},{"id":"d","text":"vou pôr"}], "correctChoiceId":"c" },
+        { "id": "fut-023", "type": "mcq", "prompt": "Futuro (eu): dar", "choices": [{"id":"a","text":"dou"},{"id":"b","text":"dei"},{"id":"c","text":"darei"},{"id":"d","text":"vou dar"}], "correctChoiceId":"c" },
+        { "id": "fut-024", "type": "mcq", "prompt": "Futuro (eu): ter", "choices": [{"id":"a","text":"tenho"},{"id":"b","text":"tive"},{"id":"c","text":"terei"},{"id":"d","text":"vou ter"}], "correctChoiceId":"c" },
+        { "id": "fut-025", "type": "mcq", "prompt": "Futuro (eu): estar", "choices": [{"id":"a","text":"estou"},{"id":"b","text":"estive"},{"id":"c","text":"estarei"},{"id":"d","text":"vou estar"}], "correctChoiceId":"c" },
+        { "id": "fut-026", "type": "mcq", "prompt": "Futuro (eu): ser", "choices": [{"id":"a","text":"sou"},{"id":"b","text":"fui"},{"id":"c","text":"serei"},{"id":"d","text":"vou ser"}], "correctChoiceId":"c" },
+        { "id": "fut-027", "type": "mcq", "prompt": "Futuro (eu): poder", "choices": [{"id":"a","text":"posso"},{"id":"b","text":"pude"},{"id":"c","text":"poderei"},{"id":"d","text":"vou poder"}], "correctChoiceId":"c" },
+        { "id": "fut-028", "type": "mcq", "prompt": "Futuro (eu): querer", "choices": [{"id":"a","text":"quero"},{"id":"b","text":"quis"},{"id":"c","text":"quererei"},{"id":"d","text":"vou querer"}], "correctChoiceId":"c" },
+        { "id": "fut-029", "type": "mcq", "prompt": "Futuro (eu): saber", "choices": [{"id":"a","text":"sei"},{"id":"b","text":"soube"},{"id":"c","text":"saberei"},{"id":"d","text":"vou saber"}], "correctChoiceId":"c" },
+        { "id": "fut-030", "type": "mcq", "prompt": "Futuro (eu): conhecer", "choices": [{"id":"a","text":"conheço"},{"id":"b","text":"conheci"},{"id":"c","text":"conhecerei"},{"id":"d","text":"vou conhecer"}], "correctChoiceId":"c" },
+        { "id": "fut-031", "type": "mcq", "prompt": "Futuro (eu): viver", "choices": [{"id":"a","text":"vivo"},{"id":"b","text":"vivi"},{"id":"c","text":"viverei"},{"id":"d","text":"vou viver"}], "correctChoiceId":"c" },
+        { "id": "fut-032", "type": "mcq", "prompt": "Futuro (eu): sentar-se", "choices": [{"id":"a","text":"sento-me"},{"id":"b","text":"sentei-me"},{"id":"c","text":"sentar-me-ei"},{"id":"d","text":"vou sentar-me"}], "correctChoiceId":"c" },
+        { "id": "fut-033", "type": "mcq", "prompt": "Futuro (eu): levantar-se", "choices": [{"id":"a","text":"levanto-me"},{"id":"b","text":"levantei-me"},{"id":"c","text":"levantarei-me"},{"id":"d","text":"vou levantar-me"}], "correctChoiceId":"c" }
+      ]
+    },
+    {
+      "id": "pt-a2-match-001",
+      "title": "Match Verbs - Present Tense",
+      "questions": [
+        {
+          "id": "match-001",
+          "type": "match",
+          "prompt": "Match the infinitive verbs to their present tense forms (eu/I)",
+          "left": [
+            { "id": "l1", "text": "falar (to speak)" },
+            { "id": "l2", "text": "comer (to eat)" },
+            { "id": "l3", "text": "partir (to leave)" }
+          ],
+          "right": [
+            { "id": "r1", "text": "falo" },
+            { "id": "r2", "text": "como" },
+            { "id": "r3", "text": "parto" }
+          ],
+          "correctPairs": { "l1": "r1", "l2": "r2", "l3": "r3" }
+        },
+        {
+          "id": "match-002",
+          "type": "match",
+          "prompt": "Match irregular verbs to their present tense forms (eu/I)",
+          "left": [
+            { "id": "l4", "text": "ir (to go)" },
+            { "id": "l5", "text": "ter (to have)" },
+            { "id": "l6", "text": "fazer (to do/make)" }
+          ],
+          "right": [
+            { "id": "r4", "text": "vou" },
+            { "id": "r5", "text": "tenho" },
+            { "id": "r6", "text": "faço" }
+          ],
+          "correctPairs": { "l4": "r4", "l5": "r5", "l6": "r6" }
+        }
+      ]
+    }
+  ]
+}

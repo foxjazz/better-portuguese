@@ -1,0 +1,186 @@
+{
+  "id": "pt-a2-match-set-03",
+  "title": "Match Verbs – Mixed Tenses & Pronouns (Set 3)",
+  "questions": [
+    {
+      "id": "match-03-01",
+      "type": "match",
+      "prompt": "Match the Portuguese verbs to their English meaning",
+      "left": [
+        { "id": "l1", "text": "eu acordo" },
+        { "id": "l2", "text": "tu sais" },
+        { "id": "l3", "text": "você entra" },
+        { "id": "l4", "text": "nós começamos" }
+      ],
+      "right": [
+        { "id": "r1", "text": "I wake up" },
+        { "id": "r2", "text": "you leave" },
+        { "id": "r3", "text": "you enter" },
+        { "id": "r4", "text": "we start" }
+      ],
+      "correctPairs": { "l1": "r1", "l2": "r2", "l3": "r3", "l4": "r4" }
+    },
+    {
+      "id": "match-03-02",
+      "type": "match",
+      "prompt": "Match the Portuguese verbs to their English meaning",
+      "left": [
+        { "id": "l5", "text": "vocês chegam" },
+        { "id": "l6", "text": "eu preparo" },
+        { "id": "l7", "text": "nós abrimos" },
+        { "id": "l8", "text": "tu respondes" }
+      ],
+      "right": [
+        { "id": "r5", "text": "you all arrive" },
+        { "id": "r6", "text": "I prepare" },
+        { "id": "r7", "text": "we open" },
+        { "id": "r8", "text": "you answer" }
+      ],
+      "correctPairs": { "l5": "r5", "l6": "r6", "l7": "r7", "l8": "r8" }
+    },
+    {
+      "id": "match-03-03",
+      "type": "match",
+      "prompt": "Match the Portuguese verbs to their English meaning",
+      "left": [
+        { "id": "l9", "text": "eu fiz" },
+        { "id": "l10", "text": "tu disseste" },
+        { "id": "l11", "text": "você trouxe" },
+        { "id": "l12", "text": "nós encontramos" }
+      ],
+      "right": [
+        { "id": "r9", "text": "I did / made" },
+        { "id": "r10", "text": "you said" },
+        { "id": "r11", "text": "you brought" },
+        { "id": "r12", "text": "we found" }
+      ],
+      "correctPairs": { "l9": "r9", "l10": "r10", "l11": "r11", "l12": "r12" }
+    },
+    {
+      "id": "match-03-04",
+      "type": "match",
+      "prompt": "Match the Portuguese verbs to their English meaning",
+      "left": [
+        { "id": "l13", "text": "eu vou entrar" },
+        { "id": "l14", "text": "tu vais sair" },
+        { "id": "l15", "text": "você vai ligar" },
+        { "id": "l16", "text": "nós vamos continuar" }
+      ],
+      "right": [
+        { "id": "r13", "text": "I am going to enter" },
+        { "id": "r14", "text": "you are going to leave" },
+        { "id": "r15", "text": "you are going to call" },
+        { "id": "r16", "text": "we are going to continue" }
+      ],
+      "correctPairs": { "l13": "r13", "l14": "r14", "l15": "r15", "l16": "r16" }
+    },
+    {
+      "id": "match-03-05",
+      "type": "match",
+      "prompt": "Match the Portuguese verbs to their English meaning",
+      "left": [
+        { "id": "l17", "text": "vocês ficaram" },
+        { "id": "l18", "text": "eu perdi" },
+        { "id": "l19", "text": "nós ganhámos" },
+        { "id": "l20", "text": "tu encontraste" }
+      ],
+      "right": [
+        { "id": "r17", "text": "you all stayed" },
+        { "id": "r18", "text": "I lost" },
+        { "id": "r19", "text": "we won" },
+        { "id": "r20", "text": "you found" }
+      ],
+      "correctPairs": { "l17": "r17", "l18": "r18", "l19": "r19", "l20": "r20" }
+    },
+    {
+      "id": "match-03-06",
+      "type": "match",
+      "prompt": "Match the Portuguese verbs to their English meaning",
+      "left": [
+        { "id": "l21", "text": "eu devo" },
+        { "id": "l22", "text": "tu podes" },
+        { "id": "l23", "text": "você quer" },
+        { "id": "l24", "text": "nós precisamos" }
+      ],
+      "right": [
+        { "id": "r21", "text": "I must / owe" },
+        { "id": "r22", "text": "you can" },
+        { "id": "r23", "text": "you want" },
+        { "id": "r24", "text": "we need" }
+      ],
+      "correctPairs": { "l21": "r21", "l22": "r22", "l23": "r23", "l24": "r24" }
+    },
+    {
+      "id": "match-03-07",
+      "type": "match",
+      "prompt": "Match the Portuguese verbs to their English meaning",
+      "left": [
+        { "id": "l25", "text": "eu estive" },
+        { "id": "l26", "text": "tu eras" },
+        { "id": "l27", "text": "você ficou" },
+        { "id": "l28", "text": "nós estávamos" }
+      ],
+      "right": [
+        { "id": "r25", "text": "I was (temporary)" },
+        { "id": "r26", "text": "you were" },
+        { "id": "r27", "text": "you stayed / became" },
+        { "id": "r28", "text": "we were (temporary)" }
+      ],
+      "correctPairs": { "l25": "r25", "l26": "r26", "l27": "r27", "l28": "r28" }
+    },
+    {
+      "id": "match-03-08",
+      "type": "match",
+      "prompt": "Match the Portuguese verbs to their English meaning",
+      "left": [
+        { "id": "l29", "text": "eu lembro" },
+        { "id": "l30", "text": "tu esqueces" },
+        { "id": "l31", "text": "você explica" },
+        { "id": "l32", "text": "nós entendemos" }
+      ],
+      "right": [
+        { "id": "r29", "text": "I remember" },
+        { "id": "r30", "text": "you forget" },
+        { "id": "r31", "text": "you explain" },
+        { "id": "r32", "text": "we understand" }
+      ],
+      "correctPairs": { "l29": "r29", "l30": "r30", "l31": "r31", "l32": "r32" }
+    },
+    {
+      "id": "match-03-09",
+      "type": "match",
+      "prompt": "Match the Portuguese verbs to their English meaning",
+      "left": [
+        { "id": "l33", "text": "eu trouxe" },
+        { "id": "l34", "text": "tu deixaste" },
+        { "id": "l35", "text": "vocês pagaram" },
+        { "id": "l36", "text": "nós escolhemos" }
+      ],
+      "right": [
+        { "id": "r33", "text": "I brought" },
+        { "id": "r34", "text": "you left" },
+        { "id": "r35", "text": "you all paid" },
+        { "id": "r36", "text": "we chose" }
+      ],
+      "correctPairs": { "l33": "r33", "l34": "r34", "l35": "r35", "l36": "r36" }
+    },
+    {
+      "id": "match-03-10",
+      "type": "match",
+      "prompt": "Match the Portuguese verbs to their English meaning",
+      "left": [
+        { "id": "l37", "text": "eu ouvi" },
+        { "id": "l38", "text": "tu leste" },
+        { "id": "l39", "text": "vocês perguntaram" },
+        { "id": "l40", "text": "nós respondemos" }
+      ],
+      "right": [
+        { "id": "r37", "text": "I heard" },
+        { "id": "r38", "text": "you read" },
+        { "id": "r39", "text": "you all asked" },
+        { "id": "r40", "text": "we answered" }
+      ],
+      "correctPairs": { "l37": "r37", "l38": "r38", "l39": "r39", "l40": "r40" }
+    }
+  ]
+}

@@ -1,0 +1,374 @@
+[
+  {
+    "pt": "abrir",
+    "en": "to open",
+    "answerChoicesEn": ["to open", "to unlock", "to uncover", "to begin", "to start", "to unfold", "to expose", "to reveal", "to close", "to lock"],
+    "answerChoicesPt": ["abrir", "desbloquear", "descobrir", "começar", "iniciar", "revelar", "expor", "desvelar", "fechar", "trancar"]
+  },
+  {
+    "pt": "admitir",
+    "en": "to admit",
+    "answerChoicesEn": ["to admit", "to confess", "to acknowledge", "to accept", "to allow", "to permit", "to recognize", "to own up", "to deny", "to refuse"],
+    "answerChoicesPt": ["admitir", "confessar", "reconhecer", "aceitar", "permitir", "consentir", "autorizar", "confessar", "negar", "recusar"]
+  },
+  {
+    "pt": "adquirir",
+    "en": "to acquire",
+    "answerChoicesEn": ["to acquire", "to obtain", "to gain", "to get", "to purchase", "to buy", "to procure", "to secure", "to lose", "to sell"],
+    "answerChoicesPt": ["adquirir", "obter", "ganhar", "receber", "comprar", "conseguir", "procurar", "alcançar", "perder", "vender"]
+  },
+  {
+    "pt": "agir",
+    "en": "to act",
+    "answerChoicesEn": ["to act", "to perform", "to behave", "to operate", "to function", "to work", "to proceed", "to move", "to stop", "to pause"],
+    "answerChoicesPt": ["agir", "atuar", "comportar", "operar", "funcionar", "trabalhar", "prosseguir", "proceder", "parar", "cessar"]
+  },
+  {
+    "pt": "aplaudir",
+    "en": "to applaud",
+    "answerChoicesEn": ["to applaud", "to clap", "to cheer", "to acclaim", "to praise", "to celebrate", "to commend", "to approve", "to boo", "to criticize"],
+    "answerChoicesPt": ["aplaudir", "bater palmas", "aclamar", "louvar", "elogiar", "comemorar", "aprovar", "palmejar", "vaicar", "criticar"]
+  },
+  {
+    "pt": "assistir",
+    "en": "to watch / attend",
+    "answerChoicesEn": ["to watch", "to attend", "to observe", "to witness", "to see", "to view", "to aid", "to help", "to miss", "to avoid"],
+    "answerChoicesPt": ["assistir", "atender", "observar", "presenciar", "ver", "contemplar", "ajudar", "auxiliar", "faltar", "evitar"]
+  },
+  {
+    "pt": "cair",
+    "en": "to fall",
+    "answerChoicesEn": ["to fall", "to drop", "to descend", "to tumble", "to plunge", "to collapse", "to topple", "to crumble", "to rise", "to ascend"],
+    "answerChoicesPt": ["cair", "descer", "cair", "tumultuar", "ruir", "desabar", "tombar", "despencar", "subir", "elevar"]
+  },
+  {
+    "pt": "cobrir",
+    "en": "to cover",
+    "answerChoicesEn": ["to cover", "to conceal", "to hide", "to veil", "to wrap", "to blanket", "to shield", "to protect", "to expose", "to uncover"],
+    "answerChoicesPt": ["cobrir", "encobrir", "esconder", "velar", "embrulhar", "cobrir", "resguardar", "proteger", "expor", "descobrir"]
+  },
+  {
+    "pt": "competir",
+    "en": "to compete",
+    "answerChoicesEn": ["to compete", "to contest", "to rival", "to challenge", "to vie", "to contend", "to race", "to struggle", "to cooperate", "to surrender"],
+    "answerChoicesPt": ["competir", "concorrer", "rivalizar", "desafiar", "contender", "lutar", "correr", "esforçar", "cooperar", "render"]
+  },
+  {
+    "pt": "conduzir",
+    "en": "to drive / lead",
+    "answerChoicesEn": ["to drive", "to lead", "to conduct", "to guide", "to direct", "to steer", "to pilot", "to manage", "to follow", "to abandon"],
+    "answerChoicesPt": ["conduzir", "guiar", "liderar", "dirigir", "orientar", "pilotar", "gerenciar", "encaminhar", "seguir", "abandonar"]
+  },
+  {
+    "pt": "conseguir",
+    "en": "to manage / achieve",
+    "answerChoicesEn": ["to achieve", "to manage", "to accomplish", "to succeed", "to obtain", "to attain", "to gain", "to secure", "to fail", "to miss"],
+    "answerChoicesPt": ["conseguir", "gerenciar", "realizar", "suceder", "obter", "alcançar", "ganhar", "assegurar", "falhar", "perder"]
+  },
+  {
+    "pt": "consentir",
+    "en": "to consent",
+    "answerChoicesEn": ["to consent", "to agree", "to permit", "to allow", "to approve", "to accept", "to assent", "to comply", "to refuse", "to deny"],
+    "answerChoicesPt": ["consentir", "concordar", "permitir", "autorizar", "aprovar", "aceitar", "assentir", "cumprir", "recusar", "negar"]
+  },
+  {
+    "pt": "consumir",
+    "en": "to consume",
+    "answerChoicesEn": ["to consume", "to eat", "to drink", "to use", "to exhaust", "to destroy", "to devour", "to deplete", "to conserve", "to save"],
+    "answerChoicesPt": ["consumir", "comer", "beber", "usar", "exaurir", "destruir", "devorar", "gastar", "conservar", "poupar"]
+  },
+  {
+    "pt": "construir",
+    "en": "to build",
+    "answerChoicesEn": ["to build", "to construct", "to erect", "to create", "to establish", "to develop", "to form", "to assemble", "to destroy", "to demolish"],
+    "answerChoicesPt": ["construir", "edificar", "erigir", "criar", "estabelecer", "desenvolver", "formar", "montar", "destruir", "demolir"]
+  },
+  {
+    "pt": "decidir",
+    "en": "to decide",
+    "answerChoicesEn": ["to decide", "to determine", "to resolve", "to choose", "to select", "to opt", "to conclude", "to settle", "to hesitate", "to doubt"],
+    "answerChoicesPt": ["decidir", "determinar", "resolver", "escolher", "selecionar", "optar", "concluir", "resolver", "hesitar", "duvidar"]
+  },
+  {
+    "pt": "definir",
+    "en": "to define",
+    "answerChoicesEn": ["to define", "to explain", "to describe", "to specify", "to determine", "to establish", "to clarify", "to outline", "to confuse", "to obscure"],
+    "answerChoicesPt": ["definir", "explicar", "descrever", "especificar", "determinar", "estabelecer", "clarificar", "esboçar", "confundir", "obscurecer"]
+  },
+  {
+    "pt": "descobrir",
+    "en": "to discover",
+    "answerChoicesEn": ["to discover", "to find", "to uncover", "to reveal", "to detect", "to come across", "to explore", "to observe", "to lose", "to conceal"],
+    "answerChoicesPt": ["descobrir", "encontrar", "revelar", "desvendar", "detetar", "depurar", "explorar", "observar", "perder", "esconder"]
+  },
+  {
+    "pt": "despedir",
+    "en": "to say goodbye / fire",
+    "answerChoicesEn": ["to dismiss", "to fire", "to discharge", "to farewell", "to goodbye", "to lay off", "to terminate", "to release", "to hire", "to employ"],
+    "answerChoicesPt": ["despedir", "demitir", "descarregar", "adeus", "licenciar", "afastar", "terminar", "liberar", "contratar", "empregar"]
+  },
+  {
+    "pt": "destruir",
+    "en": "to destroy",
+    "answerChoicesEn": ["to destroy", "to demolish", "to ruin", "to devastate", "to annihilate", "to wreck", "to eliminate", "to eradicate", "to build", "to create"],
+    "answerChoicesPt": ["destruir", "demolir", "arruinar", "devastar", "aniquilar", "estragar", "eliminar", "erradicar", "construir", "criar"]
+  },
+  {
+    "pt": "discutir",
+    "en": "to discuss",
+    "answerChoicesEn": ["to discuss", "to talk about", "to debate", "to converse", "to examine", "to consider", "to argue", "to analyze", "to ignore", "to silence"],
+    "answerChoicesPt": ["discutir", "conversar", "debater", "dialogar", "examinar", "considerar", "discordar", "analisar", "ignorar", "calar"]
+  },
+  {
+    "pt": "divertir",
+    "en": "to amuse / entertain",
+    "answerChoicesEn": ["to entertain", "to amuse", "to delight", "to engage", "to enjoy", "to have fun", "to please", "to humor", "to bore", "to depress"],
+    "answerChoicesPt": ["divertir", "entreter", "deleitar", "engajar", "usufruir", "divertir", "agradar", "fazer rir", "entediar", "deprimir"]
+  },
+  {
+    "pt": "distribuir",
+    "en": "to distribute",
+    "answerChoicesEn": ["to distribute", "to dispense", "to allocate", "to share", "to divide", "to hand out", "to spread", "to disseminate", "to collect", "to gather"],
+    "answerChoicesPt": ["distribuir", "dispensar", "alocar", "partilhar", "dividir", "entregar", "disseminar", "espalhar", "coletar", "juntar"]
+  },
+  {
+    "pt": "distinguir",
+    "en": "to distinguish",
+    "answerChoicesEn": ["to distinguish", "to differentiate", "to separate", "to discern", "to recognize", "to identify", "to tell apart", "to perceive", "to confuse", "to mix"],
+    "answerChoicesPt": ["distinguir", "diferenciar", "separar", "discernir", "reconhecer", "identificar", "discriminar", "perceber", "confundir", "misturar"]
+  },
+  {
+    "pt": "dividir",
+    "en": "to divide",
+    "answerChoicesEn": ["to divide", "to split", "to separate", "to distribute", "to portion", "to partition", "to allot", "to cut", "to unite", "to join"],
+    "answerChoicesPt": ["dividir", "cindir", "separar", "distribuir", "porcionador", "particionar", "alocar", "cortar", "unir", "juntar"]
+  },
+  {
+    "pt": "dormir",
+    "en": "to sleep",
+    "answerChoicesEn": ["to sleep", "to slumber", "to rest", "to nap", "to doze", "to snooze", "to repose", "to hibernate", "to awake", "to rise"],
+    "answerChoicesPt": ["dormir", "adormecer", "descansar", "tirar uma sesta", "cochilar", "repousar", "hibernar", "despertar", "acordar", "levantar"]
+  },
+  {
+    "pt": "existir",
+    "en": "to exist",
+    "answerChoicesEn": ["to exist", "to be", "to occur", "to happen", "to live", "to subsist", "to prevail", "to persist", "to cease", "to disappear"],
+    "answerChoicesPt": ["existir", "ser", "ocorrer", "acontecer", "viver", "subsistir", "prevalecer", "persistir", "cessar", "desaparecer"]
+  },
+  {
+    "pt": "excluir",
+    "en": "to exclude",
+    "answerChoicesEn": ["to exclude", "to omit", "to eliminate", "to remove", "to expel", "to bar", "to shut out", "to reject", "to include", "to accept"],
+    "answerChoicesPt": ["excluir", "omitir", "eliminar", "remover", "expulsar", "bloquear", "afastar", "rejeitar", "incluir", "aceitar"]
+  },
+  {
+    "pt": "fugir",
+    "en": "to flee / escape",
+    "answerChoicesEn": ["to escape", "to flee", "to run away", "to evade", "to bolt", "to abscond", "to elude", "to dodge", "to confront", "to face"],
+    "answerChoicesPt": ["fugir", "escapar", "desaparecer", "evadir", "afastar", "evitar", "eludir", "esquivar", "enfrentar", "confrontar"]
+  },
+  {
+    "pt": "garantir",
+    "en": "to guarantee",
+    "answerChoicesEn": ["to guarantee", "to assure", "to promise", "to ensure", "to warrant", "to pledge", "to certify", "to vouch", "to doubt", "to question"],
+    "answerChoicesPt": ["garantir", "assegurar", "prometer", "certificar", "justificar", "empenhar", "atender", "afirmar", "duvidar", "questionar"]
+  },
+  {
+    "pt": "imprimir",
+    "en": "to print",
+    "answerChoicesEn": ["to print", "to publish", "to type", "to press", "to stamp", "to mark", "to imprint", "to reproduce", "to erase", "to delete"],
+    "answerChoicesPt": ["imprimir", "publicar", "digitar", "pressionar", "carimbar", "marcar", "reproduzir", "carimbar", "apagar", "deletar"]
+  },
+  {
+    "pt": "impedir",
+    "en": "to prevent",
+    "answerChoicesEn": ["to prevent", "to stop", "to hinder", "to obstruct", "to block", "to prohibit", "to avoid", "to restrain", "to allow", "to permit"],
+    "answerChoicesPt": ["impedir", "parar", "entravar", "obstruir", "bloquear", "proibir", "evitar", "restringir", "permitir", "autorizar"]
+  },
+  {
+    "pt": "incluir",
+    "en": "to include",
+    "answerChoicesEn": ["to include", "to involve", "to comprise", "to contain", "to incorporate", "to encompass", "to add", "to insert", "to exclude", "to omit"],
+    "answerChoicesPt": ["incluir", "envolver", "compreender", "conter", "incorporar", "abarcar", "adicionar", "inserir", "excluir", "omitir"]
+  },
+  {
+    "pt": "insistir",
+    "en": "to insist",
+    "answerChoicesEn": ["to insist", "to persist", "to demand", "to assert", "to emphasize", "to stress", "to stand firm", "to maintain", "to yield", "to surrender"],
+    "answerChoicesPt": ["insistir", "persistir", "exigir", "afirmar", "enfatizar", "sublinhar", "manter", "ceder", "render", "abandonar"]
+  },
+  {
+    "pt": "investir",
+    "en": "to invest",
+    "answerChoicesEn": ["to invest", "to put money", "to commit", "to devote", "to allocate", "to spend", "to finance", "to sponsor", "to withdraw", "to divest"],
+    "answerChoicesPt": ["investir", "colocar dinheiro", "comprometer", "dedicar", "alocar", "gastar", "financiar", "patrocinar", "sacar", "desinvestir"]
+  },
+  {
+    "pt": "introduzir",
+    "en": "to introduce",
+    "answerChoicesEn": ["to introduce", "to present", "to initiate", "to begin", "to start", "to launch", "to inaugurate", "to unveil", "to conclude", "to end"],
+    "answerChoicesPt": ["introduzir", "apresentar", "iniciar", "começar", "lançar", "inaugurar", "revelar", "desvelar", "concluir", "terminar"]
+  },
+  {
+    "pt": "mentir",
+    "en": "to lie",
+    "answerChoicesEn": ["to lie", "to deceive", "to mislead", "to tell falsehoods", "to be dishonest", "to fabricate", "to invent", "to distort", "to tell truth", "to honesty"],
+    "answerChoicesPt": ["mentir", "enganar", "induzir em erro", "falsificar", "ser desonesto", "fabricar", "inventar", "distorcer", "contar verdade", "honestidade"]
+  },
+  {
+    "pt": "omitir",
+    "en": "to omit",
+    "answerChoicesEn": ["to omit", "to leave out", "to skip", "to exclude", "to ignore", "to overlook", "to disregard", "to neglect", "to include", "to add"],
+    "answerChoicesPt": ["omitir", "deixar de fora", "pular", "excluir", "ignorar", "negligenciar", "desatender", "desprezar", "incluir", "adicionar"]
+  },
+  {
+    "pt": "ouvir",
+    "en": "to hear",
+    "answerChoicesEn": ["to hear", "to listen", "to perceive sound", "to attend", "to heed", "to pay attention", "to catch", "to overhear", "to ignore", "to deafen"],
+    "answerChoicesPt": ["ouvir", "escutar", "perceber som", "atender", "prestar atenção", "captar", "espreitar", "ignorar", "ensurdecer", "surdo"]
+  },
+  {
+    "pt": "partir",
+    "en": "to leave / depart",
+    "answerChoicesEn": ["to depart", "to leave", "to go", "to exit", "to set off", "to embark", "to start", "to break", "to arrive", "to stay"],
+    "answerChoicesPt": ["partir", "sair", "ir", "desaparecer", "afastar", "embarcar", "começar", "quebrar", "chegar", "ficar"]
+  },
+  {
+    "pt": "permitir",
+    "en": "to allow",
+    "answerChoicesEn": ["to allow", "to permit", "to let", "to enable", "to authorize", "to approve", "to consent", "to grant", "to forbid", "to deny"],
+    "answerChoicesPt": ["permitir", "consentir", "deixar", "autorizar", "aprovar", "permitir", "conceder", "franquear", "proibir", "negar"]
+  },
+  {
+    "pt": "persistir",
+    "en": "to persist",
+    "answerChoicesEn": ["to persist", "to continue", "to endure", "to persevere", "to maintain", "to keep going", "to last", "to remain", "to quit", "to stop"],
+    "answerChoicesPt": ["persistir", "continuar", "perdurar", "perseverar", "manter", "prosseguir", "durar", "permanecer", "desistir", "cessar"]
+  },
+  {
+    "pt": "polir",
+    "en": "to polish",
+    "answerChoicesEn": ["to polish", "to shine", "to buff", "to refine", "to smooth", "to burnish", "to wax", "to gloss", "to tarnish", "to dull"],
+    "answerChoicesPt": ["polir", "brilhar", "polimento", "refinar", "suavizar", "brunir", "encerar", "lustro", "manchar", "apagar brilho"]
+  },
+  {
+    "pt": "preferir",
+    "en": "to prefer",
+    "answerChoicesEn": ["to prefer", "to favor", "to like better", "to choose", "to select", "to opt for", "to favor", "to desire", "to dislike", "to reject"],
+    "answerChoicesPt": ["preferir", "favorecer", "gostar mais", "escolher", "selecionar", "optar", "desejar", "apreciar", "desgostar", "rejeitar"]
+  },
+  {
+    "pt": "produzir",
+    "en": "to produce",
+    "answerChoicesEn": ["to produce", "to make", "to create", "to generate", "to manufacture", "to yield", "to bear", "to cause", "to destroy", "to consume"],
+    "answerChoicesPt": ["produzir", "fazer", "criar", "gerar", "fabricar", "render", "originar", "causar", "destruir", "consumir"]
+  },
+  {
+    "pt": "progredir",
+    "en": "to progress",
+    "answerChoicesEn": ["to progress", "to advance", "to improve", "to develop", "to move forward", "to evolve", "to proceed", "to gain", "to regress", "to decline"],
+    "answerChoicesPt": ["progredir", "avançar", "melhorar", "desenvolver", "prosseguir", "evoluir", "proceder", "ganhar", "regredir", "declinar"]
+  },
+  {
+    "pt": "proibir",
+    "en": "to forbid",
+    "answerChoicesEn": ["to forbid", "to prohibit", "to ban", "to restrict", "to disallow", "to prevent", "to hinder", "to block", "to allow", "to permit"],
+    "answerChoicesPt": ["proibir", "proibir", "banir", "restringir", "desautorizar", "impedir", "obstruir", "bloquear", "permitir", "autorizar"]
+  },
+  {
+    "pt": "reduzir",
+    "en": "to reduce",
+    "answerChoicesEn": ["to reduce", "to decrease", "to diminish", "to lower", "to cut", "to scale down", "to minimize", "to compress", "to increase", "to expand"],
+    "answerChoicesPt": ["reduzir", "diminuir", "abaixar", "cortar", "escalar", "minimizar", "comprimir", "diminuir", "aumentar", "expandir"]
+  },
+  {
+    "pt": "repetir",
+    "en": "to repeat",
+    "answerChoicesEn": ["to repeat", "to say again", "to reiterate", "to recite", "to replay", "to restart", "to echo", "to duplicate", "to stop", "to cease"],
+    "answerChoicesPt": ["repetir", "dizer novamente", "reiterar", "recitar", "reproduzir", "reiniciar", "ecoar", "duplicar", "parar", "cessar"]
+  },
+  {
+    "pt": "resistir",
+    "en": "to resist",
+    "answerChoicesEn": ["to resist", "to oppose", "to fight", "to defy", "to withstand", "to endure", "to refuse", "to reject", "to yield", "to surrender"],
+    "answerChoicesPt": ["resistir", "opor", "lutar", "desafiar", "suportar", "sofrer", "recusar", "rejeitar", "ceder", "render"]
+  },
+  {
+    "pt": "seguir",
+    "en": "to follow",
+    "answerChoicesEn": ["to follow", "to pursue", "to chase", "to track", "to trace", "to tail", "to succeed", "to comply", "to lead", "to precede"],
+    "answerChoicesPt": ["seguir", "perseguir", "caçar", "rastrear", "traçar", "tomar", "suceder", "cumprir", "liderar", "preceder"]
+  },
+  {
+    "pt": "sentir",
+    "en": "to feel",
+    "answerChoicesEn": ["to feel", "to sense", "to perceive", "to experience", "to touch", "to undergo", "to notice", "to regret", "to ignore", "to overlook"],
+    "answerChoicesPt": ["sentir", "perceber", "experimentar", "tocar", "vivenciar", "notar", "lamentar", "apreciar", "ignorar", "negligenciar"]
+  },
+  {
+    "pt": "servir",
+    "en": "to serve",
+    "answerChoicesEn": ["to serve", "to provide", "to help", "to assist", "to attend", "to wait on", "to offer", "to present", "to ignore", "to neglect"],
+    "answerChoicesPt": ["servir", "fornecer", "ajudar", "auxiliar", "atender", "assistir", "oferecer", "apresentar", "ignorar", "negligenciar"]
+  },
+  {
+    "pt": "sorrir",
+    "en": "to smile",
+    "answerChoicesEn": ["to smile", "to grin", "to beam", "to show teeth", "to laugh", "to be happy", "to smirk", "to be pleasant", "to frown", "to cry"],
+    "answerChoicesPt": ["sorrir", "rir", "brilhar", "mostrar dentes", "gargalhar", "ser feliz", "sorrir dissimuladamente", "ser agradável", "franzir", "chorar"]
+  },
+  {
+    "pt": "subir",
+    "en": "to go up / climb",
+    "answerChoicesEn": ["to climb", "to go up", "to ascend", "to rise", "to mount", "to scale", "to clamber", "to soar", "to descend", "to fall"],
+    "answerChoicesPt": ["subir", "subir", "ascender", "elevar", "montar", "escalar", "trepar", "alçar", "descer", "cair"]
+  },
+  {
+    "pt": "substituir",
+    "en": "to replace",
+    "answerChoicesEn": ["to replace", "to substitute", "to exchange", "to swap", "to change", "to switch", "to alternate", "to relieve", "to keep", "to retain"],
+    "answerChoicesPt": ["substituir", "trocar", "intercambiar", "cambiar", "mudar", "alternar", "aliviar", "manter", "reter", "conservar"]
+  },
+  {
+    "pt": "sugerir",
+    "en": "to suggest",
+    "answerChoicesEn": ["to suggest", "to propose", "to recommend", "to advise", "to imply", "to hint", "to indicate", "to offer", "to demand", "to insist"],
+    "answerChoicesPt": ["sugerir", "propor", "recomendar", "aconselhar", "implicar", "sugerir", "indicar", "oferecer", "exigir", "insistir"]
+  },
+  {
+    "pt": "surgir",
+    "en": "to arise / emerge",
+    "answerChoicesEn": ["to emerge", "to arise", "to appear", "to surface", "to come up", "to develop", "to originate", "to spring up", "to disappear", "to vanish"],
+    "answerChoicesPt": ["surgir", "aparecer", "superfície", "sair", "desenvolver", "originar", "emergir", "aparecer", "desaparecer", "sumir"]
+  },
+  {
+    "pt": "sumir",
+    "en": "to disappear",
+    "answerChoicesEn": ["to disappear", "to vanish", "to fade", "to go away", "to cease", "to become invisible", "to hide", "to escape", "to appear", "to emerge"],
+    "answerChoicesPt": ["sumir", "desaparecer", "desvanecer", "sair", "cessar", "ficar invisível", "esconder", "fugir", "aparecer", "emergir"]
+  },
+  {
+    "pt": "traduzir",
+    "en": "to translate",
+    "answerChoicesEn": ["to translate", "to interpret", "to convert", "to transform", "to render", "to paraphrase", "to decode", "to convey", "to misunderstand", "to confuse"],
+    "answerChoicesPt": ["traduzir", "interpretar", "converter", "transformar", "representar", "parafrasear", "decodificar", "transmitir", "compreender mal", "confundir"]
+  },
+  {
+    "pt": "transmitir",
+    "en": "to transmit",
+    "answerChoicesEn": ["to transmit", "to broadcast", "to send", "to communicate", "to convey", "to deliver", "to relay", "to distribute", "to receive", "to intercept"],
+    "answerChoicesPt": ["transmitir", "emitir", "enviar", "comunicar", "transmitir", "entregar", "retransmitir", "distribuir", "receber", "interceptar"]
+  },
+  {
+    "pt": "unir",
+    "en": "to unite / join",
+    "answerChoicesEn": ["to unite", "to join", "to combine", "to merge", "to connect", "to bond", "to link", "to associate", "to separate", "to divide"],
+    "answerChoicesPt": ["unir", "juntar", "combinar", "fundir", "conectar", "ligar", "vincular", "associar", "separar", "dividir"]
+  },
+  {
+    "pt": "vestir",
+    "en": "to dress",
+    "answerChoicesEn": ["to dress", "to clothe", "to wear", "to put on", "to don", "to dress up", "to outfit", "to attire", "to undress", "to remove"],
+    "answerChoicesPt": ["vestir", "vestir-se", "usar", "colocar", "calçar", "enfeitar", "equipar", "ataviar", "despir", "remover"]
+  }
+]

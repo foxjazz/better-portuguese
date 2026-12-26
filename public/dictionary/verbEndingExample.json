@@ -1,0 +1,770 @@
+[
+  {
+    "pt": "abrir",
+    "example": "Eu vou abrir agora."
+  },
+  {
+    "pt": "aceitar",
+    "example": "Eu vou aceitar agora."
+  },
+  {
+    "pt": "achar",
+    "example": "Eu vou achar agora."
+  },
+  {
+    "pt": "acordar",
+    "example": "Eu vou acordar agora."
+  },
+  {
+    "pt": "admitir",
+    "example": "Eu vou admitir agora."
+  },
+  {
+    "pt": "adquirir",
+    "example": "Eu vou adquirir agora."
+  },
+  {
+    "pt": "agir",
+    "example": "Eu vou agir agora."
+  },
+  {
+    "pt": "ajudar",
+    "example": "Eu vou ajudar agora."
+  },
+  {
+    "pt": "alugar",
+    "example": "Eu vou alugar agora."
+  },
+  {
+    "pt": "amar",
+    "example": "Eu vou amar agora."
+  },
+  {
+    "pt": "andar",
+    "example": "Eu vou andar agora."
+  },
+  {
+    "pt": "apagar",
+    "example": "Eu vou apagar agora."
+  },
+  {
+    "pt": "aplaudir",
+    "example": "Eu vou aplaudir agora."
+  },
+  {
+    "pt": "aprender",
+    "example": "Eu vou aprender agora."
+  },
+  {
+    "pt": "aprovar",
+    "example": "Eu vou aprovar agora."
+  },
+  {
+    "pt": "arder",
+    "example": "Eu vou arder agora."
+  },
+  {
+    "pt": "assistir",
+    "example": "Eu vou assistir agora."
+  },
+  {
+    "pt": "atrasar",
+    "example": "Eu vou atrasar agora."
+  },
+  {
+    "pt": "bater",
+    "example": "Eu vou bater agora."
+  },
+  {
+    "pt": "beber",
+    "example": "Eu vou beber agora."
+  },
+  {
+    "pt": "beijar",
+    "example": "Eu vou beijar agora."
+  },
+  {
+    "pt": "brilhar",
+    "example": "Eu vou brilhar agora."
+  },
+  {
+    "pt": "brincar",
+    "example": "Eu vou brincar agora."
+  },
+  {
+    "pt": "caber",
+    "example": "Eu vou caber agora."
+  },
+  {
+    "pt": "cair",
+    "example": "Eu vou cair agora."
+  },
+  {
+    "pt": "calçar",
+    "example": "Eu vou calçar agora."
+  },
+  {
+    "pt": "caminhar",
+    "example": "Eu vou caminhar agora."
+  },
+  {
+    "pt": "cancelar",
+    "example": "Eu vou cancelar agora."
+  },
+  {
+    "pt": "cantar",
+    "example": "Eu vou cantar agora."
+  },
+  {
+    "pt": "chamar",
+    "example": "Eu vou chamar agora."
+  },
+  {
+    "pt": "chegar",
+    "example": "Eu vou chegar agora."
+  },
+  {
+    "pt": "chover",
+    "example": "Eu vou chover agora."
+  },
+  {
+    "pt": "cobrir",
+    "example": "Eu vou cobrir agora."
+  },
+  {
+    "pt": "comer",
+    "example": "Eu vou comer agora."
+  },
+  {
+    "pt": "competir",
+    "example": "Eu vou competir agora."
+  },
+  {
+    "pt": "comprar",
+    "example": "Eu vou comprar agora."
+  },
+  {
+    "pt": "concordar",
+    "example": "Eu vou concordar agora."
+  },
+  {
+    "pt": "conduzir",
+    "example": "Eu vou conduzir agora."
+  },
+  {
+    "pt": "confiar",
+    "example": "Eu vou confiar agora."
+  },
+  {
+    "pt": "conhecer",
+    "example": "Eu vou conhecer agora."
+  },
+  {
+    "pt": "conseguir",
+    "example": "Eu vou conseguir agora."
+  },
+  {
+    "pt": "consentir",
+    "example": "Eu vou consentir agora."
+  },
+  {
+    "pt": "construir",
+    "example": "Eu vou construir agora."
+  },
+  {
+    "pt": "consumir",
+    "example": "Eu vou consumir agora."
+  },
+  {
+    "pt": "contar",
+    "example": "Eu vou contar agora."
+  },
+  {
+    "pt": "conversar",
+    "example": "Eu vou conversar agora."
+  },
+  {
+    "pt": "correr",
+    "example": "Eu vou correr agora."
+  },
+  {
+    "pt": "cortar",
+    "example": "Eu vou cortar agora."
+  },
+  {
+    "pt": "cozinhar",
+    "example": "Eu vou cozinhar agora."
+  },
+  {
+    "pt": "crescer",
+    "example": "Eu vou crescer agora."
+  },
+  {
+    "pt": "criar",
+    "example": "Eu vou criar agora."
+  },
+  {
+    "pt": "dançar",
+    "example": "Eu vou dançar agora."
+  },
+  {
+    "pt": "decidir",
+    "example": "Eu vou decidir agora."
+  },
+  {
+    "pt": "definir",
+    "example": "Eu vou definir agora."
+  },
+  {
+    "pt": "deixar",
+    "example": "Eu vou deixar agora."
+  },
+  {
+    "pt": "depender",
+    "example": "Eu vou depender agora."
+  },
+  {
+    "pt": "descansar",
+    "example": "Eu vou descansar agora."
+  },
+  {
+    "pt": "descobrir",
+    "example": "Eu vou descobrir agora."
+  },
+  {
+    "pt": "desenhar",
+    "example": "Eu vou desenhar agora."
+  },
+  {
+    "pt": "desligar",
+    "example": "Eu vou desligar agora."
+  },
+  {
+    "pt": "despedir",
+    "example": "Eu vou despedir agora."
+  },
+  {
+    "pt": "destruir",
+    "example": "Eu vou destruir agora."
+  },
+  {
+    "pt": "dever",
+    "example": "Eu vou dever agora."
+  },
+  {
+    "pt": "discutir",
+    "example": "Eu vou discutir agora."
+  },
+  {
+    "pt": "distinguir",
+    "example": "Eu vou distinguir agora."
+  },
+  {
+    "pt": "distribuir",
+    "example": "Eu vou distribuir agora."
+  },
+  {
+    "pt": "divertir",
+    "example": "Eu vou divertir agora."
+  },
+  {
+    "pt": "dividir",
+    "example": "Eu vou dividir agora."
+  },
+  {
+    "pt": "dizer",
+    "example": "Eu vou dizer agora."
+  },
+  {
+    "pt": "doer",
+    "example": "Eu vou doer agora."
+  },
+  {
+    "pt": "dormir",
+    "example": "Eu vou dormir agora."
+  },
+  {
+    "pt": "encher",
+    "example": "Eu vou encher agora."
+  },
+  {
+    "pt": "encontrar",
+    "example": "Eu vou encontrar agora."
+  },
+  {
+    "pt": "ensinar",
+    "example": "Eu vou ensinar agora."
+  },
+  {
+    "pt": "entender",
+    "example": "Eu vou entender agora."
+  },
+  {
+    "pt": "entrar",
+    "example": "Eu vou entrar agora."
+  },
+  {
+    "pt": "escolher",
+    "example": "Eu vou escolher agora."
+  },
+  {
+    "pt": "esconder",
+    "example": "Eu vou esconder agora."
+  },
+  {
+    "pt": "escrever",
+    "example": "Eu vou escrever agora."
+  },
+  {
+    "pt": "esperar",
+    "example": "Eu vou esperar agora."
+  },
+  {
+    "pt": "esquecer",
+    "example": "Eu vou esquecer agora."
+  },
+  {
+    "pt": "estabelecer",
+    "example": "Eu vou estabelecer agora."
+  },
+  {
+    "pt": "estacionar",
+    "example": "Eu vou estacionar agora."
+  },
+  {
+    "pt": "estudar",
+    "example": "Eu vou estudar agora."
+  },
+  {
+    "pt": "excluir",
+    "example": "Eu vou excluir agora."
+  },
+  {
+    "pt": "existir",
+    "example": "Eu vou existir agora."
+  },
+  {
+    "pt": "explicar",
+    "example": "Eu vou explicar agora."
+  },
+  {
+    "pt": "falar",
+    "example": "Eu vou falar agora."
+  },
+  {
+    "pt": "fazer",
+    "example": "Eu vou fazer agora."
+  },
+  {
+    "pt": "formar",
+    "example": "Eu vou formar agora."
+  },
+  {
+    "pt": "fugir",
+    "example": "Eu vou fugir agora."
+  },
+  {
+    "pt": "ganhar",
+    "example": "Eu vou ganhar agora."
+  },
+  {
+    "pt": "garantir",
+    "example": "Eu vou garantir agora."
+  },
+  {
+    "pt": "gostar",
+    "example": "Eu vou gostar agora."
+  },
+  {
+    "pt": "gritar",
+    "example": "Eu vou gritar agora."
+  },
+  {
+    "pt": "imaginar",
+    "example": "Eu vou imaginar agora."
+  },
+  {
+    "pt": "impedir",
+    "example": "Eu vou impedir agora."
+  },
+  {
+    "pt": "imprimir",
+    "example": "Eu vou imprimir agora."
+  },
+  {
+    "pt": "incluir",
+    "example": "Eu vou incluir agora."
+  },
+  {
+    "pt": "insistir",
+    "example": "Eu vou insistir agora."
+  },
+  {
+    "pt": "introduzir",
+    "example": "Eu vou introduzir agora."
+  },
+  {
+    "pt": "investir",
+    "example": "Eu vou investir agora."
+  },
+  {
+    "pt": "jogar",
+    "example": "Eu vou jogar agora."
+  },
+  {
+    "pt": "lavar",
+    "example": "Eu vou lavar agora."
+  },
+  {
+    "pt": "ler",
+    "example": "Eu vou ler agora."
+  },
+  {
+    "pt": "levar",
+    "example": "Eu vou levar agora."
+  },
+  {
+    "pt": "limpar",
+    "example": "Eu vou limpar agora."
+  },
+  {
+    "pt": "mandar",
+    "example": "Eu vou mandar agora."
+  },
+  {
+    "pt": "manter",
+    "example": "Eu vou manter agora."
+  },
+  {
+    "pt": "melhorar",
+    "example": "Eu vou melhorar agora."
+  },
+  {
+    "pt": "mentir",
+    "example": "Eu vou mentir agora."
+  },
+  {
+    "pt": "merecer",
+    "example": "Eu vou merecer agora."
+  },
+  {
+    "pt": "morar",
+    "example": "Eu vou morar agora."
+  },
+  {
+    "pt": "morder",
+    "example": "Eu vou morder agora."
+  },
+  {
+    "pt": "mostrar",
+    "example": "Eu vou mostrar agora."
+  },
+  {
+    "pt": "mudar",
+    "example": "Eu vou mudar agora."
+  },
+  {
+    "pt": "nadar",
+    "example": "Eu vou nadar agora."
+  },
+  {
+    "pt": "notar",
+    "example": "Eu vou notar agora."
+  },
+  {
+    "pt": "oferecer",
+    "example": "Eu vou oferecer agora."
+  },
+  {
+    "pt": "olhar",
+    "example": "Eu vou olhar agora."
+  },
+  {
+    "pt": "omitir",
+    "example": "Eu vou omitir agora."
+  },
+  {
+    "pt": "organizar",
+    "example": "Eu vou organizar agora."
+  },
+  {
+    "pt": "ouvir",
+    "example": "Eu vou ouvir agora."
+  },
+  {
+    "pt": "parar",
+    "example": "Eu vou parar agora."
+  },
+  {
+    "pt": "parecer",
+    "example": "Eu vou parecer agora."
+  },
+  {
+    "pt": "participar",
+    "example": "Eu vou participar agora."
+  },
+  {
+    "pt": "partir",
+    "example": "Eu vou partir agora."
+  },
+  {
+    "pt": "passar",
+    "example": "Eu vou passar agora."
+  },
+  {
+    "pt": "perder",
+    "example": "Eu vou perder agora."
+  },
+  {
+    "pt": "perguntar",
+    "example": "Eu vou perguntar agora."
+  },
+  {
+    "pt": "permitir",
+    "example": "Eu vou permitir agora."
+  },
+  {
+    "pt": "persistir",
+    "example": "Eu vou persistir agora."
+  },
+  {
+    "pt": "pintar",
+    "example": "Eu vou pintar agora."
+  },
+  {
+    "pt": "poder",
+    "example": "Eu vou poder agora."
+  },
+  {
+    "pt": "polir",
+    "example": "Eu vou polir agora."
+  },
+  {
+    "pt": "precisar",
+    "example": "Eu vou precisar agora."
+  },
+  {
+    "pt": "preferir",
+    "example": "Eu vou preferir agora."
+  },
+  {
+    "pt": "preparar",
+    "example": "Eu vou preparar agora."
+  },
+  {
+    "pt": "produzir",
+    "example": "Eu vou produzir agora."
+  },
+  {
+    "pt": "progredir",
+    "example": "Eu vou progredir agora."
+  },
+  {
+    "pt": "proibir",
+    "example": "Eu vou proibir agora."
+  },
+  {
+    "pt": "prometer",
+    "example": "Eu vou prometer agora."
+  },
+  {
+    "pt": "proteger",
+    "example": "Eu vou proteger agora."
+  },
+  {
+    "pt": "provar",
+    "example": "Eu vou provar agora."
+  },
+  {
+    "pt": "puxar",
+    "example": "Eu vou puxar agora."
+  },
+  {
+    "pt": "querer",
+    "example": "Eu vou querer agora."
+  },
+  {
+    "pt": "receber",
+    "example": "Eu vou receber agora."
+  },
+  {
+    "pt": "recusar",
+    "example": "Eu vou recusar agora."
+  },
+  {
+    "pt": "reduzir",
+    "example": "Eu vou reduzir agora."
+  },
+  {
+    "pt": "render",
+    "example": "Eu vou render agora."
+  },
+  {
+    "pt": "reparar",
+    "example": "Eu vou reparar agora."
+  },
+  {
+    "pt": "repetir",
+    "example": "Eu vou repetir agora."
+  },
+  {
+    "pt": "reservar",
+    "example": "Eu vou reservar agora."
+  },
+  {
+    "pt": "resistir",
+    "example": "Eu vou resistir agora."
+  },
+  {
+    "pt": "responder",
+    "example": "Eu vou responder agora."
+  },
+  {
+    "pt": "resultar",
+    "example": "Eu vou resultar agora."
+  },
+  {
+    "pt": "riscar",
+    "example": "Eu vou riscar agora."
+  },
+  {
+    "pt": "saber",
+    "example": "Eu vou saber agora."
+  },
+  {
+    "pt": "salvar",
+    "example": "Eu vou salvar agora."
+  },
+  {
+    "pt": "secar",
+    "example": "Eu vou secar agora."
+  },
+  {
+    "pt": "seguir",
+    "example": "Eu vou seguir agora."
+  },
+  {
+    "pt": "sentar",
+    "example": "Eu vou sentar agora."
+  },
+  {
+    "pt": "sentir",
+    "example": "Eu vou sentir agora."
+  },
+  {
+    "pt": "ser",
+    "example": "Eu vou ser agora."
+  },
+  {
+    "pt": "servir",
+    "example": "Eu vou servir agora."
+  },
+  {
+    "pt": "sorrir",
+    "example": "Eu vou sorrir agora."
+  },
+  {
+    "pt": "subir",
+    "example": "Eu vou subir agora."
+  },
+  {
+    "pt": "substituir",
+    "example": "Eu vou substituir agora."
+  },
+  {
+    "pt": "sugerir",
+    "example": "Eu vou sugerir agora."
+  },
+  {
+    "pt": "sumir",
+    "example": "Eu vou sumir agora."
+  },
+  {
+    "pt": "surgir",
+    "example": "Eu vou surgir agora."
+  },
+  {
+    "pt": "temer",
+    "example": "Eu vou temer agora."
+  },
+  {
+    "pt": "tentar",
+    "example": "Eu vou tentar agora."
+  },
+  {
+    "pt": "ter",
+    "example": "Eu vou ter agora."
+  },
+  {
+    "pt": "terminar",
+    "example": "Eu vou terminar agora."
+  },
+  {
+    "pt": "tocar",
+    "example": "Eu vou tocar agora."
+  },
+  {
+    "pt": "trabalhar",
+    "example": "Eu vou trabalhar agora."
+  },
+  {
+    "pt": "traduzir",
+    "example": "Eu vou traduzir agora."
+  },
+  {
+    "pt": "transmitir",
+    "example": "Eu vou transmitir agora."
+  },
+  {
+    "pt": "trazer",
+    "example": "Eu vou trazer agora."
+  },
+  {
+    "pt": "treinar",
+    "example": "Eu vou treinar agora."
+  },
+  {
+    "pt": "unir",
+    "example": "Eu vou unir agora."
+  },
+  {
+    "pt": "usar",
+    "example": "Eu vou usar agora."
+  },
+  {
+    "pt": "valer",
+    "example": "Eu vou valer agora."
+  },
+  {
+    "pt": "vencer",
+    "example": "Eu vou vencer agora."
+  },
+  {
+    "pt": "vender",
+    "example": "Eu vou vender agora."
+  },
+  {
+    "pt": "ver",
+    "example": "Eu vou ver agora."
+  },
+  {
+    "pt": "vestir",
+    "example": "Eu vou vestir agora."
+  },
+  {
+    "pt": "viajar",
+    "example": "Eu vou viajar agora."
+  },
+  {
+    "pt": "visitar",
+    "example": "Eu vou visitar agora."
+  },
+  {
+    "pt": "viver",
+    "example": "Eu vou viver agora."
+  },
+  {
+    "pt": "voltar",
+    "example": "Eu vou voltar agora."
+  }
+]

@@ -1,0 +1,186 @@
+{
+  "id": "pt-a2-match-verbs-mixed-pronouns-010",
+  "title": "Match Verbs — Mixed Tenses + Pronouns — PT → EN",
+  "questions": [
+    {
+      "id": "mixp-001",
+      "type": "match",
+      "prompt": "Mistura (tempos + pronomes): liga a forma verbal em português ao significado em inglês.",
+      "left": [
+        { "id": "l1", "text": "eu falo" },
+        { "id": "l2", "text": "tu falaste" },
+        { "id": "l3", "text": "você falará" },
+        { "id": "l4", "text": "nós falamos" }
+      ],
+      "right": [
+        { "id": "r1", "text": "I speak" },
+        { "id": "r2", "text": "you (tu) spoke" },
+        { "id": "r3", "text": "you (você) will speak" },
+        { "id": "r4", "text": "we speak" }
+      ],
+      "correctPairs": { "l1": "r1", "l2": "r2", "l3": "r3", "l4": "r4" }
+    },
+    {
+      "id": "mixp-002",
+      "type": "match",
+      "prompt": "Mistura (tempos + pronomes): liga a forma verbal em português ao significado em inglês.",
+      "left": [
+        { "id": "l1", "text": "eu como" },
+        { "id": "l2", "text": "tu comeste" },
+        { "id": "l3", "text": "nós comeremos" },
+        { "id": "l4", "text": "vocês comem" }
+      ],
+      "right": [
+        { "id": "r1", "text": "I eat" },
+        { "id": "r2", "text": "you all (vocês) eat" },
+        { "id": "r3", "text": "we will eat" },
+        { "id": "r4", "text": "you (tu) ate" }
+      ],
+      "correctPairs": { "l1": "r1", "l2": "r4", "l3": "r3", "l4": "r2" }
+    },
+    {
+      "id": "mixp-003",
+      "type": "match",
+      "prompt": "Mistura (tempos + pronomes): liga a forma verbal em português ao significado em inglês.",
+      "left": [
+        { "id": "l1", "text": "você bebe" },
+        { "id": "l2", "text": "eu bebi" },
+        { "id": "l3", "text": "tu beberás" },
+        { "id": "l4", "text": "nós bebemos" }
+      ],
+      "right": [
+        { "id": "r1", "text": "you (você) drink" },
+        { "id": "r2", "text": "I drank" },
+        { "id": "r3", "text": "you (tu) will drink" },
+        { "id": "r4", "text": "we drink" }
+      ],
+      "correctPairs": { "l1": "r1", "l2": "r2", "l3": "r3", "l4": "r4" }
+    },
+    {
+      "id": "mixp-004",
+      "type": "match",
+      "prompt": "Mistura (tempos + pronomes): liga a forma verbal em português ao significado em inglês.",
+      "left": [
+        { "id": "l1", "text": "eu trabalho" },
+        { "id": "l2", "text": "tu trabalhaste" },
+        { "id": "l3", "text": "vocês trabalharão" },
+        { "id": "l4", "text": "nós trabalhamos" }
+      ],
+      "right": [
+        { "id": "r1", "text": "I work" },
+        { "id": "r2", "text": "you (tu) worked" },
+        { "id": "r3", "text": "you all (vocês) will work" },
+        { "id": "r4", "text": "we work" }
+      ],
+      "correctPairs": { "l1": "r1", "l2": "r2", "l3": "r3", "l4": "r4" }
+    },
+    {
+      "id": "mixp-005",
+      "type": "match",
+      "prompt": "Mistura (tempos + pronomes): liga a forma verbal em português ao significado em inglês.",
+      "left": [
+        { "id": "l1", "text": "eu vou" },
+        { "id": "l2", "text": "tu foste" },
+        { "id": "l3", "text": "você irá" },
+        { "id": "l4", "text": "nós iremos" }
+      ],
+      "right": [
+        { "id": "r1", "text": "I go" },
+        { "id": "r2", "text": "you (tu) went" },
+        { "id": "r3", "text": "you (você) will go" },
+        { "id": "r4", "text": "we will go" }
+      ],
+      "correctPairs": { "l1": "r1", "l2": "r2", "l3": "r3", "l4": "r4" }
+    },
+    {
+      "id": "mixp-006",
+      "type": "match",
+      "prompt": "Mistura (tempos + pronomes): liga a forma verbal em português ao significado em inglês.",
+      "left": [
+        { "id": "l1", "text": "eu vejo" },
+        { "id": "l2", "text": "você viu" },
+        { "id": "l3", "text": "tu verás" },
+        { "id": "l4", "text": "vocês verão" }
+      ],
+      "right": [
+        { "id": "r1", "text": "I see" },
+        { "id": "r2", "text": "you (você) saw" },
+        { "id": "r3", "text": "you (tu) will see" },
+        { "id": "r4", "text": "you all (vocês) will see" }
+      ],
+      "correctPairs": { "l1": "r1", "l2": "r2", "l3": "r3", "l4": "r4" }
+    },
+    {
+      "id": "mixp-007",
+      "type": "match",
+      "prompt": "Mistura (tempos + pronomes): liga a forma verbal em português ao significado em inglês.",
+      "left": [
+        { "id": "l1", "text": "eu tenho" },
+        { "id": "l2", "text": "nós tivemos" },
+        { "id": "l3", "text": "tu terás" },
+        { "id": "l4", "text": "você terá" }
+      ],
+      "right": [
+        { "id": "r1", "text": "I have" },
+        { "id": "r2", "text": "we had" },
+        { "id": "r3", "text": "you (tu) will have" },
+        { "id": "r4", "text": "you (você) will have" }
+      ],
+      "correctPairs": { "l1": "r1", "l2": "r2", "l3": "r3", "l4": "r4" }
+    },
+    {
+      "id": "mixp-008",
+      "type": "match",
+      "prompt": "Mistura (tempos + pronomes): liga a forma verbal em português ao significado em inglês.",
+      "left": [
+        { "id": "l1", "text": "eu faço" },
+        { "id": "l2", "text": "tu fizeste" },
+        { "id": "l3", "text": "vocês farão" },
+        { "id": "l4", "text": "nós faremos" }
+      ],
+      "right": [
+        { "id": "r1", "text": "I do / I make" },
+        { "id": "r2", "text": "you (tu) did / made" },
+        { "id": "r3", "text": "you all (vocês) will do / make" },
+        { "id": "r4", "text": "we will do / make" }
+      ],
+      "correctPairs": { "l1": "r1", "l2": "r2", "l3": "r3", "l4": "r4" }
+    },
+    {
+      "id": "mixp-009",
+      "type": "match",
+      "prompt": "Mistura (tempos + pronomes): liga a forma verbal em português ao significado em inglês.",
+      "left": [
+        { "id": "l1", "text": "eu posso" },
+        { "id": "l2", "text": "você pôde" },
+        { "id": "l3", "text": "tu poderás" },
+        { "id": "l4", "text": "nós poderemos" }
+      ],
+      "right": [
+        { "id": "r1", "text": "I can" },
+        { "id": "r2", "text": "you (você) could" },
+        { "id": "r3", "text": "you (tu) will be able to" },
+        { "id": "r4", "text": "we will be able to" }
+      ],
+      "correctPairs": { "l1": "r1", "l2": "r2", "l3": "r3", "l4": "r4" }
+    },
+    {
+      "id": "mixp-010",
+      "type": "match",
+      "prompt": "Mistura (tempos + pronomes): liga a forma verbal em português ao significado em inglês.",
+      "left": [
+        { "id": "l1", "text": "eu quero" },
+        { "id": "l2", "text": "tu quiseste" },
+        { "id": "l3", "text": "você quererá" },
+        { "id": "l4", "text": "vocês querem" }
+      ],
+      "right": [
+        { "id": "r1", "text": "I want" },
+        { "id": "r2", "text": "you (tu) wanted" },
+        { "id": "r3", "text": "you (você) will want" },
+        { "id": "r4", "text": "you all (vocês) want" }
+      ],
+      "correctPairs": { "l1": "r1", "l2": "r2", "l3": "r3", "l4": "r4" }
+    }
+  ]
+}

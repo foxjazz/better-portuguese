@@ -1,0 +1,479 @@
+[
+  {
+    "verb": "sair",
+    "translation": "to leave",
+    "conjugations": {
+      "eu": { "present": "saio", "past": "saí", "future": "sairei", "imperfect": "saía", "preterite": "saí", "conditional": "sairia" },
+      "tu": { "present": "sais", "past": "saíste", "future": "sairás", "imperfect": "saías", "preterite": "saíste", "conditional": "sairias" },
+      "você": { "present": "sai", "past": "saiu", "future": "sairá", "imperfect": "saía", "preterite": "saiu", "conditional": "sairia" },
+      "nós": { "present": "saímos", "past": "saímos", "future": "sairemos", "imperfect": "saíamos", "preterite": "saímos", "conditional": "sairíamos" },
+      "vocês": { "present": "saem", "past": "saíram", "future": "sairão", "imperfect": "saíam", "preterite": "saíram", "conditional": "sairiam" }
+    },
+    "examples": {
+      "eu": {
+        "present": "Eu saio cedo todos os dias.",
+        "past": "Eu saí cedo ontem.",
+        "future": "Eu sairei cedo amanhã.",
+        "imperfect": "Eu saía cedo quando era criança.",
+        "preterite": "Eu saí cedo naquela manhã.",
+        "conditional": "Eu sairia cedo se pudesse."
+      },
+      "tu": {
+        "present": "Tu sais cedo todos os dias.",
+        "past": "Tu saíste cedo ontem.",
+        "future": "Tu sairás cedo amanhã.",
+        "imperfect": "Tu saías cedo quando eras criança.",
+        "preterite": "Tu saíste cedo naquela manhã.",
+        "conditional": "Tu sairias cedo se pudesses."
+      },
+      "você": {
+        "present": "Você sai cedo todos os dias.",
+        "past": "Você saiu cedo ontem.",
+        "future": "Você sairá cedo amanhã.",
+        "imperfect": "Você saía cedo quando era criança.",
+        "preterite": "Você saiu cedo naquela manhã.",
+        "conditional": "Você sairia cedo se pudesse."
+      },
+      "nós": {
+        "present": "Nós saímos cedo todos os dias.",
+        "past": "Nós saímos cedo ontem.",
+        "future": "Nós sairemos cedo amanhã.",
+        "imperfect": "Nós saíamos cedo quando éramos crianças.",
+        "preterite": "Nós saímos cedo naquela manhã.",
+        "conditional": "Nós sairíamos cedo se pudéssemos."
+      },
+      "vocês": {
+        "present": "Vocês saem cedo todos os dias.",
+        "past": "Vocês saíram cedo ontem.",
+        "future": "Vocês sairão cedo amanhã.",
+        "imperfect": "Vocês saíam cedo quando eram crianças.",
+        "preterite": "Vocês saíram cedo naquela manhã.",
+        "conditional": "Vocês sairiam cedo se pudessem."
+      }
+    }
+  },
+  {
+    "verb": "ficar",
+    "translation": "to stay / become",
+    "conjugations": {
+      "eu": { "present": "fico", "past": "fiquei", "future": "ficarei", "imperfect": "ficava", "preterite": "fiquei", "conditional": "ficaria" },
+      "tu": { "present": "ficas", "past": "ficaste", "future": "ficarás", "imperfect": "ficavas", "preterite": "ficaste", "conditional": "ficarias" },
+      "você": { "present": "fica", "past": "ficou", "future": "ficará", "imperfect": "ficava", "preterite": "ficou", "conditional": "ficaria" },
+      "nós": { "present": "ficamos", "past": "ficamos", "future": "ficaremos", "imperfect": "ficávamos", "preterite": "ficamos", "conditional": "ficaríamos" },
+      "vocês": { "present": "ficam", "past": "ficaram", "future": "ficarão", "imperfect": "ficavam", "preterite": "ficaram", "conditional": "ficariam" }
+    },
+    "examples": {
+      "eu": {
+        "present": "Eu fico em casa hoje.",
+        "past": "Eu fiquei em casa ontem.",
+        "future": "Eu ficarei em casa amanhã.",
+        "imperfect": "Eu ficava em casa aos domingos.",
+        "preterite": "Eu fiquei em casa naquela noite.",
+        "conditional": "Eu ficaria em casa se estivesse a chover."
+      },
+      "tu": {
+        "present": "Tu ficas em casa hoje.",
+        "past": "Tu ficaste em casa ontem.",
+        "future": "Tu ficarás em casa amanhã.",
+        "imperfect": "Tu ficavas em casa aos domingos.",
+        "preterite": "Tu ficaste em casa naquela noite.",
+        "conditional": "Tu ficarias em casa se estivesse a chover."
+      },
+      "você": {
+        "present": "Você fica em casa hoje.",
+        "past": "Você ficou em casa ontem.",
+        "future": "Você ficará em casa amanhã.",
+        "imperfect": "Você ficava em casa aos domingos.",
+        "preterite": "Você ficou em casa naquela noite.",
+        "conditional": "Você ficaria em casa se estivesse a chover."
+      },
+      "nós": {
+        "present": "Nós ficamos em casa hoje.",
+        "past": "Nós ficámos em casa ontem.",
+        "future": "Nós ficaremos em casa amanhã.",
+        "imperfect": "Nós ficávamos em casa aos domingos.",
+        "preterite": "Nós ficámos em casa naquela noite.",
+        "conditional": "Nós ficaríamos em casa se estivesse a chover."
+      },
+      "vocês": {
+        "present": "Vocês ficam em casa hoje.",
+        "past": "Vocês ficaram em casa ontem.",
+        "future": "Vocês ficarão em casa amanhã.",
+        "imperfect": "Vocês ficavam em casa aos domingos.",
+        "preterite": "Vocês ficaram em casa naquela noite.",
+        "conditional": "Vocês ficariam em casa se estivesse a chover."
+      }
+    }
+  },
+  {
+    "verb": "pensar",
+    "translation": "to think",
+    "conjugations": {
+      "eu": { "present": "penso", "past": "pensei", "future": "pensarei", "imperfect": "pensava", "preterite": "pensei", "conditional": "pensaria" },
+      "tu": { "present": "pensas", "past": "pensaste", "future": "pensarás", "imperfect": "pensavas", "preterite": "pensaste", "conditional": "pensarias" },
+      "você": { "present": "pensa", "past": "pensou", "future": "pensará", "imperfect": "pensava", "preterite": "pensou", "conditional": "pensaria" },
+      "nós": { "present": "pensamos", "past": "pensamos", "future": "pensaremos", "imperfect": "pensávamos", "preterite": "pensamos", "conditional": "pensaríamos" },
+      "vocês": { "present": "pensam", "past": "pensaram", "future": "pensarão", "imperfect": "pensavam", "preterite": "pensaram", "conditional": "pensariam" }
+    },
+    "examples": {
+      "eu": {
+        "present": "Eu penso nisso agora.",
+        "past": "Eu pensei nisso ontem.",
+        "future": "Eu pensarei nisso mais tarde.",
+        "imperfect": "Eu pensava nisso todos os dias.",
+        "preterite": "Eu pensei nisso naquele momento.",
+        "conditional": "Eu pensaria nisso se tivesse tempo."
+      },
+      "tu": {
+        "present": "Tu pensas nisso agora.",
+        "past": "Tu pensaste nisso ontem.",
+        "future": "Tu pensarás nisso mais tarde.",
+        "imperfect": "Tu pensavas nisso todos os dias.",
+        "preterite": "Tu pensaste nisso naquele momento.",
+        "conditional": "Tu pensarias nisso se tivesses tempo."
+      },
+      "você": {
+        "present": "Você pensa nisso agora.",
+        "past": "Você pensou nisso ontem.",
+        "future": "Você pensará nisso mais tarde.",
+        "imperfect": "Você pensava nisso todos os dias.",
+        "preterite": "Você pensou nisso naquele momento.",
+        "conditional": "Você pensaria nisso se tivesse tempo."
+      },
+      "nós": {
+        "present": "Nós pensamos nisso agora.",
+        "past": "Nós pensámos nisso ontem.",
+        "future": "Nós pensaremos nisso mais tarde.",
+        "imperfect": "Nós pensávamos nisso todos os dias.",
+        "preterite": "Nós pensámos nisso naquele momento.",
+        "conditional": "Nós pensaríamos nisso se tivéssemos tempo."
+      },
+      "vocês": {
+        "present": "Vocês pensam nisso agora.",
+        "past": "Vocês pensaram nisso ontem.",
+        "future": "Vocês pensarão nisso mais tarde.",
+        "imperfect": "Vocês pensavam nisso todos os dias.",
+        "preterite": "Vocês pensaram nisso naquele momento.",
+        "conditional": "Vocês pensariam nisso se tivessem tempo."
+      }
+    }
+  },
+  {
+    "verb": "começar",
+    "translation": "to start",
+    "conjugations": {
+      "eu": { "present": "começo", "past": "comecei", "future": "começarei", "imperfect": "começava", "preterite": "comecei", "conditional": "começaria" },
+      "tu": { "present": "começas", "past": "começaste", "future": "começarás", "imperfect": "começavas", "preterite": "começaste", "conditional": "começarias" },
+      "você": { "present": "começa", "past": "começou", "future": "começará", "imperfect": "começava", "preterite": "começou", "conditional": "começaria" },
+      "nós": { "present": "começamos", "past": "começamos", "future": "começaremos", "imperfect": "começávamos", "preterite": "começamos", "conditional": "começaríamos" },
+      "vocês": { "present": "começam", "past": "começaram", "future": "começarão", "imperfect": "começavam", "preterite": "começaram", "conditional": "começariam" }
+    },
+    "examples": {
+      "eu": {
+        "present": "Eu começo o trabalho cedo.",
+        "past": "Eu comecei o trabalho ontem.",
+        "future": "Eu começarei o trabalho amanhã.",
+        "imperfect": "Eu começava o trabalho cedo.",
+        "preterite": "Eu comecei o trabalho naquela manhã.",
+        "conditional": "Eu começaria o trabalho se tivesse tempo."
+      },
+      "tu": {
+        "present": "Tu começas o trabalho cedo.",
+        "past": "Tu começaste o trabalho ontem.",
+        "future": "Tu começarás o trabalho amanhã.",
+        "imperfect": "Tu começavas o trabalho cedo.",
+        "preterite": "Tu começaste o trabalho naquela manhã.",
+        "conditional": "Tu começarias o trabalho se tivesses tempo."
+      },
+      "você": {
+        "present": "Você começa o trabalho cedo.",
+        "past": "Você começou o trabalho ontem.",
+        "future": "Você começará o trabalho amanhã.",
+        "imperfect": "Você começava o trabalho cedo.",
+        "preterite": "Você começou o trabalho naquela manhã.",
+        "conditional": "Você começaria o trabalho se tivesse tempo."
+      },
+      "nós": {
+        "present": "Nós começamos o trabalho cedo.",
+        "past": "Nós começámos o trabalho ontem.",
+        "future": "Nós começaremos o trabalho amanhã.",
+        "imperfect": "Nós começávamos o trabalho cedo.",
+        "preterite": "Nós começámos o trabalho naquela manhã.",
+        "conditional": "Nós começaríamos o trabalho se tivéssemos tempo."
+      },
+      "vocês": {
+        "present": "Vocês começam o trabalho cedo.",
+        "past": "Vocês começaram o trabalho ontem.",
+        "future": "Vocês começarão o trabalho amanhã.",
+        "imperfect": "Vocês começavam o trabalho cedo.",
+        "preterite": "Vocês começaram o trabalho naquela manhã.",
+        "conditional": "Vocês começariam o trabalho se tivessem tempo."
+      }
+    }
+  },
+  {
+    "verb": "pagar",
+    "translation": "to pay",
+    "conjugations": {
+      "eu": { "present": "pago", "past": "paguei", "future": "pagarei", "imperfect": "pagava", "preterite": "paguei", "conditional": "pagaria" },
+      "tu": { "present": "pagas", "past": "pagaste", "future": "pagarás", "imperfect": "pagavas", "preterite": "pagaste", "conditional": "pagarias" },
+      "você": { "present": "paga", "past": "pagou", "future": "pagará", "imperfect": "pagava", "preterite": "pagou", "conditional": "pagaria" },
+      "nós": { "present": "pagamos", "past": "pagamos", "future": "pagaremos", "imperfect": "pagávamos", "preterite": "pagamos", "conditional": "pagaríamos" },
+      "vocês": { "present": "pagam", "past": "pagaram", "future": "pagarão", "imperfect": "pagavam", "preterite": "pagaram", "conditional": "pagariam" }
+    },
+    "examples": {
+      "eu": {
+        "present": "Eu pago a conta agora.",
+        "past": "Eu paguei a conta ontem.",
+        "future": "Eu pagarei a conta amanhã.",
+        "imperfect": "Eu pagava a conta em dinheiro.",
+        "preterite": "Eu paguei a conta naquela noite.",
+        "conditional": "Eu pagaria a conta se tivesse dinheiro."
+      },
+      "tu": {
+        "present": "Tu pagas a conta agora.",
+        "past": "Tu pagaste a conta ontem.",
+        "future": "Tu pagarás a conta amanhã.",
+        "imperfect": "Tu pagavas a conta em dinheiro.",
+        "preterite": "Tu pagaste a conta naquela noite.",
+        "conditional": "Tu pagarias a conta se tivesses dinheiro."
+      },
+      "você": {
+        "present": "Você paga a conta agora.",
+        "past": "Você pagou a conta ontem.",
+        "future": "Você pagará a conta amanhã.",
+        "imperfect": "Você pagava a conta em dinheiro.",
+        "preterite": "Você pagou a conta naquela noite.",
+        "conditional": "Você pagaria a conta se tivesse dinheiro."
+      },
+      "nós": {
+        "present": "Nós pagamos a conta agora.",
+        "past": "Nós pagámos a conta ontem.",
+        "future": "Nós pagaremos a conta amanhã.",
+        "imperfect": "Nós pagávamos a conta em dinheiro.",
+        "preterite": "Nós pagámos a conta naquela noite.",
+        "conditional": "Nós pagaríamos a conta se tivéssemos dinheiro."
+      },
+      "vocês": {
+        "present": "Vocês pagam a conta agora.",
+        "past": "Vocês pagaram a conta ontem.",
+        "future": "Vocês pagarão a conta amanhã.",
+        "imperfect": "Vocês pagavam a conta em dinheiro.",
+        "preterite": "Vocês pagaram a conta naquela noite.",
+        "conditional": "Vocês pagariam a conta se tivessem dinheiro."
+      }
+    }
+  },
+  {
+    "verb": "ligar",
+    "translation": "to call / turn on",
+    "conjugations": {
+      "eu": { "present": "ligo", "past": "liguei", "future": "ligarei", "imperfect": "ligava", "preterite": "liguei", "conditional": "ligaria" },
+      "tu": { "present": "ligas", "past": "ligaste", "future": "ligarás", "imperfect": "ligavas", "preterite": "ligaste", "conditional": "ligarias" },
+      "você": { "present": "liga", "past": "ligou", "future": "ligará", "imperfect": "ligava", "preterite": "ligou", "conditional": "ligaria" },
+      "nós": { "present": "ligamos", "past": "ligamos", "future": "ligaremos", "imperfect": "ligávamos", "preterite": "ligamos", "conditional": "ligaríamos" },
+      "vocês": { "present": "ligam", "past": "ligaram", "future": "ligarão", "imperfect": "ligavam", "preterite": "ligaram", "conditional": "ligariam" }
+    },
+    "examples": {
+      "eu": {
+        "present": "Eu ligo para ti agora.",
+        "past": "Eu liguei para ti ontem.",
+        "future": "Eu ligarei para ti amanhã.",
+        "imperfect": "Eu ligava para ti todos os dias.",
+        "preterite": "Eu liguei para ti naquela manhã.",
+        "conditional": "Eu ligaria para ti se tivesse tempo."
+      },
+      "tu": {
+        "present": "Tu ligas para mim agora.",
+        "past": "Tu ligaste para mim ontem.",
+        "future": "Tu ligarás para mim amanhã.",
+        "imperfect": "Tu ligavas para mim todos os dias.",
+        "preterite": "Tu ligaste para mim naquela manhã.",
+        "conditional": "Tu ligarias para mim se tivesses tempo."
+      },
+      "você": {
+        "present": "Você liga para mim agora.",
+        "past": "Você ligou para mim ontem.",
+        "future": "Você ligará para mim amanhã.",
+        "imperfect": "Você ligava para mim todos os dias.",
+        "preterite": "Você ligou para mim naquela manhã.",
+        "conditional": "Você ligaria para mim se tivesse tempo."
+      },
+      "nós": {
+        "present": "Nós ligamos para ti agora.",
+        "past": "Nós ligámos para ti ontem.",
+        "future": "Nós ligaremos para ti amanhã.",
+        "imperfect": "Nós ligávamos para ti todos os dias.",
+        "preterite": "Nós ligámos para ti naquela manhã.",
+        "conditional": "Nós ligaríamos para ti se tivéssemos tempo."
+      },
+      "vocês": {
+        "present": "Vocês ligam para mim agora.",
+        "past": "Vocês ligaram para mim ontem.",
+        "future": "Vocês ligarão para mim amanhã.",
+        "imperfect": "Vocês ligavam para mim todos os dias.",
+        "preterite": "Vocês ligaram para mim naquela manhã.",
+        "conditional": "Vocês ligariam para mim se tivessem tempo."
+      }
+    }
+  },
+  {
+    "verb": "dar",
+    "translation": "to give",
+    "conjugations": {
+      "eu": { "present": "dou", "past": "dei", "future": "darei", "imperfect": "dava", "preterite": "dei", "conditional": "daria" },
+      "tu": { "present": "dás", "past": "deiste", "future": "darás", "imperfect": "davas", "preterite": "deiste", "conditional": "darias" },
+      "você": { "present": "dá", "past": "deu", "future": "dará", "imperfect": "dava", "preterite": "deu", "conditional": "daria" },
+      "nós": { "present": "damos", "past": "demos", "future": "daremos", "imperfect": "dávamos", "preterite": "demos", "conditional": "daríamos" },
+      "vocês": { "present": "dão", "past": "deram", "future": "darão", "imperfect": "davam", "preterite": "deram", "conditional": "dariam" }
+    },
+    "examples": {
+      "eu": {
+        "present": "Eu dou um bolo ao meu amigo.",
+        "past": "Eu dei um bolo ontem.",
+        "future": "Eu darei um bolo amanhã.",
+        "imperfect": "Eu dava bolos no Natal.",
+        "preterite": "Eu dei um bolo naquela tarde.",
+        "conditional": "Eu daria um bolo se pudesse."
+      },
+      "tu": {
+        "present": "Tu dás um bolo ao teu amigo.",
+        "past": "Tu deste um bolo ontem.",
+        "future": "Tu darás um bolo amanhã.",
+        "imperfect": "Tu davas bolos no Natal.",
+        "preterite": "Tu deste um bolo naquela tarde.",
+        "conditional": "Tu darias um bolo se pudesses."
+      },
+      "você": {
+        "present": "Você dá um bolo ao seu amigo.",
+        "past": "Você deu um bolo ontem.",
+        "future": "Você dará um bolo amanhã.",
+        "imperfect": "Você dava bolos no Natal.",
+        "preterite": "Você deu um bolo naquela tarde.",
+        "conditional": "Você daria um bolo se pudesse."
+      },
+      "nós": {
+        "present": "Nós damos um bolo ao nosso amigo.",
+        "past": "Nós demos um bolo ontem.",
+        "future": "Nós daremos um bolo amanhã.",
+        "imperfect": "Nós dávamos bolos no Natal.",
+        "preterite": "Nós demos um bolo naquela tarde.",
+        "conditional": "Nós daríamos um bolo se pudéssemos."
+      },
+      "vocês": {
+        "present": "Vocês dão um bolo ao vosso amigo.",
+        "past": "Vocês deram um bolo ontem.",
+        "future": "Vocês darão um bolo amanhã.",
+        "imperfect": "Vocês davam bolos no Natal.",
+        "preterite": "Vocês deram um bolo naquela tarde.",
+        "conditional": "Vocês dariam um bolo se pudessem."
+      }
+    }
+  },
+  {
+    "verb": "estar",
+    "translation": "to be (temporary)",
+    "conjugations": {
+      "eu": { "present": "estou", "past": "estive", "future": "estarei", "imperfect": "estava", "preterite": "estive", "conditional": "estaria" },
+      "tu": { "present": "estás", "past": "estiveste", "future": "estarás", "imperfect": "estavas", "preterite": "estiveste", "conditional": "estarias" },
+      "você": { "present": "está", "past": "esteve", "future": "estará", "imperfect": "estava", "preterite": "esteve", "conditional": "estaria" },
+      "nós": { "present": "estamos", "past": "estivemos", "future": "estaremos", "imperfect": "estávamos", "preterite": "estivemos", "conditional": "estaríamos" },
+      "vocês": { "present": "estão", "past": "estiveram", "future": "estarão", "imperfect": "estavam", "preterite": "estiveram", "conditional": "estariam" }
+    },
+    "examples": {
+      "eu": {
+        "present": "Eu estou-me a preparar agora.",
+        "past": "Eu estive em casa ontem.",
+        "future": "Eu estarei em casa amanhã.",
+        "imperfect": "Eu estava em casa ao fim da tarde.",
+        "preterite": "Eu estive em casa naquela noite.",
+        "conditional": "Eu estaria em casa se não tivesse trabalho."
+      },
+      "tu": {
+        "present": "Tu estás-te a preparar agora.",
+        "past": "Tu estiveste em casa ontem.",
+        "future": "Tu estarás em casa amanhã.",
+        "imperfect": "Tu estavas em casa ao fim da tarde.",
+        "preterite": "Tu estiveste em casa naquela noite.",
+        "conditional": "Tu estarias em casa se não tivesses trabalho."
+      },
+      "você": {
+        "present": "Você está-se a preparar agora.",
+        "past": "Você esteve em casa ontem.",
+        "future": "Você estará em casa amanhã.",
+        "imperfect": "Você estava em casa ao fim da tarde.",
+        "preterite": "Você esteve em casa naquela noite.",
+        "conditional": "Você estaria em casa se não tivesse trabalho."
+      },
+      "nós": {
+        "present": "Nós estamos-nos a preparar agora.",
+        "past": "Nós estivemos em casa ontem.",
+        "future": "Nós estaremos em casa amanhã.",
+        "imperfect": "Nós estávamos em casa ao fim da tarde.",
+        "preterite": "Nós estivemos em casa naquela noite.",
+        "conditional": "Nós estaríamos em casa se não tivéssemos trabalho."
+      },
+      "vocês": {
+        "present": "Vocês estão-se a preparar agora.",
+        "past": "Vocês estiveram em casa ontem.",
+        "future": "Vocês estarão em casa amanhã.",
+        "imperfect": "Vocês estavam em casa ao fim da tarde.",
+        "preterite": "Vocês estiveram em casa naquela noite.",
+        "conditional": "Vocês estariam em casa se não tivessem trabalho."
+      }
+    }
+  },
+  {
+    "verb": "vir",
+    "translation": "to come",
+    "conjugations": {
+      "eu": { "present": "venho", "past": "vim", "future": "virei", "imperfect": "vinha", "preterite": "vim", "conditional": "viria" },
+      "tu": { "present": "vens", "past": "vieste", "future": "virás", "imperfect": "vinhas", "preterite": "vieste", "conditional": "virias" },
+      "você": { "present": "vem", "past": "veio", "future": "virá", "imperfect": "vinha", "preterite": "veio", "conditional": "viria" },
+      "nós": { "present": "vimos", "past": "viemos", "future": "viremos", "imperfect": "vínhamos", "preterite": "viemos", "conditional": "viríamos" },
+      "vocês": { "present": "vêm", "past": "vieram", "future": "virão", "imperfect": "vinham", "preterite": "vieram", "conditional": "viriam" }
+    },
+    "examples": {
+      "eu": {
+        "present": "Eu venho cedo todos os dias.",
+        "past": "Eu vim cedo ontem.",
+        "future": "Eu virei cedo amanhã.",
+        "imperfect": "Eu vinha cedo quando era criança.",
+        "preterite": "Eu vim cedo naquela manhã.",
+        "conditional": "Eu viria cedo se pudesse."
+      },
+      "tu": {
+        "present": "Tu vens cedo todos os dias.",
+        "past": "Tu vieste cedo ontem.",
+        "future": "Tu virás cedo amanhã.",
+        "imperfect": "Tu vinhas cedo quando eras criança.",
+        "preterite": "Tu vieste cedo naquela manhã.",
+        "conditional": "Tu virias cedo se pudesses."
+      },
+      "você": {
+        "present": "Você vem cedo todos os dias.",
+        "past": "Você veio cedo ontem.",
+        "future": "Você virá cedo amanhã.",
+        "imperfect": "Você vinha cedo quando era criança.",
+        "preterite": "Você veio cedo naquela manhã.",
+        "conditional": "Você viria cedo se pudesse."
+      },
+      "nós": {
+        "present": "Nós vimos cedo todos os dias.",
+        "past": "Nós viemos cedo ontem.",
+        "future": "Nós viremos cedo amanhã.",
+        "imperfect": "Nós vínhamos cedo quando éramos crianças.",
+        "preterite": "Nós viemos cedo naquela manhã.",
+        "conditional": "Nós viríamos cedo se pudéssemos."
+      },
+      "vocês": {
+        "present": "Vocês vêm cedo todos os dias.",
+        "past": "Vocês vieram cedo ontem.",
+        "future": "Vocês virão cedo amanhã.",
+        "imperfect": "Vocês vinham cedo quando eram crianças.",
+        "preterite": "Vocês vieram cedo naquela manhã.",
+        "conditional": "Vocês viriam cedo se pudessem."
+      }
+    }
+  }
+]

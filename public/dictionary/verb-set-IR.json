@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "verb": "abrir",
+    "translation": "to open",
+    "conjugations": {
+      "eu": { "present": "abro", "imperfect": "abria", "preterite": "abri", "pluperfect": "abrera", "future": "abrirei", "conditional": "abriria" },
+      "tu": { "present": "abres", "imperfect": "abrias", "preterite": "abriste", "pluperfect": "abreras", "future": "abrirás", "conditional": "abririas" },
+      "você": { "present": "abre", "imperfect": "abria", "preterite": "abriu", "pluperfect": "abrera", "future": "abrirá", "conditional": "abriria" },
+      "nós": { "present": "abrimos", "imperfect": "abríamos", "preterite": "abrimos", "pluperfect": "abréramos", "future": "abriremos", "conditional": "abriríamos" },
+      "vocês": { "present": "abrem", "imperfect": "abriam", "preterite": "abriram", "pluperfect": "abriram", "future": "abrirão", "conditional": "abririam" }
+    }
+  },
+  {
+    "id": 2,
+    "verb": "assistir",
+    "translation": "to watch / attend",
+    "conjugations": {
+      "eu": { "present": "assisto", "imperfect": "assistia", "preterite": "assisti", "pluperfect": "assistera", "future": "assistirei", "conditional": "assistiria" },
+      "tu": { "present": "assistes", "imperfect": "assistias", "preterite": "assististe", "pluperfect": "assisteras", "future": "assistirás", "conditional": "assistirias" },
+      "você": { "present": "assiste", "imperfect": "assistia", "preterite": "assistiu", "pluperfect": "assistera", "future": "assistirá", "conditional": "assistiria" },
+      "nós": { "present": "assistimos", "imperfect": "assistíamos", "preterite": "assistimos", "pluperfect": "assistéramos", "future": "assistiremos", "conditional": "assistiríamos" },
+      "vocês": { "present": "assistem", "imperfect": "assistiam", "preterite": "assistiram", "pluperfect": "assistiram", "future": "assistirão", "conditional": "assistiriam" }
+    }
+  },
+  {
+    "id": 3,
+    "verb": "decidir",
+    "translation": "to decide",
+    "conjugations": {
+      "eu": { "present": "decido", "imperfect": "decidia", "preterite": "decidi", "pluperfect": "decidera", "future": "decidirei", "conditional": "decidiria" },
+      "tu": { "present": "decides", "imperfect": "decidias", "preterite": "decidiste", "pluperfect": "decideras", "future": "decidirás", "conditional": "decidirias" },
+      "você": { "present": "decide", "imperfect": "decidia", "preterite": "decidiu", "pluperfect": "decidera", "future": "decidirá", "conditional": "decidiria" },
+      "nós": { "present": "decidimos", "imperfect": "decidíamos", "preterite": "decidimos", "pluperfect": "decidéramos", "future": "decidiremos", "conditional": "decidiríamos" },
+      "vocês": { "present": "decidem", "imperfect": "decidiam", "preterite": "decidiram", "pluperfect": "decidiram", "future": "decidirão", "conditional": "decidiriam" }
+    }
+  },
+  {
+    "id": 4,
+    "verb": "partir",
+    "translation": "to leave / depart",
+    "conjugations": {
+      "eu": { "present": "parto", "imperfect": "partia", "preterite": "parti", "pluperfect": "partera", "future": "partirei", "conditional": "partiria" },
+      "tu": { "present": "partes", "imperfect": "partias", "preterite": "partiste", "pluperfect": "parteras", "future": "partirás", "conditional": "partirias" },
+      "você": { "present": "parte", "imperfect": "partia", "preterite": "partiu", "pluperfect": "partera", "future": "partirá", "conditional": "partiria" },
+      "nós": { "present": "partimos", "imperfect": "partíamos", "preterite": "partimos", "pluperfect": "partéramos", "future": "partiremos", "conditional": "partiríamos" },
+      "vocês": { "present": "partem", "imperfect": "partiam", "preterite": "partiram", "pluperfect": "partiram", "future": "partirão", "conditional": "partiriam" }
+    }
+  },
+  {
+    "id": 5,
+    "verb": "dormir",
+    "translation": "to sleep",
+    "conjugations": {
+      "eu": { "present": "durmo", "imperfect": "dormia", "preterite": "dormi", "pluperfect": "dormera", "future": "dormirei", "conditional": "dormiria" },
+      "tu": { "present": "dormes", "imperfect": "dormias", "preterite": "dormiste", "pluperfect": "dormeras", "future": "dormirás", "conditional": "dormirias" },
+      "você": { "present": "dorme", "imperfect": "dormia", "preterite": "dormiu", "pluperfect": "dormera", "future": "dormirá", "conditional": "dormiria" },
+      "nós": { "present": "dormimos", "imperfect": "dormíamos", "preterite": "dormimos", "pluperfect": "dorméramos", "future": "dormiremos", "conditional": "dormiríamos" },
+      "vocês": { "present": "dormem", "imperfect": "dormiam", "preterite": "dormiram", "pluperfect": "dormiram", "future": "dormirão", "conditional": "dormiriam" }
+    }
+  },
+  {
+    "id": 6,
+    "verb": "existir",
+    "translation": "to exist",
+    "conjugations": {
+      "eu": { "present": "existo", "imperfect": "existia", "preterite": "existi", "pluperfect": "existera", "future": "existirei", "conditional": "existiria" },
+      "tu": { "present": "existis", "imperfect": "existias", "preterite": "exististe", "pluperfect": "existeras", "future": "existirás", "conditional": "existirias" },
+      "você": { "present": "existe", "imperfect": "existia", "preterite": "existiu", "pluperfect": "existera", "future": "existirá", "conditional": "existiria" },
+      "nós": { "present": "existimos", "imperfect": "existíamos", "preterite": "existimos", "pluperfect": "existéramos", "future": "existiremos", "conditional": "existiríamos" },
+      "vocês": { "present": "existem", "imperfect": "existiam", "preterite": "existiram", "pluperfect": "existiram", "future": "existirão", "conditional": "existiriam" }
+    }
+  },
+  {
+    "id": 7,
+    "verb": "preferir",
+    "translation": "to prefer",
+    "conjugations": {
+      "eu": { "present": "prefiro", "imperfect": "preferia", "preterite": "preferi", "pluperfect": "preferera", "future": "preferirei", "conditional": "preferiria" },
+      "tu": { "present": "preferes", "imperfect": "preferias", "preterite": "preferiste", "pluperfect": "prefereras", "future": "preferirás", "conditional": "preferirias" },
+      "você": { "present": "prefere", "imperfect": "preferia", "preterite": "preferiu", "pluperfect": "preferera", "future": "preferirá", "conditional": "preferiria" },
+      "nós": { "present": "preferimos", "imperfect": "preferíamos", "preterite": "preferimos", "pluperfect": "preferéramos", "future": "preferiremos", "conditional": "preferiríamos" },
+      "vocês": { "present": "preferem", "imperfect": "preferiam", "preterite": "preferiram", "pluperfect": "preferiram", "future": "preferirão", "conditional": "prefeririam" }
+    }
+  },
+  {
+    "id": 8,
+    "verb": "permitir",
+    "translation": "to allow",
+    "conjugations": {
+      "eu": { "present": "permito", "imperfect": "permitia", "preterite": "permiti", "pluperfect": "permitera", "future": "permitirei", "conditional": "permitiria" },
+      "tu": { "present": "permites", "imperfect": "permitias", "preterite": "permitiste", "pluperfect": "permiteras", "future": "permitirás", "conditional": "permitirias" },
+      "você": { "present": "permite", "imperfect": "permitia", "preterite": "permitiu", "pluperfect": "permitera", "future": "permitirá", "conditional": "permitiria" },
+      "nós": { "present": "permitimos", "imperfect": "permitíamos", "preterite": "permitimos", "pluperfect": "permitéramos", "future": "permitiremos", "conditional": "permitiríamos" },
+      "vocês": { "present": "permitem", "imperfect": "permitiam", "preterite": "permitiram", "pluperfect": "permitiram", "future": "permitirão", "conditional": "permitiriam" }
+    }
+  },
+  {
+    "id": 9,
+    "verb": "servir",
+    "translation": "to serve",
+    "conjugations": {
+      "eu": { "present": "sirvo", "imperfect": "servia", "preterite": "servi", "pluperfect": "servera", "future": "servirei", "conditional": "serviria" },
+      "tu": { "present": "serves", "imperfect": "servias", "preterite": "serviste", "pluperfect": "serveras", "future": "servirás", "conditional": "servirias" },
+      "você": { "present": "serve", "imperfect": "servia", "preterite": "serviu", "pluperfect": "servera", "future": "servirá", "conditional": "serviria" },
+      "nós": { "present": "servimos", "imperfect": "servíamos", "preterite": "servimos", "pluperfect": "servéramos", "future": "serviremos", "conditional": "serviríamos" },
+      "vocês": { "present": "servem", "imperfect": "serviam", "preterite": "serviram", "pluperfect": "serviram", "future": "servirão", "conditional": "serviriam" }
+    }
+  },
+  {
+    "id": 10,
+    "verb": "sentir",
+    "translation": "to feel",
+    "conjugations": {
+      "eu": { "present": "sinto", "imperfect": "sentia", "preterite": "senti", "pluperfect": "sentera", "future": "sentirei", "conditional": "sentiria" },
+      "tu": { "present": "sentes", "imperfect": "sentias", "preterite": "sentiste", "pluperfect": "senteras", "future": "sentirás", "conditional": "sentirias" },
+      "você": { "present": "sente", "imperfect": "sentia", "preterite": "sentiu", "pluperfect": "sentera", "future": "sentirá", "conditional": "sentiria" },
+      "nós": { "present": "sentimos", "imperfect": "sentíamos", "preterite": "sentimos", "pluperfect": "sentéramos", "future": "sentiremos", "conditional": "sentiríamos" },
+      "vocês": { "present": "sentem", "imperfect": "sentiam", "preterite": "sentiram", "pluperfect": "sentiram", "future": "sentirão", "conditional": "sentiriam" }
+    }
+  }
+]

@@ -1,0 +1,482 @@
+[
+  {
+    "id": 1,
+    "verb": "aprender",
+    "translation": "to learn",
+    "conjugations": {
+      "eu": { "present": "aprendo", "imperfect": "aprendia", "preterite": "aprendi", "pluperfect": "aprendera", "future": "aprenderei", "conditional": "aprenderia" },
+      "tu": { "present": "aprendes", "imperfect": "aprendias", "preterite": "aprendeste", "pluperfect": "aprenderas", "future": "aprenderás", "conditional": "aprendarias" },
+      "você": { "present": "aprende", "imperfect": "aprendia", "preterite": "aprendeu", "pluperfect": "aprendera", "future": "aprenderá", "conditional": "aprenderia" },
+      "nós": { "present": "aprendemos", "imperfect": "aprendíamos", "preterite": "aprendemos", "pluperfect": "aprendéramos", "future": "aprenderemos", "conditional": "aprenderíamos" },
+      "vocês": { "present": "aprendem", "imperfect": "aprendiam", "preterite": "aprenderam", "pluperfect": "aprenderam", "future": "aprenderão", "conditional": "aprenderiam" }
+    }
+  },
+  {
+    "id": 2,
+    "verb": "comer",
+    "translation": "to eat",
+    "conjugations": {
+      "eu": { "present": "como", "imperfect": "comia", "preterite": "comi", "pluperfect": "comera", "future": "comerei", "conditional": "comeria" },
+      "tu": { "present": "comes", "imperfect": "comias", "preterite": "comeste", "pluperfect": "comeras", "future": "comerás", "conditional": "comarias" },
+      "você": { "present": "come", "imperfect": "comia", "preterite": "comeu", "pluperfect": "comera", "future": "comerá", "conditional": "comeria" },
+      "nós": { "present": "comemos", "imperfect": "comíamos", "preterite": "comemos", "pluperfect": "coméramos", "future": "comeremos", "conditional": "comeríamos" },
+      "vocês": { "present": "comem", "imperfect": "comiam", "preterite": "comeram", "pluperfect": "comeram", "future": "comerão", "conditional": "comeriam" }
+    }
+  },
+  {
+    "id": 3,
+    "verb": "beber",
+    "translation": "to drink",
+    "conjugations": {
+      "eu": { "present": "bebo", "imperfect": "bebia", "preterite": "bebi", "pluperfect": "bebera", "future": "beberei", "conditional": "beberia" },
+      "tu": { "present": "bebes", "imperfect": "bebias", "preterite": "bebeste", "pluperfect": "beberas", "future": "beberás", "conditional": "bebarias" },
+      "você": { "present": "bebe", "imperfect": "bebia", "preterite": "bebeu", "pluperfect": "bebera", "future": "beberá", "conditional": "beberia" },
+      "nós": { "present": "bebemos", "imperfect": "bebíamos", "preterite": "bebemos", "pluperfect": "bebéramos", "future": "beberemos", "conditional": "beberíamos" },
+      "vocês": { "present": "bebem", "imperfect": "bebiam", "preterite": "beberam", "pluperfect": "beberam", "future": "beberão", "conditional": "beberiam" }
+    }
+  },
+  {
+    "id": 4,
+    "verb": "viver",
+    "translation": "to live",
+    "conjugations": {
+      "eu": { "present": "vivo", "imperfect": "vivia", "preterite": "vivi", "pluperfect": "vivera", "future": "viverei", "conditional": "viveria" },
+      "tu": { "present": "vives", "imperfect": "vivias", "preterite": "viveste", "pluperfect": "viveras", "future": "viverás", "conditional": "vivarias" },
+      "você": { "present": "vive", "imperfect": "vivia", "preterite": "viveu", "pluperfect": "vivera", "future": "viverá", "conditional": "viveria" },
+      "nós": { "present": "vivemos", "imperfect": "vivíamos", "preterite": "vivemos", "pluperfect": "vivéramos", "future": "viveremos", "conditional": "viveríamos" },
+      "vocês": { "present": "vivem", "imperfect": "viviam", "preterite": "viveram", "pluperfect": "viveram", "future": "viverão", "conditional": "viveriam" }
+    }
+  },
+  {
+    "id": 5,
+    "verb": "correr",
+    "translation": "to run",
+    "conjugations": {
+      "eu": { "present": "corro", "imperfect": "corria", "preterite": "corri", "pluperfect": "correra", "future": "correrei", "conditional": "correria" },
+      "tu": { "present": "corres", "imperfect": "corrias", "preterite": "correste", "pluperfect": "correras", "future": "correrás", "conditional": "corrarias" },
+      "você": { "present": "corre", "imperfect": "corria", "preterite": "correu", "pluperfect": "correra", "future": "correrá", "conditional": "correria" },
+      "nós": { "present": "corremos", "imperfect": "corríamos", "preterite": "corremos", "pluperfect": "corréramos", "future": "correremos", "conditional": "correríamos" },
+      "vocês": { "present": "correm", "imperfect": "corriam", "preterite": "correram", "pluperfect": "correram", "future": "correrão", "conditional": "correriam" }
+    }
+  },
+  {
+    "id": 6,
+    "verb": "vender",
+    "translation": "to sell",
+    "conjugations": {
+      "eu": { "present": "vendo", "imperfect": "vendia", "preterite": "vendi", "pluperfect": "vendera", "future": "venderei", "conditional": "venderia" },
+      "tu": { "present": "vendes", "imperfect": "vendias", "preterite": "vendeste", "pluperfect": "venderas", "future": "venderás", "conditional": "vendarias" },
+      "você": { "present": "vende", "imperfect": "vendia", "preterite": "vendeu", "pluperfect": "vendera", "future": "venderá", "conditional": "venderia" },
+      "nós": { "present": "vendemos", "imperfect": "vendíamos", "preterite": "vendemos", "pluperfect": "vendéramos", "future": "venderemos", "conditional": "venderíamos" },
+      "vocês": { "present": "vendem", "imperfect": "vendiam", "preterite": "venderam", "pluperfect": "venderam", "future": "venderão", "conditional": "venderiam" }
+    }
+  },
+  {
+    "id": 7,
+    "verb": "ler",
+    "translation": "to read",
+    "conjugations": {
+      "eu": { "present": "leio", "imperfect": "lia", "preterite": "li", "pluperfect": "lera", "future": "lerei", "conditional": "leria" },
+      "tu": { "present": "lês", "imperfect": "lias", "preterite": "leste", "pluperfect": "leras", "future": "lerás", "conditional": "larias" },
+      "você": { "present": "lê", "imperfect": "lia", "preterite": "leu", "pluperfect": "lera", "future": "lerá", "conditional": "leria" },
+      "nós": { "present": "lemos", "imperfect": "líamos", "preterite": "lemos", "pluperfect": "léramos", "future": "leremos", "conditional": "leríamos" },
+      "vocês": { "present": "leem", "imperfect": "liam", "preterite": "leram", "pluperfect": "leram", "future": "lerão", "conditional": "leriam" }
+    }
+  },
+  {
+    "id": 8,
+    "verb": "escrever",
+    "translation": "to write",
+    "conjugations": {
+      "eu": { "present": "escrevo", "imperfect": "escrevia", "preterite": "escrevi", "pluperfect": "escrevera", "future": "escreverei", "conditional": "escreveria" },
+      "tu": { "present": "escreves", "imperfect": "escrevias", "preterite": "escreveste", "pluperfect": "escreveras", "future": "escreverás", "conditional": "escrevarias" },
+      "você": { "present": "escreve", "imperfect": "escrevia", "preterite": "escreveu", "pluperfect": "escrevera", "future": "escreverá", "conditional": "escreveria" },
+      "nós": { "present": "escrevemos", "imperfect": "escrevíamos", "preterite": "escrevemos", "pluperfect": "escrevéramos", "future": "escreveremos", "conditional": "escrevíamos" },
+      "vocês": { "present": "escrevem", "imperfect": "escreviam", "preterite": "escreveram", "pluperfect": "escreveram", "future": "escreverão", "conditional": "escreviam" }
+    }
+  },
+  {
+    "id": 9,
+    "verb": "ver",
+    "translation": "to see",
+    "conjugations": {
+      "eu": { "present": "vejo", "imperfect": "via", "preterite": "vi", "pluperfect": "vera", "future": "verei", "conditional": "veria" },
+      "tu": { "present": "vês", "imperfect": "vias", "preterite": "viste", "pluperfect": "veras", "future": "verás", "conditional": "varias" },
+      "você": { "present": "vê", "imperfect": "via", "preterite": "viu", "pluperfect": "vera", "future": "verá", "conditional": "veria" },
+      "nós": { "present": "vemos", "imperfect": "víamos", "preterite": "vimos", "pluperfect": "véramos", "future": "veremos", "conditional": "veríamos" },
+      "vocês": { "present": "veem", "imperfect": "viam", "preterite": "viram", "pluperfect": "viram", "future": "verão", "conditional": "veriam" }
+    }
+  },
+  {
+    "id": 10,
+    "verb": "querer",
+    "translation": "to want",
+    "conjugations": {
+      "eu": { "present": "quero", "imperfect": "queria", "preterite": "quis", "pluperfect": "quisera", "future": "quererei", "conditional": "quereria" },
+      "tu": { "present": "queres", "imperfect": "querias", "preterite": "quiseste", "pluperfect": "quiseras", "future": "quererás", "conditional": "querarias" },
+      "você": { "present": "quer", "imperfect": "queria", "preterite": "quis", "pluperfect": "quisera", "future": "quererá", "conditional": "quereria" },
+      "nós": { "present": "queremos", "imperfect": "queríamos", "preterite": "quisemos", "pluperfect": "quiséramos", "future": "quereremos", "conditional": "queríamos" },
+      "vocês": { "present": "querem", "imperfect": "queriam", "preterite": "quiseram", "pluperfect": "quiseram", "future": "quererão", "conditional": "queriam" }
+    }
+  },
+  {
+    "id": 11,
+    "verb": "poder",
+    "translation": "to be able to / can",
+    "conjugations": {
+      "eu": { "present": "posso", "imperfect": "podia", "preterite": "pude", "pluperfect": "pudera", "future": "poderei", "conditional": "poderia" },
+      "tu": { "present": "podes", "imperfect": "podias", "preterite": "pudeste", "pluperfect": "puderas", "future": "poderás", "conditional": "podarias" },
+      "você": { "present": "pode", "imperfect": "podia", "preterite": "pôde", "pluperfect": "pudera", "future": "poderá", "conditional": "poderia" },
+      "nós": { "present": "podemos", "imperfect": "podíamos", "preterite": "pudemos", "pluperfect": "pudéramos", "future": "poderemos", "conditional": "podíamos" },
+      "vocês": { "present": "podem", "imperfect": "podiam", "preterite": "puderam", "pluperfect": "puderam", "future": "poderão", "conditional": "podiam" }
+    }
+  },
+  {
+    "id": 12,
+    "verb": "dever",
+    "translation": "to have to / must",
+    "conjugations": {
+      "eu": { "present": "devo", "imperfect": "devia", "preterite": "devi", "pluperfect": "devera", "future": "deverei", "conditional": "deveria" },
+      "tu": { "present": "deves", "imperfect": "devias", "preterite": "deveste", "pluperfect": "deveras", "future": "deverás", "conditional": "devarias" },
+      "você": { "present": "deve", "imperfect": "devia", "preterite": "deveu", "pluperfect": "devera", "future": "deverá", "conditional": "deveria" },
+      "nós": { "present": "devemos", "imperfect": "devíamos", "preterite": "devemos", "pluperfect": "devéramos", "future": "deveremos", "conditional": "devíamos" },
+      "vocês": { "present": "devem", "imperfect": "deviam", "preterite": "deveram", "pluperfect": "deveram", "future": "deverão", "conditional": "deviam" }
+    }
+  },
+  {
+    "id": 13,
+    "verb": "trazer",
+    "translation": "to bring",
+    "conjugations": {
+      "eu": { "present": "trago", "imperfect": "trazia", "preterite": "trouxe", "pluperfect": "trouxera", "future": "trarei", "conditional": "traria" },
+      "tu": { "present": "trazes", "imperfect": "trazias", "preterite": "trouxeste", "pluperfect": "trouxeras", "future": "trarás", "conditional": "trarias" },
+      "você": { "present": "traz", "imperfect": "trazia", "preterite": "trouxe", "pluperfect": "trouxera", "future": "trará", "conditional": "traria" },
+      "nós": { "present": "trazemos", "imperfect": "trazíamos", "preterite": "trouxemos", "pluperfect": "trouxéramos", "future": "traremos", "conditional": "traríamos" },
+      "vocês": { "present": "trazem", "imperfect": "traziam", "preterite": "trouxeram", "pluperfect": "trouxeram", "future": "trarão", "conditional": "trariam" }
+    }
+  },
+  {
+    "id": 14,
+    "verb": "fazer",
+    "translation": "to do / make",
+    "conjugations": {
+      "eu": { "present": "faço", "imperfect": "fazia", "preterite": "fiz", "pluperfect": "fizera", "future": "farei", "conditional": "faria" },
+      "tu": { "present": "fazes", "imperfect": "fazias", "preterite": "fizeste", "pluperfect": "fizeras", "future": "farás", "conditional": "farias" },
+      "você": { "present": "faz", "imperfect": "fazia", "preterite": "fez", "pluperfect": "fizera", "future": "fará", "conditional": "faria" },
+      "nós": { "present": "fazemos", "imperfect": "fazíamos", "preterite": "fizemos", "pluperfect": "fizéramos", "future": "faremos", "conditional": "faríamos" },
+      "vocês": { "present": "fazem", "imperfect": "faziam", "preterite": "fizeram", "pluperfect": "fizeram", "future": "farão", "conditional": "fariam" }
+    }
+  },
+  {
+    "id": 15,
+    "verb": "dizer",
+    "translation": "to say / tell",
+    "conjugations": {
+      "eu": { "present": "digo", "imperfect": "dizia", "preterite": "disse", "pluperfect": "dissera", "future": "direi", "conditional": "diria" },
+      "tu": { "present": "dizes", "imperfect": "dizias", "preterite": "disseste", "pluperfect": "disseras", "future": "dirás", "conditional": "dirias" },
+      "você": { "present": "diz", "imperfect": "dizia", "preterite": "disse", "pluperfect": "dissera", "future": "dirá", "conditional": "diria" },
+      "nós": { "present": "dizemos", "imperfect": "dizíamos", "preterite": "dissemos", "pluperfect": "disséramos", "future": "diremos", "conditional": "diríamos" },
+      "vocês": { "present": "dizem", "imperfect": "diziam", "preterite": "disseram", "pluperfect": "disseram", "future": "dirão", "conditional": "diriam" }
+    }
+  },
+  {
+    "id": 16,
+    "verb": "ter",
+    "translation": "to have",
+    "conjugations": {
+      "eu": { "present": "tenho", "imperfect": "tinha", "preterite": "tive", "pluperfect": "tivera", "future": "terei", "conditional": "teria" },
+      "tu": { "present": "tens", "imperfect": "tinhas", "preterite": "tiveste", "pluperfect": "tiveras", "future": "terás", "conditional": "terias" },
+      "você": { "present": "tem", "imperfect": "tinha", "preterite": "teve", "pluperfect": "tivera", "future": "terá", "conditional": "teria" },
+      "nós": { "present": "temos", "imperfect": "tínhamos", "preterite": "tivemos", "pluperfect": "tivéramos", "future": "teremos", "conditional": "teríamos" },
+      "vocês": { "present": "têm", "imperfect": "tinham", "preterite": "tiveram", "pluperfect": "tiveram", "future": "terão", "conditional": "teriam" }
+    }
+  },
+  {
+    "id": 17,
+    "verb": "ser",
+    "translation": "to be",
+    "conjugations": {
+      "eu": { "present": "sou", "imperfect": "era", "preterite": "fui", "pluperfect": "forera", "future": "serei", "conditional": "seria" },
+      "tu": { "present": "és", "imperfect": "eras", "preterite": "foste", "pluperfect": "foreras", "future": "serás", "conditional": "serias" },
+      "você": { "present": "é", "imperfect": "era", "preterite": "foi", "pluperfect": "forera", "future": "será", "conditional": "seria" },
+      "nós": { "present": "somos", "imperfect": "éramos", "preterite": "fomos", "pluperfect": "foréramos", "future": "seremos", "conditional": "seríamos" },
+      "vocês": { "present": "são", "imperfect": "eram", "preterite": "foram", "pluperfect": "foram", "future": "serão", "conditional": "seriam" }
+    }
+  },
+  {
+    "id": 18,
+    "verb": "saber",
+    "translation": "to know (a fact / how to)",
+    "conjugations": {
+      "eu": { "present": "sei", "imperfect": "sabia", "preterite": "soube", "pluperfect": "soubera", "future": "saberei", "conditional": "saberia" },
+      "tu": { "present": "sabes", "imperfect": "sabias", "preterite": "soubeste", "pluperfect": "souberas", "future": "saberás", "conditional": "sabarias" },
+      "você": { "present": "sabe", "imperfect": "sabia", "preterite": "soube", "pluperfect": "soubera", "future": "saberá", "conditional": "saberia" },
+      "nós": { "present": "sabemos", "imperfect": "sabíamos", "preterite": "soubemos", "pluperfect": "soubéramos", "future": "saberemos", "conditional": "saberíamos" },
+      "vocês": { "present": "sabem", "imperfect": "sabiam", "preterite": "souberam", "pluperfect": "souberam", "future": "saberão", "conditional": "saberiam" }
+    }
+  },
+  {
+    "id": 19,
+    "verb": "conhecer",
+    "translation": "to know (a person/place)",
+    "conjugations": {
+      "eu": { "present": "conheço", "imperfect": "conhecia", "preterite": "conheci", "pluperfect": "conhecera", "future": "conhecerei", "conditional": "conheceria" },
+      "tu": { "present": "conheces", "imperfect": "conhecias", "preterite": "conheceste", "pluperfect": "conheceras", "future": "conhecerás", "conditional": "conhecarias" },
+      "você": { "present": "conhece", "imperfect": "conhecia", "preterite": "conheceu", "pluperfect": "conhecera", "future": "conhecerá", "conditional": "conheceria" },
+      "nós": { "present": "conhecemos", "imperfect": "conhecíamos", "preterite": "conhecemos", "pluperfect": "conhecéramos", "future": "conheceremos", "conditional": "conheceríamos" },
+      "vocês": { "present": "conhecem", "imperfect": "conheciam", "preterite": "conheceram", "pluperfect": "conheceram", "future": "conhecerão", "conditional": "conheceriam" }
+    }
+  },
+  {
+    "id": 20,
+    "verb": "responder",
+    "translation": "to answer",
+    "conjugations": {
+      "eu": { "present": "respondo", "imperfect": "respondia", "preterite": "respondi", "pluperfect": "respondera", "future": "responderei", "conditional": "responderia" },
+      "tu": { "present": "respondes", "imperfect": "respondias", "preterite": "respondeste", "pluperfect": "responderas", "future": "responderás", "conditional": "respondarias" },
+      "você": { "present": "responde", "imperfect": "respondia", "preterite": "respondeu", "pluperfect": "respondera", "future": "responderá", "conditional": "responderia" },
+      "nós": { "present": "respondemos", "imperfect": "respondíamos", "preterite": "respondemos", "pluperfect": "respondéramos", "future": "responderemos", "conditional": "responderíamos" },
+      "vocês": { "present": "respondem", "imperfect": "respondiam", "preterite": "responderam", "pluperfect": "responderam", "future": "responderão", "conditional": "responderiam" }
+    }
+  },
+  {
+    "id": 21,
+    "verb": "entender",
+    "translation": "to understand",
+    "conjugations": {
+      "eu": { "present": "entendo", "imperfect": "entendia", "preterite": "entendi", "pluperfect": "entendera", "future": "entenderei", "conditional": "entenderia" },
+      "tu": { "present": "entendes", "imperfect": "entendias", "preterite": "entendeste", "pluperfect": "entenderas", "future": "entenderás", "conditional": "entendarias" },
+      "você": { "present": "entende", "imperfect": "entendia", "preterite": "entendeu", "pluperfect": "entendera", "future": "entenderá", "conditional": "entenderia" },
+      "nós": { "present": "entendemos", "imperfect": "entendíamos", "preterite": "entendemos", "pluperfect": "entendéramos", "future": "entenderemos", "conditional": "entenderíamos" },
+      "vocês": { "present": "entendem", "imperfect": "entendiam", "preterite": "entenderam", "pluperfect": "entenderam", "future": "entenderão", "conditional": "entenderiam" }
+    }
+  },
+  {
+    "id": 22,
+    "verb": "perder",
+    "translation": "to lose",
+    "conjugations": {
+      "eu": { "present": "perco", "imperfect": "perdia", "preterite": "perdi", "pluperfect": "perdera", "future": "perderei", "conditional": "perderia" },
+      "tu": { "present": "perdes", "imperfect": "perdias", "preterite": "perdeste", "pluperfect": "perderas", "future": "perderás", "conditional": "perdarias" },
+      "você": { "present": "perde", "imperfect": "perdia", "preterite": "perdeu", "pluperfect": "perdera", "future": "perderá", "conditional": "perderia" },
+      "nós": { "present": "perdemos", "imperfect": "perdíamos", "preterite": "perdemos", "pluperfect": "perdéramos", "future": "perderemos", "conditional": "perderíamos" },
+      "vocês": { "present": "perdem", "imperfect": "perdiam", "preterite": "perderam", "pluperfect": "perderam", "future": "perderão", "conditional": "perderiam" }
+    }
+  },
+  {
+    "id": 23,
+    "verb": "receber",
+    "translation": "to receive",
+    "conjugations": {
+      "eu": { "present": "recebo", "imperfect": "recebia", "preterite": "recebi", "pluperfect": "recebera", "future": "receberei", "conditional": "receberia" },
+      "tu": { "present": "recebes", "imperfect": "recebias", "preterite": "recebeste", "pluperfect": "receberas", "future": "receberás", "conditional": "recebarias" },
+      "você": { "present": "recebe", "imperfect": "recebia", "preterite": "recebeu", "pluperfect": "recebera", "future": "receberá", "conditional": "receberia" },
+      "nós": { "present": "recebemos", "imperfect": "recebíamos", "preterite": "recebemos", "pluperfect": "recebéramos", "future": "receberemos", "conditional": "receberíamos" },
+      "vocês": { "present": "recebem", "imperfect": "recebiam", "preterite": "receberam", "pluperfect": "receberam", "future": "receberão", "conditional": "receberiam" }
+    }
+  },
+  {
+    "id": 24,
+    "verb": "esquecer",
+    "translation": "to forget",
+    "conjugations": {
+      "eu": { "present": "esqueço", "imperfect": "esquecia", "preterite": "esqueci", "pluperfect": "esquecera", "future": "esquecerei", "conditional": "esqueceria" },
+      "tu": { "present": "esqueces", "imperfect": "esquecias", "preterite": "esqueceste", "pluperfect": "esqueceras", "future": "esquecerás", "conditional": "esquecarias" },
+      "você": { "present": "esquece", "imperfect": "esquecia", "preterite": "esqueceu", "pluperfect": "esquecera", "future": "esquecerá", "conditional": "esqueceria" },
+      "nós": { "present": "esquecemos", "imperfect": "esquecíamos", "preterite": "esquecemos", "pluperfect": "esquecéramos", "future": "esqueceremos", "conditional": "esquecíamos" },
+      "vocês": { "present": "esquecem", "imperfect": "esqueciam", "preterite": "esqueceram", "pluperfect": "esqueceram", "future": "esquecerão", "conditional": "esqueciam" }
+    }
+  },
+  {
+    "id": 25,
+    "verb": "manter",
+    "translation": "to keep / maintain",
+    "conjugations": {
+      "eu": { "present": "mantenho", "imperfect": "mantinha", "preterite": "mantive", "pluperfect": "mantivera", "future": "manterei", "conditional": "manteria" },
+      "tu": { "present": "manténs", "imperfect": "mantinhas", "preterite": "mantiveste", "pluperfect": "mantiveras", "future": "manterás", "conditional": "mantarias" },
+      "você": { "present": "mantém", "imperfect": "mantinha", "preterite": "manteve", "pluperfect": "mantivera", "future": "manterá", "conditional": "manteria" },
+      "nós": { "present": "mantemos", "imperfect": "mantínhamos", "preterite": "mantivemos", "pluperfect": "mantivéramos", "future": "manteremos", "conditional": "manteríamos" },
+      "vocês": { "present": "mantêm", "imperfect": "mantinham", "preterite": "mantiveram", "pluperfect": "mantiveram", "future": "manterão", "conditional": "manteriam" }
+    }
+  },
+  {
+    "id": 26,
+    "verb": "prometer",
+    "translation": "to promise",
+    "conjugations": {
+      "eu": { "present": "prometo", "imperfect": "prometia", "preterite": "prometi", "pluperfect": "prometera", "future": "prometerei", "conditional": "prometeria" },
+      "tu": { "present": "prometes", "imperfect": "prometias", "preterite": "prometeste", "pluperfect": "prometeras", "future": "prometerás", "conditional": "prometarias" },
+      "você": { "present": "promete", "imperfect": "prometia", "preterite": "prometeu", "pluperfect": "prometera", "future": "prometerá", "conditional": "prometeria" },
+      "nós": { "present": "prometemos", "imperfect": "prometíamos", "preterite": "prometemos", "pluperfect": "prometéramos", "future": "prometeremos", "conditional": "promeríamos" },
+      "vocês": { "present": "prometem", "imperfect": "prometiam", "preterite": "prometeram", "pluperfect": "prometeram", "future": "prometerão", "conditional": "promeriam" }
+    }
+  },
+  {
+    "id": 27,
+    "verb": "escolher",
+    "translation": "to choose",
+    "conjugations": {
+      "eu": { "present": "escolho", "imperfect": "escolhia", "preterite": "escolhi", "pluperfect": "escolhera", "future": "escolherei", "conditional": "escolheria" },
+      "tu": { "present": "escolhes", "imperfect": "escolhias", "preterite": "escolheste", "pluperfect": "escolheras", "future": "escolherás", "conditional": "escolharias" },
+      "você": { "present": "escolhe", "imperfect": "escolhia", "preterite": "escolheu", "pluperfect": "escolhera", "future": "escolherá", "conditional": "escolheria" },
+      "nós": { "present": "escolhemos", "imperfect": "escolhíamos", "preterite": "escolhemos", "pluperfect": "escolhéramos", "future": "escolheremos", "conditional": "escolheríamos" },
+      "vocês": { "present": "escolhem", "imperfect": "escolhiam", "preterite": "escolheram", "pluperfect": "escolheram", "future": "escolherão", "conditional": "escolheriam" }
+    }
+  },
+  {
+    "id": 28,
+    "verb": "proteger",
+    "translation": "to protect",
+    "conjugations": {
+      "eu": { "present": "protejo", "imperfect": "protegia", "preterite": "protegi", "pluperfect": "protegera", "future": "protegerei", "conditional": "protegeria" },
+      "tu": { "present": "proteges", "imperfect": "protegias", "preterite": "protegeste", "pluperfect": "protegeras", "future": "protegerás", "conditional": "protegarias" },
+      "você": { "present": "protege", "imperfect": "protegia", "preterite": "protegeu", "pluperfect": "protegera", "future": "protegerá", "conditional": "protegeria" },
+      "nós": { "present": "protegemos", "imperfect": "protegíamos", "preterite": "protegemos", "pluperfect": "protegéramos", "future": "protegeremos", "conditional": "proteríamos" },
+      "vocês": { "present": "protegem", "imperfect": "protegiam", "preterite": "protegeram", "pluperfect": "protegeram", "future": "protegerão", "conditional": "protegeriam" }
+    }
+  },
+  {
+    "id": 29,
+    "verb": "depender",
+    "translation": "to depend",
+    "conjugations": {
+      "eu": { "present": "dependo", "imperfect": "dependia", "preterite": "dependi", "pluperfect": "dependera", "future": "dependerei", "conditional": "dependeria" },
+      "tu": { "present": "dependes", "imperfect": "dependias", "preterite": "dependeste", "pluperfect": "dependeras", "future": "dependerás", "conditional": "dependarias" },
+      "você": { "present": "depende", "imperfect": "dependia", "preterite": "dependeu", "pluperfect": "dependera", "future": "dependerá", "conditional": "dependeria" },
+      "nós": { "present": "dependemos", "imperfect": "dependíamos", "preterite": "dependemos", "pluperfect": "dependéramos", "future": "dependeremos", "conditional": "dependeríamos" },
+      "vocês": { "present": "dependem", "imperfect": "dependiam", "preterite": "dependeram", "pluperfect": "dependeram", "future": "dependerão", "conditional": "dependeriam" }
+    }
+  },
+  {
+    "id": 30,
+    "verb": "crescer",
+    "translation": "to grow",
+    "conjugations": {
+      "eu": { "present": "cresço", "imperfect": "crescia", "preterite": "cresci", "pluperfect": "crescera", "future": "crescerei", "conditional": "cresceria" },
+      "tu": { "present": "cresces", "imperfect": "crescias", "preterite": "cresceste", "pluperfect": "cresceras", "future": "crescerás", "conditional": "crescarias" },
+      "você": { "present": "cresce", "imperfect": "crescia", "preterite": "cresceu", "pluperfect": "crescera", "future": "crescerá", "conditional": "cresceria" },
+      "nós": { "present": "crescemos", "imperfect": "crescíamos", "preterite": "crescemos", "pluperfect": "crescéramos", "future": "cresceremos", "conditional": "cresceríamos" },
+      "vocês": { "present": "crescem", "imperfect": "cresciam", "preterite": "cresceram", "pluperfect": "cresceram", "future": "crescerão", "conditional": "cresceriam" }
+    }
+  },
+  {
+    "id": 31,
+    "verb": "parecer",
+    "translation": "to seem",
+    "conjugations": {
+      "eu": { "present": "pareço", "imperfect": "parecia", "preterite": "pareci", "pluperfect": "parecera", "future": "parecerei", "conditional": "pareceria" },
+      "tu": { "present": "pareces", "imperfect": "parecias", "preterite": "pareceste", "pluperfect": "pareceras", "future": "parecerás", "conditional": "parecarias" },
+      "você": { "present": "parece", "imperfect": "parecia", "preterite": "pareceu", "pluperfect": "parecera", "future": "parecerá", "conditional": "pareceria" },
+      "nós": { "present": "parecemos", "imperfect": "parecíamos", "preterite": "parecemos", "pluperfect": "parecéramos", "future": "pareceremos", "conditional": "pareceríamos" },
+      "vocês": { "present": "parecem", "imperfect": "pareciam", "preterite": "pareceram", "pluperfect": "pareceram", "future": "parecerão", "conditional": "pareceriam" }
+    }
+  },
+  {
+    "id": 32,
+    "verb": "vencer",
+    "translation": "to win / overcome",
+    "conjugations": {
+      "eu": { "present": "venço", "imperfect": "vencia", "preterite": "venci", "pluperfect": "vencera", "future": "vencerei", "conditional": "venceria" },
+      "tu": { "present": "vences", "imperfect": "venias", "preterite": "venceste", "pluperfect": "venceras", "future": "vencerás", "conditional": "vencarias" },
+      "você": { "present": "vence", "imperfect": "vencia", "preterite": "venceu", "pluperfect": "vencera", "future": "vencerá", "conditional": "venceria" },
+      "nós": { "present": "vencemos", "imperfect": "vencíamos", "preterite": "vencemos", "pluperfect": "vencéramos", "future": "venceremos", "conditional": "venceríamos" },
+      "vocês": { "present": "vencem", "imperfect": "venciam", "preterite": "venceram", "pluperfect": "venceram", "future": "vencerão", "conditional": "venceriam" }
+    }
+  },
+  {
+    "id": 33,
+    "verb": "merecer",
+    "translation": "to deserve",
+    "conjugations": {
+      "eu": { "present": "mereço", "imperfect": "merecia", "preterite": "mereci", "pluperfect": "merecera", "future": "merecerei", "conditional": "mereceria" },
+      "tu": { "present": "mereces", "imperfect": "merecías", "preterite": "mereceste", "pluperfect": "mereceras", "future": "merecerás", "conditional": "merecarias" },
+      "você": { "present": "merece", "imperfect": "merecia", "preterite": "mereceu", "pluperfect": "merecera", "future": "merecerá", "conditional": "mereceria" },
+      "nós": { "present": "merecemos", "imperfect": "merecíamos", "preterite": "merecemos", "pluperfect": "merecéramos", "future": "mereceremos", "conditional": "merecíamos" },
+      "vocês": { "present": "merecem", "imperfect": "mereciam", "preterite": "mereceram", "pluperfect": "mereceram", "future": "merecerão", "conditional": "mereciam" }
+    }
+  },
+  {
+    "id": 34,
+    "verb": "oferecer",
+    "translation": "to offer",
+    "conjugations": {
+      "eu": { "present": "ofereço", "imperfect": "oferecia", "preterite": "ofereci", "pluperfect": "oferecera", "future": "oferecerei", "conditional": "ofereceria" },
+      "tu": { "present": "ofereces", "imperfect": "oferecias", "preterite": "ofereceste", "pluperfect": "ofereceras", "future": "oferecerás", "conditional": "oferecarias" },
+      "você": { "present": "oferece", "imperfect": "oferecia", "preterite": "ofereceu", "pluperfect": "oferecera", "future": "oferecerá", "conditional": "ofereceria" },
+      "nós": { "present": "oferecemos", "imperfect": "oferecíamos", "preterite": "oferecemos", "pluperfect": "oferecéramos", "future": "ofereceremos", "conditional": "oferecíamos" },
+      "vocês": { "present": "oferecem", "imperfect": "ofereciam", "preterite": "ofereceram", "pluperfect": "ofereceram", "future": "oferecerão", "conditional": "ofereciam" }
+    }
+  },
+  {
+    "id": 35,
+    "verb": "estabelecer",
+    "translation": "to establish",
+    "conjugations": {
+      "eu": { "present": "estabeleço", "imperfect": "estabelecia", "preterite": "estabeleci", "pluperfect": "estabelecera", "future": "estabelecerei", "conditional": "estabeleceria" },
+      "tu": { "present": "estabeleces", "imperfect": "estabelecias", "preterite": "estabeleceste", "pluperfect": "estabeleceras", "future": "estabelecerás", "conditional": "estabelecarias" },
+      "você": { "present": "estabelece", "imperfect": "estabelecia", "preterite": "estabeleceu", "pluperfect": "estabelecera", "future": "estabelecerá", "conditional": "estabeleceria" },
+      "nós": { "present": "estabelecemos", "imperfect": "estabelecíamos", "preterite": "estabelecemos", "pluperfect": "estabelecéramos", "future": "estabeleceremos", "conditional": "estabelecíamos" },
+      "vocês": { "present": "estabelecem", "imperfect": "estabeleciam", "preterite": "estabeleceram", "pluperfect": "estabeleceram", "future": "estabelecerão", "conditional": "estabeleciam" }
+    }
+  },
+  {
+    "id": 36,
+    "verb": "esconder",
+    "translation": "to hide",
+    "conjugations": {
+      "eu": { "present": "escondo", "imperfect": "escondia", "preterite": "escondi", "pluperfect": "escondera", "future": "esconderei", "conditional": "esconderia" },
+      "tu": { "present": "escondes", "imperfect": "escondias", "preterite": "escondeste", "pluperfect": "esconderas", "future": "esconderás", "conditional": "escondarias" },
+      "você": { "present": "esconde", "imperfect": "escondia", "preterite": "escondeu", "pluperfect": "escondera", "future": "esconderá", "conditional": "esconderia" },
+      "nós": { "present": "escondemos", "imperfect": "escondíamos", "preterite": "escondemos", "pluperfect": "escondéramos", "future": "esconderemos", "conditional": "esconderíamos" },
+      "vocês": { "present": "escondem", "imperfect": "escondiam", "preterite": "esconderam", "pluperfect": "esconderam", "future": "esconderão", "conditional": "esconderiam" }
+    }
+  },
+  {
+    "id": 37,
+    "verb": "temer",
+    "translation": "to fear",
+    "conjugations": {
+      "eu": { "present": "temo", "imperfect": "temia", "preterite": "temi", "pluperfect": "temera", "future": "temerei", "conditional": "temeria" },
+      "tu": { "present": "temes", "imperfect": "temias", "preterite": "temeste", "pluperfect": "temeras", "future": "temerás", "conditional": "temarias" },
+      "você": { "present": "teme", "imperfect": "temia", "preterite": "temeu", "pluperfect": "temera", "future": "temerá", "conditional": "temeria" },
+      "nós": { "present": "tememos", "imperfect": "temíamos", "preterite": "tememos", "pluperfect": "teméramos", "future": "temeremos", "conditional": "temerìamos" },
+      "vocês": { "present": "temem", "imperfect": "temiam", "preterite": "temeram", "pluperfect": "temeram", "future": "temerão", "conditional": "temeriam" }
+    }
+  },
+  {
+    "id": 38,
+    "verb": "valer",
+    "translation": "to be worth",
+    "conjugations": {
+      "eu": { "present": "valho", "imperfect": "valia", "preterite": "vali", "pluperfect": "valera", "future": "valerei", "conditional": "valeria" },
+      "tu": { "present": "vales", "imperfect": "valias", "preterite": "valeste", "pluperfect": "valeras", "future": "valerás", "conditional": "valarias" },
+      "você": { "present": "vale", "imperfect": "valia", "preterite": "valeu", "pluperfect": "valera", "future": "valerá", "conditional": "valeria" },
+      "nós": { "present": "valemos", "imperfect": "valíamos", "preterite": "valemos", "pluperfect": "valéramos", "future": "valeremos", "conditional": "valeríamos" },
+      "vocês": { "present": "valem", "imperfect": "valiam", "preterite": "valeram", "pluperfect": "valeram", "future": "valerão", "conditional": "valeriam" }
+    }
+  },
+  {
+    "id": 39,
+    "verb": "bater",
+    "translation": "to hit / beat",
+    "conjugations": {
+      "eu": { "present": "bato", "imperfect": "batia", "preterite": "bati", "pluperfect": "batera", "future": "baterei", "conditional": "bateria" },
+      "tu": { "present": "bates", "imperfect": "batias", "preterite": "bateste", "pluperfect": "bateras", "future": "baterás", "conditional": "batarias" },
+      "você": { "present": "bate", "imperfect": "batia", "preterite": "bateu", "pluperfect": "batera", "future": "baterá", "conditional": "bateria" },
+      "nós": { "present": "batemos", "imperfect": "batíamos", "preterite": "batemos", "pluperfect": "batéramos", "future": "bateremos", "conditional": "bateríamos" },
+      "vocês": { "present": "batem", "imperfect": "batiam", "preterite": "bateram", "pluperfect": "bateram", "future": "baterão", "conditional": "bateriam" }
+    }
+  },
+  {
+    "id": 40,
+    "verb": "encher",
+    "translation": "to fill",
+    "conjugations": {
+      "eu": { "present": "encho", "imperfect": "enchia", "preterite": "enchi", "pluperfect": "enchera", "future": "encherei", "conditional": "encheria" },
+      "tu": { "present": "enches", "imperfect": "enchias", "preterite": "encheste", "pluperfect": "encheras", "future": "encherás", "conditional": "encharias" },
+      "você": { "present": "enche", "imperfect": "enchia", "preterite": "encheu", "pluperfect": "enchera", "future": "encherá", "conditional": "encheria" },
+      "nós": { "present": "enchemos", "imperfect": "enchíamos", "preterite": "enchemos", "pluperfect": "enchéramos", "future": "encheremos", "conditional": "encheríamos" },
+      "vocês": { "present": "enchem", "imperfect": "enchiam", "preterite": "encheram", "pluperfect": "encheram", "future": "encherão", "conditional": "encheriam" }
+    }
+  }
+]

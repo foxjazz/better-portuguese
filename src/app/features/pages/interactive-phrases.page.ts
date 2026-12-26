@@ -1,0 +1,825 @@
+import { ChangeDetectionStrategy, Component, OnDestroy, OnInit, computed, signal } from '@angular/core';
+import { CommonModule } from '@angular/common';
+import { FormsModule } from '@angular/forms';
+import { HttpClient } from '@angular/common/http';
+import { ActivatedRoute, Router } from '@angular/router';
+import { Subscription } from 'rxjs';
+import {
+  INTERACTIVE_PHRASE_SETS,
+  InteractivePhraseSetConfig,
+} from '../data/interactive-phrases.config';
+
+export interface PhraseSegment {
+  type: 'text' | 'blank';
+  value?: string;
+  key?: string;
+  answer?: string;
+  hint?: string;
+  placeholder?: string;
+}
+
+export interface InteractivePhraseItem {
+  id: string;
+  en: string;
+  beforeBlank?: string;
+  afterBlank?: string;
+  correctVerb?: string;
+  correctAnswer?: string;
+  infinitive?: string;
+  tense?: string;
+  hintLabel?: string;
+  hintText?: string;
+  connector?: string;
+  placeholder?: string;
+  segments?: PhraseSegment[];
+  fullPt: string;
+}
+
+type CheckStatus = 'idle' | 'correct' | 'incorrect';
+
+@Component({
+  selector: 'app-interactive-phrases',
+  standalone: true,
+  imports: [CommonModule, FormsModule],
+  changeDetection: ChangeDetectionStrategy.Eager,
+  template: `
+    <div class="wrap">
+      <h1 class="h">{{ currentSet().label }}</h1>
+      <p class="s">{{ currentSet().description }}</p>
+
+      <div class="set-nav">
+        <button
+          type="button"
+          class="nav-chip"
+          *ngFor="let item of allSets"
+          [class.active]="item.id === currentSet().id"
+          (click)="selectSet(item.id)"
+        >
+          {{ item.label }}
+        </button>
+      </div>
+
+      <ng-container *ngIf="currentSet().dataFile; else placeholderView">
+        <div *ngIf="loading()" class="card status-card">Loading phrases…</div>
+        <div *ngIf="error() && !loading()" class="card status-card error-card">
+          Could not load this phrase set. Please try again.
+        </div>
+
+        <ng-container *ngIf="!loading() && !error() && items().length > 0">
+          <div class="toolbar">
+            <div class="score-box">
+              Score: <span class="score-value">{{ correctCount() }} / {{ items().length }}</span>
+            </div>
+            <div class="toolbar-actions">
+              <button type="button" class="action-btn check-all" (click)="checkAll()">
+                Check All
+              </button>
+              <button type="button" class="action-btn reveal-btn" (click)="toggleRevealAnswers()">
+                {{ showAnswers() ? 'Hide Answers' : 'Show Answers' }}
+              </button>
+              <button type="button" class="action-btn reset-btn" (click)="resetAll()">
+                Reset
+              </button>
+            </div>
+          </div>
+
+          <div class="accent-bar" aria-label="Portuguese accents">
+            <span class="accent-label">Insert accent:</span>
+            <button
+              type="button"
+              class="accent-btn"
+              *ngFor="let ch of accentChars"
+              (mousedown)="$event.preventDefault()"
+              (click)="insertAccent(ch)"
+            >
+              {{ ch }}
+            </button>
+          </div>
+
+          <div class="phrase-list">
+            <div
+              class="phrase-card"
+              *ngFor="let item of items(); let i = index; trackBy: trackById"
+              [class.correct]="getItemStatus(item.id) === 'correct'"
+              [class.incorrect]="getItemStatus(item.id) === 'incorrect'"
+            >
+              <div class="phrase-top">
+                <span class="phrase-num">{{ i + 1 }}</span>
+                <span class="phrase-en">{{ item.en }}</span>
+                <div class="hint-group">
+                  <span class="connector-tag" *ngIf="item.connector">Connector: <strong>{{ item.connector }}</strong></span>
+                  <span class="verb-hint">
+                    {{ getHintLabel(item) }}: <strong>{{ getHintPrimary(item) }}</strong><ng-container *ngIf="item.tense"> · {{ item.tense }}</ng-container>
+                  </span>
+                </div>
+              </div>
+
+              <div class="sentence-row">
+                <ng-container *ngFor="let seg of getSegments(item)">
+                  <span class="sentence-text" *ngIf="seg.type === 'text'">{{ seg.value }}</span>
+                  <input
+                    *ngIf="seg.type === 'blank' && seg.key"
+                    type="text"
+                    class="verb-input"
+                    [class.input-compact]="isMultiBlank(item)"
+                    [class.input-correct]="getBlankStatus(item.id, seg.key) === 'correct'"
+                    [class.input-incorrect]="getBlankStatus(item.id, seg.key) === 'incorrect'"
+                    [ngModel]="getBlankAnswer(item.id, seg.key)"
+                    (ngModelChange)="setBlankAnswer(item.id, seg.key, $event)"
+                    (focus)="setFocused(item.id, seg.key)"
+                    (keydown.enter)="checkOne(item)"
+                    [attr.aria-label]="'Type ' + (seg.hint || seg.placeholder || 'word') + ' for: ' + item.en"
+                    [placeholder]="seg.placeholder || 'word'"
+                    autocomplete="off"
+                    autocapitalize="off"
+                    spellcheck="false"
+                  />
+                </ng-container>
+              </div>
+
+              <div class="blank-hints" *ngIf="hasBlankHints(item)">
+                <span class="blank-hint-chip" *ngFor="let b of getBlanks(item); let bi = index">
+                  Blank {{ bi + 1 }}: <strong>{{ b.hint }}</strong>
+                </span>
+              </div>
+
+              <div class="row-footer">
+                <button type="button" class="check-btn" (click)="checkOne(item)">
+                  Check
+                </button>
+
+                <div class="feedback correct-text" *ngIf="getItemStatus(item.id) === 'correct'">
+                  ✓ Correct! <span class="full-pt">{{ item.fullPt }}</span>
+                </div>
+
+                <div class="feedback incorrect-text" *ngIf="getItemStatus(item.id) === 'incorrect'">
+                  ✗ Not quite — expected <strong>{{ formatExpected(item) }}</strong>
+                  <span class="full-pt">({{ item.fullPt }})</span>
+                </div>
+
+                <div class="feedback answer-text" *ngIf="showAnswers() && getItemStatus(item.id) === 'idle'">
+                  Answer: <strong>{{ formatExpected(item) }}</strong>
+                  <span class="full-pt">({{ item.fullPt }})</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </ng-container>
+      </ng-container>
+
+      <ng-template #placeholderView>
+        <div class="card placeholder">
+          <div class="badge">Scaffold Ready</div>
+          <h2 class="card-title">{{ currentSet().label }}</h2>
+          <p class="card-text">
+            This interactive phrase practice screen is ready for your content.
+            Once you share the phrases or data format, they will load right here.
+          </p>
+        </div>
+      </ng-template>
+    </div>
+  `,
+  styles: [`
+    .wrap {
+      padding: 28px 22px 48px;
+      max-width: 860px;
+      margin: 0 auto;
+      color: #e6edf3;
+    }
+
+    .h {
+      font-size: 26px;
+      margin: 0 0 6px;
+      font-weight: 700;
+      text-align: center;
+    }
+
+    .s {
+      margin: 0 0 22px;
+      color: #a8b3cf;
+      font-size: 15px;
+      text-align: center;
+    }
+
+    .set-nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      margin-bottom: 24px;
+    }
+
+    .nav-chip {
+      padding: 7px 14px;
+      border-radius: 8px;
+      border: 1px solid #1f2937;
+      background: #111827;
+      color: #a8b3cf;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .nav-chip:hover {
+      border-color: #10b981;
+      color: #e6edf3;
+    }
+
+    .nav-chip.active {
+      background: #10b981;
+      border-color: #059669;
+      color: #ffffff;
+    }
+
+    .toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding: 14px 18px;
+      margin-bottom: 12px;
+      border-radius: 12px;
+      border: 1px solid #1f2937;
+      background: #111827;
+    }
+
+    .score-box {
+      font-size: 15px;
+      font-weight: 600;
+      color: #a8b3cf;
+    }
+
+    .score-value {
+      color: #34d399;
+      font-weight: 700;
+    }
+
+    .toolbar-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .action-btn {
+      padding: 8px 14px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s;
+      border: 1px solid transparent;
+    }
+
+    .check-all {
+      background: #10b981;
+      border-color: #059669;
+      color: #ffffff;
+    }
+
+    .check-all:hover {
+      background: #059669;
+    }
+
+    .reveal-btn {
+      background: #1f2937;
+      border-color: #334155;
+      color: #60a5fa;
+    }
+
+    .reveal-btn:hover {
+      border-color: #60a5fa;
+    }
+
+    .reset-btn {
+      background: #1f2937;
+      border-color: #334155;
+      color: #e6edf3;
+    }
+
+    .reset-btn:hover {
+      background: #334155;
+    }
+
+    .accent-bar {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 18px;
+      padding: 10px 14px;
+      border-radius: 10px;
+      border: 1px solid #1f2937;
+      background: #0f1623;
+    }
+
+    .accent-label {
+      font-size: 12px;
+      color: #a8b3cf;
+      margin-right: 4px;
+    }
+
+    .accent-btn {
+      min-width: 30px;
+      padding: 4px 8px;
+      border-radius: 6px;
+      border: 1px solid #334155;
+      background: #111827;
+      color: #e6edf3;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .accent-btn:hover {
+      border-color: #10b981;
+      color: #34d399;
+    }
+
+    .phrase-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .phrase-card {
+      padding: 18px 20px;
+      border-radius: 14px;
+      border: 1px solid #1f2937;
+      background: #0f1623;
+      transition: border-color 0.2s, background 0.2s;
+    }
+
+    .phrase-card.correct {
+      border-color: #059669;
+      background: linear-gradient(135deg, #0f1623 0%, #10261e 100%);
+    }
+
+    .phrase-card.incorrect {
+      border-color: #dc2626;
+      background: linear-gradient(135deg, #0f1623 0%, #261414 100%);
+    }
+
+    .phrase-top {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .phrase-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 24px;
+      height: 24px;
+      border-radius: 999px;
+      background: #1f2937;
+      color: #a8b3cf;
+      font-size: 12px;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    .phrase-en {
+      font-size: 16px;
+      font-weight: 600;
+      color: #e6edf3;
+    }
+
+    .hint-group {
+      margin-left: auto;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .connector-tag {
+      font-size: 12px;
+      color: #fbbf24;
+      background: rgba(245, 158, 11, 0.12);
+      border: 1px solid rgba(245, 158, 11, 0.35);
+      border-radius: 6px;
+      padding: 2px 8px;
+    }
+
+    .verb-hint {
+      font-size: 12px;
+      color: #93c5fd;
+    }
+
+    .sentence-row {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+      font-size: 19px;
+      line-height: 1.5;
+      color: #e6edf3;
+      margin-bottom: 10px;
+    }
+
+    .verb-input {
+      width: 145px;
+      padding: 6px 10px;
+      border-radius: 8px;
+      border: 1px solid #334155;
+      background: #111827;
+      color: #e6edf3;
+      font-size: 18px;
+      font-weight: 600;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+
+    .verb-input.input-compact {
+      width: 118px;
+    }
+
+    .verb-input:focus {
+      border-color: #60a5fa;
+    }
+
+    .verb-input.input-correct {
+      border-color: #10b981;
+      color: #34d399;
+    }
+
+    .verb-input.input-incorrect {
+      border-color: #ef4444;
+      color: #fca5a5;
+    }
+
+    .blank-hints {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .blank-hint-chip {
+      font-size: 12px;
+      color: #a8b3cf;
+      background: #111827;
+      border: 1px solid #1f2937;
+      border-radius: 6px;
+      padding: 3px 9px;
+    }
+
+    .blank-hint-chip strong {
+      color: #e6edf3;
+    }
+
+    .row-footer {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .check-btn {
+      padding: 6px 14px;
+      border-radius: 7px;
+      border: 1px solid #059669;
+      background: rgba(16, 185, 129, 0.16);
+      color: #34d399;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .check-btn:hover {
+      background: #10b981;
+      color: #ffffff;
+    }
+
+    .feedback {
+      font-size: 13px;
+      line-height: 1.4;
+    }
+
+    .correct-text {
+      color: #34d399;
+    }
+
+    .incorrect-text {
+      color: #fca5a5;
+    }
+
+    .answer-text {
+      color: #93c5fd;
+    }
+
+    .full-pt {
+      color: #a8b3cf;
+      margin-left: 6px;
+    }
+
+    .card {
+      padding: 36px 28px;
+      border-radius: 16px;
+      border: 1px solid #1f2937;
+      background: linear-gradient(135deg, #0f1623 0%, #162421 100%);
+      text-align: center;
+    }
+
+    .status-card {
+      color: #a8b3cf;
+      font-size: 15px;
+    }
+
+    .error-card {
+      border-color: #7f1d1d;
+      color: #fca5a5;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      border: 1px solid #059669;
+      background: rgba(16, 185, 129, 0.14);
+      color: #34d399;
+      font-size: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      margin-bottom: 14px;
+    }
+
+    .card-title {
+      margin: 0 0 10px;
+      font-size: 22px;
+      font-weight: 700;
+      color: #e6edf3;
+    }
+
+    .card-text {
+      margin: 0 auto;
+      max-width: 480px;
+      color: #a8b3cf;
+      font-size: 15px;
+      line-height: 1.6;
+    }
+
+    @media (max-width: 600px) {
+      .hint-group {
+        margin-left: 0;
+        width: 100%;
+      }
+
+      .sentence-row {
+        font-size: 17px;
+      }
+
+      .verb-input,
+      .verb-input.input-compact {
+        width: 112px;
+        font-size: 16px;
+      }
+    }
+  `],
+})
+export class InteractivePhrasesPage implements OnInit, OnDestroy {
+  readonly allSets = INTERACTIVE_PHRASE_SETS;
+  readonly accentChars = ['á', 'â', 'ã', 'à', 'ç', 'é', 'ê', 'í', 'ó', 'ô', 'õ', 'ú'];
+
+  currentSet = signal<InteractivePhraseSetConfig>(INTERACTIVE_PHRASE_SETS[0]);
+  items = signal<InteractivePhraseItem[]>([]);
+  answers = signal<Record<string, string>>({});
+  blankStatuses = signal<Record<string, CheckStatus>>({});
+  itemStatuses = signal<Record<string, CheckStatus>>({});
+  loading = signal(false);
+  error = signal(false);
+  showAnswers = signal(false);
+  focusedKey = signal<string | null>(null);
+
+  correctCount = computed(() => {
+    const map = this.itemStatuses();
+    return this.items().filter((item) => map[item.id] === 'correct').length;
+  });
+
+  private paramSub?: Subscription;
+  private dataSub?: Subscription;
+
+  constructor(
+    private route: ActivatedRoute,
+    private router: Router,
+    private http: HttpClient
+  ) {}
+
+  ngOnInit(): void {
+    this.paramSub = this.route.paramMap.subscribe((params) => {
+      const id = params.get('id');
+      const match =
+        INTERACTIVE_PHRASE_SETS.find((item) => item.id === id) ||
+        INTERACTIVE_PHRASE_SETS[0];
+      this.currentSet.set(match);
+      this.loadSet(match);
+    });
+  }
+
+  ngOnDestroy(): void {
+    this.paramSub?.unsubscribe();
+    this.dataSub?.unsubscribe();
+  }
+
+  selectSet(id: string): void {
+    this.router.navigate(['/interactive-phrases', id]);
+  }
+
+  trackById(_: number, item: InteractivePhraseItem): string {
+    return item.id;
+  }
+
+  getSegments(item: InteractivePhraseItem): PhraseSegment[] {
+    if (item.segments && item.segments.length > 0) {
+      return item.segments;
+    }
+    const segs: PhraseSegment[] = [];
+    if (item.beforeBlank) {
+      segs.push({ type: 'text', value: item.beforeBlank });
+    }
+    segs.push({
+      type: 'blank',
+      key: 'b1',
+      answer: item.correctAnswer ?? item.correctVerb ?? '',
+      placeholder: item.placeholder ?? 'verb',
+    });
+    if (item.afterBlank) {
+      segs.push({ type: 'text', value: item.afterBlank });
+    }
+    return segs;
+  }
+
+  getBlanks(item: InteractivePhraseItem): PhraseSegment[] {
+    return this.getSegments(item).filter((s) => s.type === 'blank' && !!s.key);
+  }
+
+  isMultiBlank(item: InteractivePhraseItem): boolean {
+    return this.getBlanks(item).length > 1;
+  }
+
+  hasBlankHints(item: InteractivePhraseItem): boolean {
+    return this.getBlanks(item).some((b) => !!b.hint);
+  }
+
+  getHintLabel(item: InteractivePhraseItem): string {
+    return item.hintLabel ?? 'Verb';
+  }
+
+  getHintPrimary(item: InteractivePhraseItem): string {
+    return item.hintText ?? item.infinitive ?? '';
+  }
+
+  formatExpected(item: InteractivePhraseItem): string {
+    return this.getBlanks(item)
+      .map((b) => b.answer ?? '')
+      .join(' / ');
+  }
+
+  getBlankAnswer(itemId: string, blankKey: string): string {
+    return this.answers()[this.makeKey(itemId, blankKey)] ?? '';
+  }
+
+  setBlankAnswer(itemId: string, blankKey: string, value: string): void {
+    const key = this.makeKey(itemId, blankKey);
+    this.answers.update((prev) => ({ ...prev, [key]: value }));
+    if (this.blankStatuses()[key] && this.blankStatuses()[key] !== 'idle') {
+      this.blankStatuses.update((prev) => ({ ...prev, [key]: 'idle' }));
+    }
+    if (this.itemStatuses()[itemId] && this.itemStatuses()[itemId] !== 'idle') {
+      this.itemStatuses.update((prev) => ({ ...prev, [itemId]: 'idle' }));
+    }
+  }
+
+  getBlankStatus(itemId: string, blankKey: string): CheckStatus {
+    return this.blankStatuses()[this.makeKey(itemId, blankKey)] ?? 'idle';
+  }
+
+  getItemStatus(itemId: string): CheckStatus {
+    return this.itemStatuses()[itemId] ?? 'idle';
+  }
+
+  setFocused(itemId: string, blankKey: string): void {
+    this.focusedKey.set(this.makeKey(itemId, blankKey));
+  }
+
+  checkOne(item: InteractivePhraseItem): void {
+    const blanks = this.getBlanks(item);
+    const nextBlankStatuses = { ...this.blankStatuses() };
+    let allCorrect = true;
+
+    for (const b of blanks) {
+      const key = this.makeKey(item.id, b.key!);
+      const userVal = this.normalize(this.answers()[key] ?? '');
+      const expected = this.normalize(b.answer ?? '');
+      const isRight = userVal === expected;
+      nextBlankStatuses[key] = isRight ? 'correct' : 'incorrect';
+      if (!isRight) {
+        allCorrect = false;
+      }
+    }
+
+    this.blankStatuses.set(nextBlankStatuses);
+    this.itemStatuses.update((prev) => ({
+      ...prev,
+      [item.id]: allCorrect ? 'correct' : 'incorrect',
+    }));
+  }
+
+  checkAll(): void {
+    const nextBlankStatuses: Record<string, CheckStatus> = {};
+    const nextItemStatuses: Record<string, CheckStatus> = {};
+
+    for (const item of this.items()) {
+      const blanks = this.getBlanks(item);
+      let allCorrect = true;
+
+      for (const b of blanks) {
+        const key = this.makeKey(item.id, b.key!);
+        const userVal = this.normalize(this.answers()[key] ?? '');
+        const expected = this.normalize(b.answer ?? '');
+        const isRight = userVal === expected;
+        nextBlankStatuses[key] = isRight ? 'correct' : 'incorrect';
+        if (!isRight) {
+          allCorrect = false;
+        }
+      }
+
+      nextItemStatuses[item.id] = allCorrect ? 'correct' : 'incorrect';
+    }
+
+    this.blankStatuses.set(nextBlankStatuses);
+    this.itemStatuses.set(nextItemStatuses);
+  }
+
+  toggleRevealAnswers(): void {
+    this.showAnswers.update((v) => !v);
+  }
+
+  resetAll(): void {
+    this.answers.set({});
+    this.blankStatuses.set({});
+    this.itemStatuses.set({});
+    this.showAnswers.set(false);
+  }
+
+  insertAccent(char: string): void {
+    let target = this.focusedKey();
+    if (!target) {
+      const firstItem = this.items()[0];
+      const firstBlank = firstItem ? this.getBlanks(firstItem)[0] : undefined;
+      if (firstItem && firstBlank?.key) {
+        target = this.makeKey(firstItem.id, firstBlank.key);
+      }
+    }
+    if (!target) {
+      return;
+    }
+    const [itemId, blankKey] = target.split('::');
+    const current = this.answers()[target] ?? '';
+    this.setBlankAnswer(itemId, blankKey, `${current}${char}`);
+  }
+
+  private makeKey(itemId: string, blankKey: string): string {
+    return `${itemId}::${blankKey}`;
+  }
+
+  private normalize(value: string): string {
+    return value.trim().toLocaleLowerCase('pt-PT');
+  }
+
+  private loadSet(config: InteractivePhraseSetConfig): void {
+    this.dataSub?.unsubscribe();
+    this.items.set([]);
+    this.answers.set({});
+    this.blankStatuses.set({});
+    this.itemStatuses.set({});
+    this.showAnswers.set(false);
+    this.focusedKey.set(null);
+    this.error.set(false);
+
+    if (!config.dataFile) {
+      this.loading.set(false);
+      return;
+    }
+
+    this.loading.set(true);
+    this.dataSub = this.http.get<InteractivePhraseItem[]>(config.dataFile).subscribe({
+      next: (data) => {
+        this.items.set(Array.isArray(data) ? data : []);
+        this.loading.set(false);
+      },
+      error: (err) => {
+        console.error('Failed to load interactive phrases:', err);
+        this.error.set(true);
+        this.loading.set(false);
+      },
+    });
+  }
+}

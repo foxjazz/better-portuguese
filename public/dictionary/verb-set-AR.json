@@ -1,0 +1,626 @@
+[
+  {
+    "id": 1,
+    "verb": "andar",
+    "translation": "to walk",
+    "conjugations": {
+      "eu": { "present": "ando", "imperfect": "andava", "preterite": "andei", "pluperfect": "andara", "future": "andarei", "conditional": "andaria" },
+      "tu": { "present": "andas", "imperfect": "andavas", "preterite": "andaste", "pluperfect": "andaras", "future": "andarás", "conditional": "andarias" },
+      "você": { "present": "anda", "imperfect": "andava", "preterite": "andou", "pluperfect": "andara", "future": "andará", "conditional": "andaria" },
+      "nós": { "present": "andamos", "imperfect": "andávamos", "preterite": "andamos", "pluperfect": "andáramos", "future": "andaremos", "conditional": "andaríamos" },
+      "vocês": { "present": "andam", "imperfect": "andavam", "preterite": "andaram", "pluperfect": "andaram", "future": "andarão", "conditional": "andariam" }
+    }
+  },
+  {
+    "id": 2,
+    "verb": "falar",
+    "translation": "to speak",
+    "conjugations": {
+      "eu": { "present": "falo", "imperfect": "falava", "preterite": "falei", "pluperfect": "falara", "future": "falarei", "conditional": "falaria" },
+      "tu": { "present": "falas", "imperfect": "falavas", "preterite": "falaste", "pluperfect": "falaras", "future": "falarás", "conditional": "falarias" },
+      "você": { "present": "fala", "imperfect": "falava", "preterite": "falou", "pluperfect": "falara", "future": "falará", "conditional": "falaria" },
+      "nós": { "present": "falamos", "imperfect": "falávamos", "preterite": "falamos", "pluperfect": "faláramos", "future": "falaremos", "conditional": "falaríamos" },
+      "vocês": { "present": "falam", "imperfect": "falavam", "preterite": "falaram", "pluperfect": "falaram", "future": "falarão", "conditional": "falariam" }
+    }
+  },
+  {
+    "id": 3,
+    "verb": "trabalhar",
+    "translation": "to work",
+    "conjugations": {
+      "eu": { "present": "trabalho", "imperfect": "trabalhava", "preterite": "trabalhei", "pluperfect": "trabalhara", "future": "trabalharei", "conditional": "trabalharia" },
+      "tu": { "present": "trabalhas", "imperfect": "trabalhavas", "preterite": "trabalhaste", "pluperfect": "trabalharas", "future": "trabalharás", "conditional": "trabalharias" },
+      "você": { "present": "trabalha", "imperfect": "trabalhava", "preterite": "trabalhou", "pluperfect": "trabalhara", "future": "trabalhará", "conditional": "trabalharia" },
+      "nós": { "present": "trabalhamos", "imperfect": "trabalhávamos", "preterite": "trabalhamos", "pluperfect": "trabalháramos", "future": "trabalharemos", "conditional": "trabalharíamos" },
+      "vocês": { "present": "trabalham", "imperfect": "trabalhavam", "preterite": "trabalharam", "pluperfect": "trabalharam", "future": "trabalharão", "conditional": "trabalhariam" }
+    }
+  },
+  {
+    "id": 4,
+    "verb": "estudar",
+    "translation": "to study",
+    "conjugations": {
+      "eu": { "present": "estudo", "imperfect": "estudava", "preterite": "estudei", "pluperfect": "estudara", "future": "estudarei", "conditional": "estudaria" },
+      "tu": { "present": "estudas", "imperfect": "estudavas", "preterite": "estudaste", "pluperfect": "estudaras", "future": "estudarás", "conditional": "estudarias" },
+      "você": { "present": "estuda", "imperfect": "estudava", "preterite": "estudou", "pluperfect": "estudara", "future": "estudará", "conditional": "estudaria" },
+      "nós": { "present": "estudamos", "imperfect": "estudávamos", "preterite": "estudamos", "pluperfect": "estudáramos", "future": "estudaremos", "conditional": "estudaríamos" },
+      "vocês": { "present": "estudam", "imperfect": "estudavam", "preterite": "estudaram", "pluperfect": "estudaram", "future": "estudarão", "conditional": "estudariam" }
+    }
+  },
+  {
+    "id": 5,
+    "verb": "morar",
+    "translation": "to live (reside)",
+    "conjugations": {
+      "eu": { "present": "moro", "imperfect": "morava", "preterite": "morei", "pluperfect": "morara", "future": "morarei", "conditional": "moraria" },
+      "tu": { "present": "moras", "imperfect": "moravas", "preterite": "moraste", "pluperfect": "moraras", "future": "morarás", "conditional": "morarias" },
+      "você": { "present": "mora", "imperfect": "morava", "preterite": "morou", "pluperfect": "morara", "future": "morará", "conditional": "moraria" },
+      "nós": { "present": "moramos", "imperfect": "morávamos", "preterite": "moramos", "pluperfect": "moráramos", "future": "moraremos", "conditional": "moraríamos" },
+      "vocês": { "present": "moram", "imperfect": "moravam", "preterite": "moraram", "pluperfect": "moraram", "future": "morarão", "conditional": "morarian" }
+    }
+  },
+  {
+    "id": 6,
+    "verb": "ganhar",
+    "translation": "to win / earn",
+    "conjugations": {
+      "eu": { "present": "ganho", "imperfect": "ganhava", "preterite": "ganhei", "pluperfect": "ganhara", "future": "ganharei", "conditional": "ganharia" },
+      "tu": { "present": "ganhas", "imperfect": "ganhavas", "preterite": "ganhaste", "pluperfect": "ganharas", "future": "ganharás", "conditional": "ganharias" },
+      "você": { "present": "ganha", "imperfect": "ganhava", "preterite": "ganhou", "pluperfect": "ganhara", "future": "ganhará", "conditional": "ganharia" },
+      "nós": { "present": "ganhamos", "imperfect": "ganhávamos", "preterite": "ganhamos", "pluperfect": "ganháramos", "future": "ganharemos", "conditional": "ganharíamos" },
+      "vocês": { "present": "ganham", "imperfect": "ganhavam", "preterite": "ganharam", "pluperfect": "ganharam", "future": "ganharão", "conditional": "ganhariam" }
+    }
+  },
+  {
+    "id": 7,
+    "verb": "contar",
+    "translation": "to count / tell",
+    "conjugations": {
+      "eu": { "present": "conto", "imperfect": "contava", "preterite": "contei", "pluperfect": "contara", "future": "contarei", "conditional": "contaria" },
+      "tu": { "present": "contas", "imperfect": "contavas", "preterite": "contaste", "pluperfect": "contaras", "future": "contarás", "conditional": "contarias" },
+      "você": { "present": "conta", "imperfect": "contava", "preterite": "contou", "pluperfect": "contara", "future": "contará", "conditional": "contaria" },
+      "nós": { "present": "contamos", "imperfect": "contávamos", "preterite": "contamos", "pluperfect": "contáramos", "future": "contaremos", "conditional": "contaríamos" },
+      "vocês": { "present": "contam", "imperfect": "contavam", "preterite": "contaram", "pluperfect": "contaram", "future": "contarão", "conditional": "contariam" }
+    }
+  },
+  {
+    "id": 8,
+    "verb": "explicar",
+    "translation": "to explain",
+    "conjugations": {
+      "eu": { "present": "explico", "imperfect": "explicava", "preterite": "expliquei", "pluperfect": "explicara", "future": "explicarei", "conditional": "explicaria" },
+      "tu": { "present": "explicas", "imperfect": "explicavas", "preterite": "explicaste", "pluperfect": "explicaras", "future": "explicarás", "conditional": "explicarias" },
+      "você": { "present": "explica", "imperfect": "explicava", "preterite": "explicou", "pluperfect": "explicara", "future": "explicará", "conditional": "explicaria" },
+      "nós": { "present": "explicamos", "imperfect": "explicávamos", "preterite": "explicamos", "pluperfect": "explicáramos", "future": "explicaremos", "conditional": "explicaríamos" },
+      "vocês": { "present": "explicam", "imperfect": "explicavam", "preterite": "explicaram", "pluperfect": "explicaram", "future": "explicarão", "conditional": "explicariam" }
+    }
+  },
+  {
+    "id": 9,
+    "verb": "ensinar",
+    "translation": "to teach",
+    "conjugations": {
+      "eu": { "present": "ensino", "imperfect": "ensinava", "preterite": "ensinei", "pluperfect": "ensinara", "future": "ensinarei", "conditional": "ensinaria" },
+      "tu": { "present": "ensinas", "imperfect": "ensinavas", "preterite": "ensinaste", "pluperfect": "ensinaras", "future": "ensinarás", "conditional": "ensinarias" },
+      "você": { "present": "ensina", "imperfect": "ensinava", "preterite": "ensinou", "pluperfect": "ensinara", "future": "ensinará", "conditional": "ensinaria" },
+      "nós": { "present": "ensinamos", "imperfect": "ensinávamos", "preterite": "ensinamos", "pluperfect": "ensináramos", "future": "ensinaremos", "conditional": "ensinaríamos" },
+      "vocês": { "present": "ensinam", "imperfect": "ensinavam", "preterite": "ensinaram", "pluperfect": "ensinaram", "future": "ensinarão", "conditional": "ensinariam" }
+    }
+  },
+  {
+    "id": 10,
+    "verb": "acordar",
+    "translation": "to wake up",
+    "conjugations": {
+      "eu": { "present": "acordo", "imperfect": "acordava", "preterite": "acordei", "pluperfect": "acordara", "future": "acordarei", "conditional": "acordaria" },
+      "tu": { "present": "acordas", "imperfect": "acordavas", "preterite": "acordaste", "pluperfect": "acordaras", "future": "acordarás", "conditional": "acordarias" },
+      "você": { "present": "acorda", "imperfect": "acordava", "preterite": "acordou", "pluperfect": "acordara", "future": "acordará", "conditional": "acordaria" },
+      "nós": { "present": "acordamos", "imperfect": "acordávamos", "preterite": "acordamos", "pluperfect": "acordáramos", "future": "acordaremos", "conditional": "acordaríamos" },
+      "vocês": { "present": "acordam", "imperfect": "acordavam", "preterite": "acordaram", "pluperfect": "acordaram", "future": "acordarão", "conditional": "acordariam" }
+    }
+  },
+  {
+    "id": 11,
+    "verb": "alugar",
+    "translation": "to rent",
+    "conjugations": {
+      "eu": { "present": "alugo", "imperfect": "alugava", "preterite": "aluguei", "pluperfect": "alugara", "future": "alugarei", "conditional": "alugaria" },
+      "tu": { "present": "alugas", "imperfect": "alugavas", "preterite": "alugaste", "pluperfect": "alugaras", "future": "alugarás", "conditional": "alugarias" },
+      "você": { "present": "aluga", "imperfect": "alugava", "preterite": "alugou", "pluperfect": "alugara", "future": "alugará", "conditional": "alugaria" },
+      "nós": { "present": "alugamos", "imperfect": "alugávamos", "preterite": "alugamos", "pluperfect": "alugáramos", "future": "alugaremos", "conditional": "alugaríamos" },
+      "vocês": { "present": "alugam", "imperfect": "alugavam", "preterite": "alugaram", "pluperfect": "alugaram", "future": "alugarão", "conditional": "alugariam" }
+    }
+  },
+  {
+    "id": 12,
+    "verb": "apagar",
+    "translation": "to turn off / erase",
+    "conjugations": {
+      "eu": { "present": "apago", "imperfect": "apagava", "preterite": "apaguei", "pluperfect": "apagara", "future": "apagarei", "conditional": "apagaria" },
+      "tu": { "present": "apagas", "imperfect": "apagavas", "preterite": "apagaste", "pluperfect": "apagaras", "future": "apagarás", "conditional": "apagarias" },
+      "você": { "present": "apaga", "imperfect": "apagava", "preterite": "apagou", "pluperfect": "apagara", "future": "apagará", "conditional": "apagaria" },
+      "nós": { "present": "apagamos", "imperfect": "apagávamos", "preterite": "apagamos", "pluperfect": "apagáramos", "future": "apagaremos", "conditional": "apagaríamos" },
+      "vocês": { "present": "apagam", "imperfect": "apagavam", "preterite": "apagaram", "pluperfect": "apagaram", "future": "apagarão", "conditional": "apagariam" }
+    }
+  },
+  {
+    "id": 13,
+    "verb": "aprovar",
+    "translation": "to approve",
+    "conjugations": {
+      "eu": { "present": "aprovo", "imperfect": "aprovava", "preterite": "aprovei", "pluperfect": "aprovara", "future": "aprovarei", "conditional": "aprovaria" },
+      "tu": { "present": "aprovas", "imperfect": "aprovavas", "preterite": "aprovaste", "pluperfect": "aprovaras", "future": "aprovarás", "conditional": "aprovarias" },
+      "você": { "present": "aprova", "imperfect": "aprovava", "preterite": "aprovou", "pluperfect": "aprovara", "future": "aprovará", "conditional": "aprovaria" },
+      "nós": { "present": "aprovamos", "imperfect": "aprovávamos", "preterite": "aprovamos", "pluperfect": "aprováramos", "future": "aprovaremos", "conditional": "aprovaríamos" },
+      "vocês": { "present": "aprovam", "imperfect": "aprovavam", "preterite": "aprovaram", "pluperfect": "aprovaram", "future": "aprovarão", "conditional": "aprovariam" }
+    }
+  },
+  {
+    "id": 14,
+    "verb": "atrasar",
+    "translation": "to delay / be late",
+    "conjugations": {
+      "eu": { "present": "atraso", "imperfect": "atrasava", "preterite": "atrasei", "pluperfect": "atrasara", "future": "atrasarei", "conditional": "atrasaria" },
+      "tu": { "present": "atrasas", "imperfect": "atrasavas", "preterite": "atrasaste", "pluperfect": "atrasaras", "future": "atrasarás", "conditional": "atrasarias" },
+      "você": { "present": "atrasa", "imperfect": "atrasava", "preterite": "atrasou", "pluperfect": "atrasara", "future": "atrasará", "conditional": "atrasaria" },
+      "nós": { "present": "atrasamos", "imperfect": "atrasávamos", "preterite": "atrasamos", "pluperfect": "atrasáramos", "future": "atrasaremos", "conditional": "atrasaríamos" },
+      "vocês": { "present": "atrasam", "imperfect": "atrasavam", "preterite": "atrasaram", "pluperfect": "atrasaram", "future": "atrasarão", "conditional": "atrasariam" }
+    }
+  },
+  {
+    "id": 15,
+    "verb": "beijar",
+    "translation": "to kiss",
+    "conjugations": {
+      "eu": { "present": "beijo", "imperfect": "beijava", "preterite": "beijei", "pluperfect": "beijara", "future": "beijarei", "conditional": "beijaria" },
+      "tu": { "present": "beijas", "imperfect": "beijavas", "preterite": "beijaste", "pluperfect": "beijaras", "future": "beijarás", "conditional": "beijarias" },
+      "você": { "present": "beija", "imperfect": "beijava", "preterite": "beijou", "pluperfect": "beijara", "future": "beijará", "conditional": "beijaria" },
+      "nós": { "present": "beijamos", "imperfect": "beijávamos", "preterite": "beijamos", "pluperfect": "beijáramos", "future": "beijaremos", "conditional": "beijaríamos" },
+      "vocês": { "present": "beijam", "imperfect": "beijavam", "preterite": "beijaram", "pluperfect": "beijaram", "future": "beijarão", "conditional": "beijariam" }
+    }
+  },
+  {
+    "id": 16,
+    "verb": "brilhar",
+    "translation": "to shine",
+    "conjugations": {
+      "eu": { "present": "brilho", "imperfect": "brilhava", "preterite": "brilhei", "pluperfect": "brilhara", "future": "brilharei", "conditional": "brilharia" },
+      "tu": { "present": "brilhas", "imperfect": "brilhavas", "preterite": "brilhaste", "pluperfect": "brilharas", "future": "brilharás", "conditional": "brilharias" },
+      "você": { "present": "brilha", "imperfect": "brilhava", "preterite": "brilhou", "pluperfect": "brilhara", "future": "brilhará", "conditional": "brilharia" },
+      "nós": { "present": "brilhamos", "imperfect": "brilhávamos", "preterite": "brilhamos", "pluperfect": "brilháramos", "future": "brilharemos", "conditional": "brilharíamos" },
+      "vocês": { "present": "brilham", "imperfect": "brilhavam", "preterite": "brilharam", "pluperfect": "brilharam", "future": "brilharão", "conditional": "brilhariam" }
+    }
+  },
+  {
+    "id": 17,
+    "verb": "calçar",
+    "translation": "to put on (shoes)",
+    "conjugations": {
+      "eu": { "present": "calço", "imperfect": "calçava", "preterite": "calcei", "pluperfect": "calçara", "future": "calçarei", "conditional": "calçaria" },
+      "tu": { "present": "calças", "imperfect": "calçavas", "preterite": "calçaste", "pluperfect": "calçaras", "future": "calçarás", "conditional": "calçarias" },
+      "você": { "present": "calça", "imperfect": "calçava", "preterite": "calçou", "pluperfect": "calçara", "future": "calçará", "conditional": "calçaria" },
+      "nós": { "present": "calçamos", "imperfect": "calçávamos", "preterite": "calçamos", "pluperfect": "calçáramos", "future": "calçaremos", "conditional": "calçaríamos" },
+      "vocês": { "present": "calçam", "imperfect": "calçavam", "preterite": "calçaram", "pluperfect": "calçaram", "future": "calçarão", "conditional": "calçariam" }
+    }
+  },
+  {
+    "id": 18,
+    "verb": "caminhar",
+    "translation": "to walk",
+    "conjugations": {
+      "eu": { "present": "caminho", "imperfect": "caminhava", "preterite": "caminhei", "pluperfect": "caminhara", "future": "caminharei", "conditional": "caminharia" },
+      "tu": { "present": "caminhas", "imperfect": "caminhavas", "preterite": "caminhaste", "pluperfect": "caminharas", "future": "caminharás", "conditional": "caminharias" },
+      "você": { "present": "caminha", "imperfect": "caminhava", "preterite": "caminhou", "pluperfect": "caminhara", "future": "caminhará", "conditional": "caminharia" },
+      "nós": { "present": "caminhamos", "imperfect": "caminhávamos", "preterite": "caminhamos", "pluperfect": "caminháramos", "future": "caminharemos", "conditional": "caminharíamos" },
+      "vocês": { "present": "caminham", "imperfect": "caminhavam", "preterite": "caminharam", "pluperfect": "caminharam", "future": "caminharão", "conditional": "caminhariam" }
+    }
+  },
+  {
+    "id": 19,
+    "verb": "cancelar",
+    "translation": "to cancel",
+    "conjugations": {
+      "eu": { "present": "cancelo", "imperfect": "cancelava", "preterite": "cancelei", "pluperfect": "cancelara", "future": "cancelarei", "conditional": "cancelaria" },
+      "tu": { "present": "cancelas", "imperfect": "cancelavas", "preterite": "cancelaste", "pluperfect": "cancelaras", "future": "cancelarás", "conditional": "cancelarias" },
+      "você": { "present": "cancela", "imperfect": "cancelava", "preterite": "cancelou", "pluperfect": "cancelara", "future": "cancelará", "conditional": "cancelaria" },
+      "nós": { "present": "cancelamos", "imperfect": "cancelávamos", "preterite": "cancelamos", "pluperfect": "canceláramos", "future": "cancelaremos", "conditional": "cancelaríamos" },
+      "vocês": { "present": "cancelam", "imperfect": "cancelavam", "preterite": "cancelaram", "pluperfect": "cancelaram", "future": "cancelarão", "conditional": "cancelariam" }
+    }
+  },
+  {
+    "id": 20,
+    "verb": "concordar",
+    "translation": "to agree",
+    "conjugations": {
+      "eu": { "present": "concordo", "imperfect": "concordava", "preterite": "concordei", "pluperfect": "concordara", "future": "concordarei", "conditional": "concordaria" },
+      "tu": { "present": "concordas", "imperfect": "concordavas", "preterite": "concordaste", "pluperfect": "concordaras", "future": "concordarás", "conditional": "concordarias" },
+      "você": { "present": "concorda", "imperfect": "concordava", "preterite": "concordou", "pluperfect": "concordara", "future": "concordará", "conditional": "concordaria" },
+      "nós": { "present": "concordamos", "imperfect": "concordávamos", "preterite": "concordamos", "pluperfect": "concordáramos", "future": "concordaremos", "conditional": "concordaríamos" },
+      "vocês": { "present": "concordam", "imperfect": "concordavam", "preterite": "concordaram", "pluperfect": "concordaram", "future": "concordarão", "conditional": "concordariam" }
+    }
+  },
+  {
+    "id": 21,
+    "verb": "confiar",
+    "translation": "to trust",
+    "conjugations": {
+      "eu": { "present": "confio", "imperfect": "confiava", "preterite": "confiei", "pluperfect": "confiara", "future": "confiarei", "conditional": "confiaria" },
+      "tu": { "present": "confias", "imperfect": "confiavas", "preterite": "confiaste", "pluperfect": "confiaras", "future": "confiarás", "conditional": "confiarias" },
+      "você": { "present": "confia", "imperfect": "confiava", "preterite": "confiou", "pluperfect": "confiara", "future": "confiará", "conditional": "confiaria" },
+      "nós": { "present": "confiamos", "imperfect": "confiávamos", "preterite": "confiamos", "pluperfect": "confiáramos", "future": "confiaremos", "conditional": "confiaríamos" },
+      "vocês": { "present": "confiam", "imperfect": "confiavam", "preterite": "confiaram", "pluperfect": "confiaram", "future": "confiarão", "conditional": "confiariam" }
+    }
+  },
+  {
+    "id": 22,
+    "verb": "conversar",
+    "translation": "to talk / chat",
+    "conjugations": {
+      "eu": { "present": "converso", "imperfect": "conversava", "preterite": "conversei", "pluperfect": "conversara", "future": "conversarei", "conditional": "conversaria" },
+      "tu": { "present": "conversas", "imperfect": "conversavas", "preterite": "conversaste", "pluperfect": "conversaras", "future": "conversarás", "conditional": "conversarias" },
+      "você": { "present": "conversa", "imperfect": "conversava", "preterite": "conversou", "pluperfect": "conversara", "future": "conversará", "conditional": "conversaria" },
+      "nós": { "present": "conversamos", "imperfect": "conversávamos", "preterite": "conversamos", "pluperfect": "conversáramos", "future": "conversaremos", "conditional": "conversaríamos" },
+      "vocês": { "present": "conversam", "imperfect": "conversavam", "preterite": "conversaram", "pluperfect": "conversaram", "future": "conversarão", "conditional": "conversariam" }
+    }
+  },
+  {
+    "id": 23,
+    "verb": "cortar",
+    "translation": "to cut",
+    "conjugations": {
+      "eu": { "present": "corto", "imperfect": "cortava", "preterite": "cortei", "pluperfect": "cortara", "future": "cortarei", "conditional": "cortaria" },
+      "tu": { "present": "cortas", "imperfect": "cortavas", "preterite": "cortaste", "pluperfect": "cortaras", "future": "cortarás", "conditional": "cortarias" },
+      "você": { "present": "corta", "imperfect": "cortava", "preterite": "cortou", "pluperfect": "cortara", "future": "cortará", "conditional": "cortaria" },
+      "nós": { "present": "cortamos", "imperfect": "cortávamos", "preterite": "cortamos", "pluperfect": "cortáramos", "future": "cortaremos", "conditional": "cortaríamos" },
+      "vocês": { "present": "cortam", "imperfect": "cortavam", "preterite": "cortaram", "pluperfect": "cortaram", "future": "cortarão", "conditional": "cortariam" }
+    }
+  },
+  {
+    "id": 24,
+    "verb": "criar",
+    "translation": "to create / raise",
+    "conjugations": {
+      "eu": { "present": "crio", "imperfect": "criava", "preterite": "criei", "pluperfect": "criara", "future": "criarei", "conditional": "criaria" },
+      "tu": { "present": "crias", "imperfect": "criavas", "preterite": "criaste", "pluperfect": "criaras", "future": "criarás", "conditional": "criarias" },
+      "você": { "present": "cria", "imperfect": "criava", "preterite": "criou", "pluperfect": "criara", "future": "criará", "conditional": "criaria" },
+      "nós": { "present": "criamos", "imperfect": "criávamos", "preterite": "criamos", "pluperfect": "criáramos", "future": "criaremos", "conditional": "criaríamos" },
+      "vocês": { "present": "criam", "imperfect": "criavam", "preterite": "criaram", "pluperfect": "criaram", "future": "criarão", "conditional": "criariam" }
+    }
+  },
+  {
+    "id": 25,
+    "verb": "desenhar",
+    "translation": "to draw",
+    "conjugations": {
+      "eu": { "present": "desenho", "imperfect": "desenhava", "preterite": "desenhei", "pluperfect": "desenhara", "future": "desenharei", "conditional": "desenharia" },
+      "tu": { "present": "desenhas", "imperfect": "desenhavas", "preterite": "desenhaste", "pluperfect": "desenharas", "future": "desenharás", "conditional": "desenharias" },
+      "você": { "present": "desenha", "imperfect": "desenhava", "preterite": "desenhou", "pluperfect": "desenhara", "future": "desenhará", "conditional": "desenharia" },
+      "nós": { "present": "desenhamos", "imperfect": "desenhávamos", "preterite": "desenhamos", "pluperfect": "desenháramos", "future": "desenharemos", "conditional": "desenharíamos" },
+      "vocês": { "present": "desenham", "imperfect": "desenhavam", "preterite": "desenharam", "pluperfect": "desenharam", "future": "desenharão", "conditional": "desenhariam" }
+    }
+  },
+  {
+    "id": 26,
+    "verb": "descansar",
+    "translation": "to rest",
+    "conjugations": {
+      "eu": { "present": "descanso", "imperfect": "descansava", "preterite": "descansei", "pluperfect": "descansara", "future": "descansarei", "conditional": "descansaria" },
+      "tu": { "present": "descansas", "imperfect": "descansavas", "preterite": "descansaste", "pluperfect": "descansaras", "future": "descansarás", "conditional": "descansarias" },
+      "você": { "present": "descansa", "imperfect": "descansava", "preterite": "descansou", "pluperfect": "descansara", "future": "descansará", "conditional": "descansaria" },
+      "nós": { "present": "descansamos", "imperfect": "descansávamos", "preterite": "descansamos", "pluperfect": "descansáramos", "future": "descansaremos", "conditional": "descansaríamos" },
+      "vocês": { "present": "descansam", "imperfect": "descansavam", "preterite": "descansaram", "pluperfect": "descansaram", "future": "descansarão", "conditional": "descansariam" }
+    }
+  },
+  {
+    "id": 27,
+    "verb": "estacionar",
+    "translation": "to park",
+    "conjugations": {
+      "eu": { "present": "estaciono", "imperfect": "estacionava", "preterite": "estacionei", "pluperfect": "estacionara", "future": "estacionarei", "conditional": "estacionaria" },
+      "tu": { "present": "estacionas", "imperfect": "estacionavas", "preterite": "estacionaste", "pluperfect": "estacionaras", "future": "estacionarás", "conditional": "estacionarias" },
+      "você": { "present": "estaciona", "imperfect": "estacionava", "preterite": "estacionou", "pluperfect": "estacionara", "future": "estacionará", "conditional": "estacionaria" },
+      "nós": { "present": "estacionamos", "imperfect": "estacionávamos", "preterite": "estacionamos", "pluperfect": "estacionáramos", "future": "estacionaremos", "conditional": "estacionaríamos" },
+      "vocês": { "present": "estacionam", "imperfect": "estacionavam", "preterite": "estacionaram", "pluperfect": "estacionaram", "future": "estacionarão", "conditional": "estacionariam" }
+    }
+  },
+  {
+    "id": 28,
+    "verb": "formar",
+    "translation": "to form",
+    "conjugations": {
+      "eu": { "present": "formo", "imperfect": "formava", "preterite": "formei", "pluperfect": "formara", "future": "formarei", "conditional": "formaria" },
+      "tu": { "present": "formas", "imperfect": "formavas", "preterite": "formaste", "pluperfect": "formaras", "future": "formarás", "conditional": "formarias" },
+      "você": { "present": "forma", "imperfect": "formava", "preterite": "formou", "pluperfect": "formara", "future": "formará", "conditional": "formaria" },
+      "nós": { "present": "formamos", "imperfect": "formávamos", "preterite": "formamos", "pluperfect": "formáramos", "future": "formaremos", "conditional": "formaríamos" },
+      "vocês": { "present": "formam", "imperfect": "formavam", "preterite": "formaram", "pluperfect": "formaram", "future": "formarão", "conditional": "formariam" }
+    }
+  },
+  {
+    "id": 29,
+    "verb": "gritar",
+    "translation": "to shout",
+    "conjugations": {
+      "eu": { "present": "grito", "imperfect": "gritava", "preterite": "gritei", "pluperfect": "gritara", "future": "gritarei", "conditional": "gritaria" },
+      "tu": { "present": "gritas", "imperfect": "gritavas", "preterite": "gritaste", "pluperfect": "gritaras", "future": "gritarás", "conditional": "gritarias" },
+      "você": { "present": "grita", "imperfect": "gritava", "preterite": "gritou", "pluperfect": "gritara", "future": "gritará", "conditional": "gritaria" },
+      "nós": { "present": "gritamos", "imperfect": "gritávamos", "preterite": "gritamos", "pluperfect": "gritáramos", "future": "gritaremos", "conditional": "gritaríamos" },
+      "vocês": { "present": "gritam", "imperfect": "gritavam", "preterite": "gritaram", "pluperfect": "gritaram", "future": "gritarão", "conditional": "gritariam" }
+    }
+  },
+  {
+    "id": 30,
+    "verb": "imaginar",
+    "translation": "to imagine",
+    "conjugations": {
+      "eu": { "present": "imagino", "imperfect": "imaginava", "preterite": "imaginei", "pluperfect": "imaginara", "future": "imaginarei", "conditional": "imaginaria" },
+      "tu": { "present": "imaginas", "imperfect": "imaginavas", "preterite": "imaginaste", "pluperfect": "imaginaras", "future": "imaginarás", "conditional": "imaginarias" },
+      "você": { "present": "imagina", "imperfect": "imaginava", "preterite": "imaginou", "pluperfect": "imaginara", "future": "imaginará", "conditional": "imaginaria" },
+      "nós": { "present": "imaginamos", "imperfect": "imaginávamos", "preterite": "imaginamos", "pluperfect": "imagináramos", "future": "imaginaremos", "conditional": "imaginaríamos" },
+      "vocês": { "present": "imaginam", "imperfect": "imaginavam", "preterite": "imaginaram", "pluperfect": "imaginaram", "future": "imaginarão", "conditional": "imaginariam" }
+    }
+  },
+  {
+    "id": 31,
+    "verb": "jogar",
+    "translation": "to play",
+    "conjugations": {
+      "eu": { "present": "jogo", "imperfect": "jogava", "preterite": "joguei", "pluperfect": "jogara", "future": "jogarei", "conditional": "jogaria" },
+      "tu": { "present": "jogas", "imperfect": "jogavas", "preterite": "jogaste", "pluperfect": "jogaras", "future": "jogarás", "conditional": "jogarias" },
+      "você": { "present": "joga", "imperfect": "jogava", "preterite": "jogou", "pluperfect": "jogara", "future": "jogará", "conditional": "jogaria" },
+      "nós": { "present": "jogamos", "imperfect": "jogávamos", "preterite": "jogamos", "pluperfect": "jogáramos", "future": "jogaremos", "conditional": "jogaríamos" },
+      "vocês": { "present": "jogam", "imperfect": "jogavam", "preterite": "jogaram", "pluperfect": "jogaram", "future": "jogarão", "conditional": "jogariam" }
+    }
+  },
+  {
+    "id": 32,
+    "verb": "lavar",
+    "translation": "to wash",
+    "conjugations": {
+      "eu": { "present": "lavo", "imperfect": "lavava", "preterite": "lavei", "pluperfect": "lavara", "future": "lavarei", "conditional": "lavaria" },
+      "tu": { "present": "lavas", "imperfect": "lavavas", "preterite": "lavaste", "pluperfect": "lavaras", "future": "lavarás", "conditional": "lavarias" },
+      "você": { "present": "lava", "imperfect": "lavava", "preterite": "lavou", "pluperfect": "lavara", "future": "lavará", "conditional": "lavaria" },
+      "nós": { "present": "lavamos", "imperfect": "lavávamos", "preterite": "lavamos", "pluperfect": "laváramos", "future": "lavaremos", "conditional": "lavaríamos" },
+      "vocês": { "present": "lavam", "imperfect": "lavavam", "preterite": "lavaram", "pluperfect": "lavaram", "future": "lavarão", "conditional": "lavariam" }
+    }
+  },
+  {
+    "id": 33,
+    "verb": "mandar",
+    "translation": "to send / order",
+    "conjugations": {
+      "eu": { "present": "mando", "imperfect": "mandava", "preterite": "mandei", "pluperfect": "mandara", "future": "mandarei", "conditional": "mandaria" },
+      "tu": { "present": "mandas", "imperfect": "mandavas", "preterite": "mandaste", "pluperfect": "mandaras", "future": "mandarás", "conditional": "mandarias" },
+      "você": { "present": "manda", "imperfect": "mandava", "preterite": "mandou", "pluperfect": "mandara", "future": "mandará", "conditional": "mandaria" },
+      "nós": { "present": "mandamos", "imperfect": "mandávamos", "preterite": "mandamos", "pluperfect": "mandáramos", "future": "mandaremos", "conditional": "mandaríamos" },
+      "vocês": { "present": "mandam", "imperfect": "mandavam", "preterite": "mandaram", "pluperfect": "mandaram", "future": "mandarão", "conditional": "mandariam" }
+    }
+  },
+  {
+    "id": 34,
+    "verb": "melhorar",
+    "translation": "to improve",
+    "conjugations": {
+      "eu": { "present": "melhoro", "imperfect": "melhorava", "preterite": "melhorei", "pluperfect": "melhora", "future": "melhorarei", "conditional": "melhoraria" },
+      "tu": { "present": "melhoras", "imperfect": "melhoravas", "preterite": "melhoraste", "pluperfect": "melhoras", "future": "melhorarás", "conditional": "melhorarias" },
+      "você": { "present": "melhora", "imperfect": "melhorava", "preterite": "melhorou", "pluperfect": "melhora", "future": "melhorará", "conditional": "melhoraria" },
+      "nós": { "present": "melhoramos", "imperfect": "melhorávamos", "preterite": "melhoramos", "pluperfect": "melhoráramos", "future": "melhoraremos", "conditional": "melhoraríamos" },
+      "vocês": { "present": "melhoram", "imperfect": "melhoravam", "preterite": "melhoraram", "pluperfect": "melhoraram", "future": "melhorarão", "conditional": "melhorariam" }
+    }
+  },
+  {
+    "id": 35,
+    "verb": "nadar",
+    "translation": "to swim",
+    "conjugations": {
+      "eu": { "present": "nado", "imperfect": "nadava", "preterite": "nadei", "pluperfect": "nadara", "future": "nadarei", "conditional": "nadaria" },
+      "tu": { "present": "nadas", "imperfect": "nadadavas", "preterite": "nadaste", "pluperfect": "nadaras", "future": "nadarás", "conditional": "nadarias" },
+      "você": { "present": "nada", "imperfect": "nadava", "preterite": "nadou", "pluperfect": "nadara", "future": "nadará", "conditional": "nadaria" },
+      "nós": { "present": "nadamos", "imperfect": "nadávamos", "preterite": "nadamos", "pluperfect": "nadáramos", "future": "nadaremos", "conditional": "nadaríamos" },
+      "vocês": { "present": "nadam", "imperfect": "nadavam", "preterite": "nadaram", "pluperfect": "nadaram", "future": "nadarão", "conditional": "nadariam" }
+    }
+  },
+  {
+    "id": 36,
+    "verb": "notar",
+    "translation": "to notice",
+    "conjugations": {
+      "eu": { "present": "noto", "imperfect": "notava", "preterite": "notei", "pluperfect": "notara", "future": "notarei", "conditional": "notaria" },
+      "tu": { "present": "notas", "imperfect": "notavas", "preterite": "notaste", "pluperfect": "notaras", "future": "notarás", "conditional": "notarias" },
+      "você": { "present": "nota", "imperfect": "notava", "preterite": "notou", "pluperfect": "notara", "future": "notará", "conditional": "notaria" },
+      "nós": { "present": "notamos", "imperfect": "notávamos", "preterite": "notamos", "pluperfect": "notáramos", "future": "notaremos", "conditional": "notaríamos" },
+      "vocês": { "present": "notam", "imperfect": "notavam", "preterite": "notaram", "pluperfect": "notaram", "future": "notarão", "conditional": "notariam" }
+    }
+  },
+  {
+    "id": 37,
+    "verb": "organizar",
+    "translation": "to organize",
+    "conjugations": {
+      "eu": { "present": "organizo", "imperfect": "organizava", "preterite": "organizei", "pluperfect": "organizara", "future": "organizarei", "conditional": "organizaria" },
+      "tu": { "present": "organizas", "imperfect": "organizavas", "preterite": "organizaste", "pluperfect": "organizaras", "future": "organizarás", "conditional": "organizarias" },
+      "você": { "present": "organiza", "imperfect": "organizava", "preterite": "organizou", "pluperfect": "organizara", "future": "organizará", "conditional": "organizaria" },
+      "nós": { "present": "organizamos", "imperfect": "organizávamos", "preterite": "organizamos", "pluperfect": "organizáramos", "future": "organizaremos", "conditional": "organizaríamos" },
+      "vocês": { "present": "organizam", "imperfect": "organizavam", "preterite": "organizaram", "pluperfect": "organizaram", "future": "organizarão", "conditional": "organizariam" }
+    }
+  },
+  {
+    "id": 38,
+    "verb": "parar",
+    "translation": "to stop",
+    "conjugations": {
+      "eu": { "present": "paro", "imperfect": "parava", "preterite": "parei", "pluperfect": "parara", "future": "pararei", "conditional": "pararia" },
+      "tu": { "present": "paras", "imperfect": "paravas", "preterite": "paraste", "pluperfect": "pararas", "future": "pararás", "conditional": "pararias" },
+      "você": { "present": "para", "imperfect": "parava", "preterite": "parou", "pluperfect": "parara", "future": "parará", "conditional": "pararia" },
+      "nós": { "present": "paramos", "imperfect": "parávamos", "preterite": "paramos", "pluperfect": "paráramos", "future": "pararemos", "conditional": "pararíamos" },
+      "vocês": { "present": "param", "imperfect": "paravam", "preterite": "pararam", "pluperfect": "pararam", "future": "pararão", "conditional": "parariam" }
+    }
+  },
+  {
+    "id": 39,
+    "verb": "participar",
+    "translation": "to participate",
+    "conjugations": {
+      "eu": { "present": "participo", "imperfect": "participava", "preterite": "participei", "pluperfect": "participara", "future": "participarei", "conditional": "participaria" },
+      "tu": { "present": "participas", "imperfect": "participavas", "preterite": "participaste", "pluperfect": "participaras", "future": "participarás", "conditional": "participarias" },
+      "você": { "present": "participa", "imperfect": "participava", "preterite": "participou", "pluperfect": "participara", "future": "participará", "conditional": "participaria" },
+      "nós": { "present": "participamos", "imperfect": "participávamos", "preterite": "participamos", "pluperfect": "participáramos", "future": "participaremos", "conditional": "participaríamos" },
+      "vocês": { "present": "participam", "imperfect": "participavam", "preterite": "participaram", "pluperfect": "participaram", "future": "participarão", "conditional": "participariam" }
+    }
+  },
+  {
+    "id": 40,
+    "verb": "pintar",
+    "translation": "to paint",
+    "conjugations": {
+      "eu": { "present": "pinto", "imperfect": "pintava", "preterite": "pintei", "pluperfect": "pintara", "future": "pintarei", "conditional": "pintaria" },
+      "tu": { "present": "pintas", "imperfect": "pintavas", "preterite": "pintaste", "pluperfect": "pintaras", "future": "pintarás", "conditional": "pintarias" },
+      "você": { "present": "pinta", "imperfect": "pintava", "preterite": "pintou", "pluperfect": "pintara", "future": "pintará", "conditional": "pintaria" },
+      "nós": { "present": "pintamos", "imperfect": "pintávamos", "preterite": "pintamos", "pluperfect": "pintáramos", "future": "pintaremos", "conditional": "pintaríamos" },
+      "vocês": { "present": "pintam", "imperfect": "pintavam", "preterite": "pintaram", "pluperfect": "pintaram", "future": "pintarão", "conditional": "pintariam" }
+    }
+  },
+  {
+    "id": 41,
+    "verb": "preparar",
+    "translation": "to prepare",
+    "conjugations": {
+      "eu": { "present": "preparo", "imperfect": "preparava", "preterite": "preparei", "pluperfect": "preparara", "future": "prepararei", "conditional": "prepararia" },
+      "tu": { "present": "preparas", "imperfect": "preparavas", "preterite": "preparaste", "pluperfect": "prepararas", "future": "prepararás", "conditional": "prepararias" },
+      "você": { "present": "prepara", "imperfect": "preparava", "preterite": "preparou", "pluperfect": "preparara", "future": "preparará", "conditional": "prepararia" },
+      "nós": { "present": "preparamos", "imperfect": "preparávamos", "preterite": "preparamos", "pluperfect": "preparáramos", "future": "prepararemos", "conditional": "prepararíamos" },
+      "vocês": { "present": "preparam", "imperfect": "preparavam", "preterite": "prepararam", "pluperfect": "prepararam", "future": "prepararão", "conditional": "preparariam" }
+    }
+  },
+  {
+    "id": 42,
+    "verb": "provar",
+    "translation": "to try / taste",
+    "conjugations": {
+      "eu": { "present": "provo", "imperfect": "provava", "preterite": "provei", "pluperfect": "provara", "future": "provarei", "conditional": "provaria" },
+      "tu": { "present": "provas", "imperfect": "provavas", "preterite": "provaste", "pluperfect": "provaras", "future": "provarás", "conditional": "provarias" },
+      "você": { "present": "prova", "imperfect": "provava", "preterite": "provou", "pluperfect": "provara", "future": "provará", "conditional": "provaria" },
+      "nós": { "present": "provamos", "imperfect": "provávamos", "preterite": "provamos", "pluperfect": "prováramos", "future": "provaremos", "conditional": "provaríamos" },
+      "vocês": { "present": "provam", "imperfect": "provavam", "preterite": "provaram", "pluperfect": "provaram", "future": "provarão", "conditional": "provariam" }
+    }
+  },
+  {
+    "id": 43,
+    "verb": "puxar",
+    "translation": "to pull",
+    "conjugations": {
+      "eu": { "present": "puxo", "imperfect": "puxava", "preterite": "puxei", "pluperfect": "puxara", "future": "puxarei", "conditional": "puxaria" },
+      "tu": { "present": "puxas", "imperfect": "puxavas", "preterite": "puxaste", "pluperfect": "puxaras", "future": "puxarás", "conditional": "puxarias" },
+      "você": { "present": "puxa", "imperfect": "puxava", "preterite": "puxou", "pluperfect": "puxara", "future": "puxará", "conditional": "puxaria" },
+      "nós": { "present": "puxamos", "imperfect": "puxávamos", "preterite": "puxamos", "pluperfect": "puxáramos", "future": "puxaremos", "conditional": "puxaríamos" },
+      "vocês": { "present": "puxam", "imperfect": "puxavam", "preterite": "puxaram", "pluperfect": "puxaram", "future": "puxarão", "conditional": "puxariam" }
+    }
+  },
+  {
+    "id": 44,
+    "verb": "reparar",
+    "translation": "to notice / fix",
+    "conjugations": {
+      "eu": { "present": "reparo", "imperfect": "reparava", "preterite": "reparei", "pluperfect": "reparara", "future": "repararei", "conditional": "repararia" },
+      "tu": { "present": "reparas", "imperfect": "reparavas", "preterite": "reparaste", "pluperfect": "repararas", "future": "repararás", "conditional": "repararias" },
+      "você": { "present": "repara", "imperfect": "reparava", "preterite": "reparou", "pluperfect": "reparara", "future": "reparará", "conditional": "repararia" },
+      "nós": { "present": "reparamos", "imperfect": "reparávamos", "preterite": "reparamos", "pluperfect": "reparáramos", "future": "repararemos", "conditional": "repararíamos" },
+      "vocês": { "present": "reparam", "imperfect": "reparavam", "preterite": "repararam", "pluperfect": "repararam", "future": "repararão", "conditional": "reparariam" }
+    }
+  },
+  {
+    "id": 45,
+    "verb": "reservar",
+    "translation": "to reserve",
+    "conjugations": {
+      "eu": { "present": "reservo", "imperfect": "reservava", "preterite": "reservei", "pluperfect": "reservara", "future": "reservarei", "conditional": "reservaria" },
+      "tu": { "present": "reservas", "imperfect": "reservavas", "preterite": "reservaste", "pluperfect": "reservaras", "future": "reservarás", "conditional": "reservarias" },
+      "você": { "present": "reserva", "imperfect": "reservava", "preterite": "reservou", "pluperfect": "reservara", "future": "reservará", "conditional": "reservaria" },
+      "nós": { "present": "reservamos", "imperfect": "reservávamos", "preterite": "reservamos", "pluperfect": "reserváramos", "future": "reservaremos", "conditional": "reservaríamos" },
+      "vocês": { "present": "reservam", "imperfect": "reservavam", "preterite": "reservaram", "pluperfect": "reservaram", "future": "reservarão", "conditional": "reservariam" }
+    }
+  },
+  {
+    "id": 46,
+    "verb": "resultar",
+    "translation": "to result",
+    "conjugations": {
+      "eu": { "present": "resulto", "imperfect": "resultava", "preterite": "resultei", "pluperfect": "resultara", "future": "resultarei", "conditional": "resultaria" },
+      "tu": { "present": "resultas", "imperfect": "resultavas", "preterite": "resultaste", "pluperfect": "resultaras", "future": "resultarás", "conditional": "resultarias" },
+      "você": { "present": "resulta", "imperfect": "resultava", "preterite": "resultou", "pluperfect": "resultara", "future": "resultará", "conditional": "resultaria" },
+      "nós": { "present": "resultamos", "imperfect": "resultávamos", "preterite": "resultamos", "pluperfect": "resultáramos", "future": "resultaremos", "conditional": "resultaríamos" },
+      "vocês": { "present": "resultam", "imperfect": "resultavam", "preterite": "resultaram", "pluperfect": "resultaram", "future": "resultarão", "conditional": "resultariam" }
+    }
+  },
+  {
+    "id": 47,
+    "verb": "riscar",
+    "translation": "to cross out / scratch",
+    "conjugations": {
+      "eu": { "present": "risco", "imperfect": "riscava", "preterite": "risquei", "pluperfect": "riscara", "future": "riscarei", "conditional": "riscaria" },
+      "tu": { "present": "riscas", "imperfect": "riscavas", "preterite": "riscaste", "pluperfect": "riscaras", "future": "riscarás", "conditional": "riscarias" },
+      "você": { "present": "risca", "imperfect": "riscava", "preterite": "riscou", "pluperfect": "riscara", "future": "riscará", "conditional": "riscaria" },
+      "nós": { "present": "riscamos", "imperfect": "riscávamos", "preterite": "riscamos", "pluperfect": "riscáramos", "future": "riscaremos", "conditional": "riscaríamos" },
+      "vocês": { "present": "riscam", "imperfect": "riscavam", "preterite": "riscaram", "pluperfect": "riscaram", "future": "riscarão", "conditional": "riscariam" }
+    }
+  },
+  {
+    "id": 48,
+    "verb": "salvar",
+    "translation": "to save",
+    "conjugations": {
+      "eu": { "present": "salvo", "imperfect": "salvava", "preterite": "salvei", "pluperfect": "salvara", "future": "salvarei", "conditional": "salvaria" },
+      "tu": { "present": "salvas", "imperfect": "salvavas", "preterite": "salvaste", "pluperfect": "salvaras", "future": "salvarás", "conditional": "salvarias" },
+      "você": { "present": "salva", "imperfect": "salvava", "preterite": "salvou", "pluperfect": "salvara", "future": "salvará", "conditional": "salvaria" },
+      "nós": { "present": "salvamos", "imperfect": "salvávamos", "preterite": "salvamos", "pluperfect": "salváramos", "future": "salvaremos", "conditional": "salvaríamos" },
+      "vocês": { "present": "salvam", "imperfect": "salvavam", "preterite": "salvaram", "pluperfect": "salvaram", "future": "salvarão", "conditional": "salvariam" }
+    }
+  },
+  {
+    "id": 49,
+    "verb": "secar",
+    "translation": "to dry",
+    "conjugations": {
+      "eu": { "present": "seco", "imperfect": "secava", "preterite": "sequei", "pluperfect": "secara", "future": "secarei", "conditional": "secaria" },
+      "tu": { "present": "secas", "imperfect": "secavas", "preterite": "secaste", "pluperfect": "secaras", "future": "secarás", "conditional": "secarias" },
+      "você": { "present": "seca", "imperfect": "secava", "preterite": "secou", "pluperfect": "secara", "future": "secará", "conditional": "secaria" },
+      "nós": { "present": "secamos", "imperfect": "secávamos", "preterite": "secamos", "pluperfect": "secáramos", "future": "secaremos", "conditional": "secaríamos" },
+      "vocês": { "present": "secam", "imperfect": "secavam", "preterite": "secaram", "pluperfect": "secaram", "future": "secarão", "conditional": "secariam" }
+    }
+  },
+  {
+    "id": 50,
+    "verb": "sentar",
+    "translation": "to seat",
+    "conjugations": {
+      "eu": { "present": "sento", "imperfect": "sentava", "preterite": "sentei", "pluperfect": "sentara", "future": "sentarei", "conditional": "sentaria" },
+      "tu": { "present": "sentas", "imperfect": "sentavas", "preterite": "sentaste", "pluperfect": "sentaras", "future": "sentarás", "conditional": "sentarias" },
+      "você": { "present": "senta", "imperfect": "sentava", "preterite": "sentou", "pluperfect": "sentara", "future": "sentará", "conditional": "sentaria" },
+      "nós": { "present": "sentamos", "imperfect": "sentávamos", "preterite": "sentamos", "pluperfect": "sentáramos", "future": "sentaremos", "conditional": "sentaríamos" },
+      "vocês": { "present": "sentam", "imperfect": "sentavam", "preterite": "sentaram", "pluperfect": "sentaram", "future": "sentarão", "conditional": "sentariam" }
+    }
+  },
+  {
+    "id": 51,
+    "verb": "tocar",
+    "translation": "to touch / play (music)",
+    "conjugations": {
+      "eu": { "present": "toco", "imperfect": "tocava", "preterite": "toquei", "pluperfect": "tocara", "future": "tocarei", "conditional": "tocaria" },
+      "tu": { "present": "tocas", "imperfect": "tocavas", "preterite": "tocaste", "pluperfect": "tocaras", "future": "tocarás", "conditional": "tocarias" },
+      "você": { "present": "toca", "imperfect": "tocava", "preterite": "tocou", "pluperfect": "tocara", "future": "tocará", "conditional": "tocaria" },
+      "nós": { "present": "tocamos", "imperfect": "tocávamos", "preterite": "tocamos", "pluperfect": "tocáramos", "future": "tocaremos", "conditional": "tocaríamos" },
+      "vocês": { "present": "tocam", "imperfect": "tocavam", "preterite": "tocaram", "pluperfect": "tocaram", "future": "tocarão", "conditional": "tocariam" }
+    }
+  },
+  {
+    "id": 52,
+    "verb": "treinar",
+    "translation": "to train",
+    "conjugations": {
+      "eu": { "present": "treino", "imperfect": "treinava", "preterite": "treinei", "pluperfect": "treinara", "future": "treinarei", "conditional": "treinaria" },
+      "tu": { "present": "treinas", "imperfect": "treinavas", "preterite": "treinaste", "pluperfect": "treinaras", "future": "treinarás", "conditional": "treinarias" },
+      "você": { "present": "treina", "imperfect": "treinava", "preterite": "treinou", "pluperfect": "treinara", "future": "treinará", "conditional": "treinaria" },
+      "nós": { "present": "treinamos", "imperfect": "treinávamos", "preterite": "treinamos", "pluperfect": "treináramos", "future": "treinaremos", "conditional": "treinaríamos" },
+      "vocês": { "present": "treinam", "imperfect": "treinavam", "preterite": "treinaram", "pluperfect": "treinaram", "future": "treinarão", "conditional": "treinariam" }
+    }
+  }
+]

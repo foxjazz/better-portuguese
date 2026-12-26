@@ -1,0 +1,177 @@
+[
+  {
+    "id": "ip3-1",
+    "en": "I need a lot of paint.",
+    "hintLabel": "Focus",
+    "hintText": "quantity (fem. sing.)",
+    "segments": [
+      { "type": "text", "value": "Eu preciso de " },
+      { "type": "blank", "key": "b1", "answer": "muita", "hint": "a lot of (fem.)", "placeholder": "word" },
+      { "type": "text", "value": " tinta." }
+    ],
+    "fullPt": "Eu preciso de muita tinta."
+  },
+  {
+    "id": "ip3-2",
+    "en": "How much is that, is it a lot?",
+    "hintLabel": "Focus",
+    "hintText": "question & quantity",
+    "segments": [
+      { "type": "blank", "key": "b1", "answer": "Quanto", "hint": "how much", "placeholder": "word" },
+      { "type": "text", "value": " custa isso, é " },
+      { "type": "blank", "key": "b2", "answer": "muito", "hint": "a lot", "placeholder": "word" },
+      { "type": "text", "value": "?" }
+    ],
+    "fullPt": "Quanto custa isso, é muito?"
+  },
+  {
+    "id": "ip3-3",
+    "en": "How tall can he be? He is much taller than me.",
+    "hintLabel": "Focus",
+    "hintText": "height & comparison",
+    "segments": [
+      { "type": "text", "value": "Quão " },
+      { "type": "blank", "key": "b1", "answer": "alto", "hint": "tall (masc.)", "placeholder": "adj" },
+      { "type": "text", "value": " pode ele ser? Ele é " },
+      { "type": "blank", "key": "b2", "answer": "muito", "hint": "much", "placeholder": "word" },
+      { "type": "text", "value": " " },
+      { "type": "blank", "key": "b3", "answer": "mais", "hint": "more (-er)", "placeholder": "word" },
+      { "type": "text", "value": " alto do que eu." }
+    ],
+    "fullPt": "Quão alto pode ele ser? Ele é muito mais alto do que eu."
+  },
+  {
+    "id": "ip3-4",
+    "en": "That is a very short trip.",
+    "hintLabel": "Focus",
+    "hintText": "intensifier & adjective (fem.)",
+    "segments": [
+      { "type": "text", "value": "Essa é uma viagem " },
+      { "type": "blank", "key": "b1", "answer": "muito", "hint": "very", "placeholder": "word" },
+      { "type": "text", "value": " " },
+      { "type": "blank", "key": "b2", "answer": "curta", "hint": "short (fem.)", "placeholder": "adj" },
+      { "type": "text", "value": "." }
+    ],
+    "fullPt": "Essa é uma viagem muito curta."
+  },
+  {
+    "id": "ip3-5",
+    "en": "It's a long way to the store, but it's closer than you think.",
+    "hintLabel": "Focus",
+    "hintText": "distance & comparison",
+    "segments": [
+      { "type": "text", "value": "É um caminho " },
+      { "type": "blank", "key": "b1", "answer": "longo", "hint": "long (masc.)", "placeholder": "adj" },
+      { "type": "text", "value": " até à loja, mas fica " },
+      { "type": "blank", "key": "b2", "answer": "mais", "hint": "more / closer", "placeholder": "word" },
+      { "type": "text", "value": " perto do que pensas." }
+    ],
+    "fullPt": "É um caminho longo até à loja, mas fica mais perto do que pensas."
+  },
+  {
+    "id": "ip3-6",
+    "en": "The walk is short, so we have more time.",
+    "hintLabel": "Focus",
+    "hintText": "adjective & comparison",
+    "segments": [
+      { "type": "text", "value": "A caminhada é " },
+      { "type": "blank", "key": "b1", "answer": "curta", "hint": "short (fem.)", "placeholder": "adj" },
+      { "type": "text", "value": ", por isso temos " },
+      { "type": "blank", "key": "b2", "answer": "mais", "hint": "more", "placeholder": "word" },
+      { "type": "text", "value": " tempo." }
+    ],
+    "fullPt": "A caminhada é curta, por isso temos mais tempo."
+  },
+  {
+    "id": "ip3-7",
+    "en": "It's right around the corner, just a little further ahead.",
+    "hintLabel": "Focus",
+    "hintText": "direction & comparison",
+    "segments": [
+      { "type": "text", "value": "É " },
+      { "type": "blank", "key": "b1", "answer": "mesmo", "hint": "right / really", "placeholder": "word" },
+      { "type": "text", "value": " ao virar da esquina, só um pouco " },
+      { "type": "blank", "key": "b2", "answer": "mais", "hint": "more / further", "placeholder": "word" },
+      { "type": "text", "value": " à frente." }
+    ],
+    "fullPt": "É mesmo ao virar da esquina, só um pouco mais à frente."
+  },
+  {
+    "id": "ip3-8",
+    "en": "Up the road on the left, next to the big house.",
+    "hintLabel": "Focus",
+    "hintText": "directions & adjective",
+    "segments": [
+      { "type": "text", "value": "Lá em " },
+      { "type": "blank", "key": "b1", "answer": "cima", "hint": "up", "placeholder": "word" },
+      { "type": "text", "value": " na estrada, à " },
+      { "type": "blank", "key": "b2", "answer": "esquerda", "hint": "left", "placeholder": "word" },
+      { "type": "text", "value": ", ao lado da casa " },
+      { "type": "blank", "key": "b3", "answer": "grande", "hint": "big", "placeholder": "adj" },
+      { "type": "text", "value": "." }
+    ],
+    "fullPt": "Lá em cima na estrada, à esquerda, ao lado da casa grande."
+  },
+  {
+    "id": "ip3-9",
+    "en": "We have a lot of boxes, but we still need more paint and a bigger brush.",
+    "hintLabel": "Focus",
+    "hintText": "muitas, mais & comparative",
+    "segments": [
+      { "type": "text", "value": "Temos " },
+      { "type": "blank", "key": "b1", "answer": "muitas", "hint": "a lot of (fem. pl.)", "placeholder": "word" },
+      { "type": "text", "value": " caixas, mas ainda precisamos de " },
+      { "type": "blank", "key": "b2", "answer": "mais", "hint": "more", "placeholder": "word" },
+      { "type": "text", "value": " tinta e de um pincel " },
+      { "type": "blank", "key": "b3", "answer": "maior", "hint": "bigger", "placeholder": "adj" },
+      { "type": "text", "value": "." }
+    ],
+    "fullPt": "Temos muitas caixas, mas ainda precisamos de mais tinta e de um pincel maior."
+  },
+  {
+    "id": "ip3-10",
+    "en": "The street is very narrow and the cars go slower.",
+    "hintLabel": "Focus",
+    "hintText": "intensifier, adjective & mais",
+    "segments": [
+      { "type": "text", "value": "A rua é " },
+      { "type": "blank", "key": "b1", "answer": "muito", "hint": "very", "placeholder": "word" },
+      { "type": "text", "value": " " },
+      { "type": "blank", "key": "b2", "answer": "estreita", "hint": "narrow (fem.)", "placeholder": "adj" },
+      { "type": "text", "value": " e os carros vão " },
+      { "type": "blank", "key": "b3", "answer": "mais", "hint": "more (slower)", "placeholder": "word" },
+      { "type": "text", "value": " devagar." }
+    ],
+    "fullPt": "A rua é muito estreita e os carros vão mais devagar."
+  },
+  {
+    "id": "ip3-11",
+    "en": "This coffee is much hotter, and the cup is small.",
+    "hintLabel": "Focus",
+    "hintText": "muito mais & adjective",
+    "segments": [
+      { "type": "text", "value": "Este café está " },
+      { "type": "blank", "key": "b1", "answer": "muito", "hint": "much", "placeholder": "word" },
+      { "type": "text", "value": " " },
+      { "type": "blank", "key": "b2", "answer": "mais", "hint": "more (-er)", "placeholder": "word" },
+      { "type": "text", "value": " quente, e a chávena é " },
+      { "type": "blank", "key": "b3", "answer": "pequena", "hint": "small (fem.)", "placeholder": "adj" },
+      { "type": "text", "value": "." }
+    ],
+    "fullPt": "Este café está muito mais quente, e a chávena é pequena."
+  },
+  {
+    "id": "ip3-12",
+    "en": "Do you have a lot of luggage, or is it just one small bag?",
+    "hintLabel": "Focus",
+    "hintText": "quantity & adjective (fem.)",
+    "segments": [
+      { "type": "text", "value": "Tens " },
+      { "type": "blank", "key": "b1", "answer": "muita", "hint": "a lot of (fem.)", "placeholder": "word" },
+      { "type": "text", "value": " bagagem ou é só uma mala " },
+      { "type": "blank", "key": "b2", "answer": "pequena", "hint": "small (fem.)", "placeholder": "adj" },
+      { "type": "text", "value": "?" }
+    ],
+    "fullPt": "Tens muita bagagem ou é só uma mala pequena?"
+  }
+]

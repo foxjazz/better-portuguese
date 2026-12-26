@@ -1,0 +1,22 @@
+<div class="wrap">
+  <h1 class="h">Choose a quiz</h1>
+  <p class="s">Portuguese Verbs A2 — Present / Past / Future</p>
+
+  <div *ngIf="loading" class="card loading">Loading…</div>
+
+  <div *ngIf="error && !loading" class="card error">
+    Error loading quiz file.
+  </div>
+
+  <div class="grid" *ngIf="!loading && !error">
+    <button
+      type="button"
+      class="card quiz"
+      *ngFor="let q of quizzes; trackBy: trackByQuizId"
+      (click)="selectQuiz.emit(q)"
+    >
+      <div class="title">{{ q.title }}</div>
+      <div class="meta">{{ q.questions.length }} questions</div>
+    </button>
+  </div>
+</div>

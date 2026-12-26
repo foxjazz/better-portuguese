@@ -1,0 +1,6 @@
+{
+  "name": "Better Portuguese",
+  "description": "Interactive Angular app for practicing Portuguese verbs, vocabulary, spelling, flashcards, and stories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,187 @@
+[
+  {
+    "id": "spell-181",
+    "type": "spell",
+    "prompt": "Spell (to smile) — eu — present",
+    "answer": "sorrio"
+  },
+  {
+    "id": "spell-182",
+    "type": "spell",
+    "prompt": "Spell (to listen) — tu — present",
+    "answer": "escutas"
+  },
+  {
+    "id": "spell-183",
+    "type": "spell",
+    "prompt": "Spell (to explain) — você — present",
+    "answer": "explica"
+  },
+  {
+    "id": "spell-184",
+    "type": "spell",
+    "prompt": "Spell (to share) — nós — present",
+    "answer": "partilhamos"
+  },
+  {
+    "id": "spell-185",
+    "type": "spell",
+    "prompt": "Spell (to trust) — vocês — present",
+    "answer": "confiam"
+  },
+
+  {
+    "id": "spell-186",
+    "type": "spell",
+    "prompt": "Spell (to try) — eu — past",
+    "answer": "tentei"
+  },
+  {
+    "id": "spell-187",
+    "type": "spell",
+    "prompt": "Spell (to promise) — tu — past",
+    "answer": "prometeste"
+  },
+  {
+    "id": "spell-188",
+    "type": "spell",
+    "prompt": "Spell (to refuse) — você — past",
+    "answer": "recusou"
+  },
+  {
+    "id": "spell-189",
+    "type": "spell",
+    "prompt": "Spell (to invite) — nós — past",
+    "answer": "convidámos"
+  },
+  {
+    "id": "spell-190",
+    "type": "spell",
+    "prompt": "Spell (to help) — vocês — past",
+    "answer": "ajudaram"
+  },
+
+  {
+    "id": "spell-191",
+    "type": "spell",
+    "prompt": "Spell (to discover) — eu — future",
+    "answer": "descobrirei"
+  },
+  {
+    "id": "spell-192",
+    "type": "spell",
+    "prompt": "Spell (to visit) — tu — future",
+    "answer": "visitarás"
+  },
+  {
+    "id": "spell-193",
+    "type": "spell",
+    "prompt": "Spell (to change) — você — future",
+    "answer": "mudará"
+  },
+  {
+    "id": "spell-194",
+    "type": "spell",
+    "prompt": "Spell (to grow) — nós — future",
+    "answer": "cresceremos"
+  },
+  {
+    "id": "spell-195",
+    "type": "spell",
+    "prompt": "Spell (to improve) — vocês — future",
+    "answer": "melhorarão"
+  },
+
+  {
+    "id": "spell-196",
+    "type": "spell",
+    "prompt": "Spell (to look for) — eu — present",
+    "answer": "procuro"
+  },
+  {
+    "id": "spell-197",
+    "type": "spell",
+    "prompt": "Spell (to lose) — tu — present",
+    "answer": "perdes"
+  },
+  {
+    "id": "spell-198",
+    "type": "spell",
+    "prompt": "Spell (to win) — você — present",
+    "answer": "ganha"
+  },
+  {
+    "id": "spell-199",
+    "type": "spell",
+    "prompt": "Spell (to create) — nós — present",
+    "answer": "criamos"
+  },
+  {
+    "id": "spell-200",
+    "type": "spell",
+    "prompt": "Spell (to choose) — vocês — present",
+    "answer": "escolhem"
+  },
+
+  {
+    "id": "spell-201",
+    "type": "spell",
+    "prompt": "Spell (to break) — eu — past",
+    "answer": "quebrei"
+  },
+  {
+    "id": "spell-202",
+    "type": "spell",
+    "prompt": "Spell (to fix) — tu — past",
+    "answer": "arranjaste"
+  },
+  {
+    "id": "spell-203",
+    "type": "spell",
+    "prompt": "Spell (to build) — você — past",
+    "answer": "construiu"
+  },
+  {
+    "id": "spell-204",
+    "type": "spell",
+    "prompt": "Spell (to change) — nós — past",
+    "answer": "mudámos"
+  },
+  {
+    "id": "spell-205",
+    "type": "spell",
+    "prompt": "Spell (to destroy) — vocês — past",
+    "answer": "destruíram"
+  },
+
+  {
+    "id": "spell-206",
+    "type": "spell",
+    "prompt": "Spell (to wait) — eu — future",
+    "answer": "esperarei"
+  },
+  {
+    "id": "spell-207",
+    "type": "spell",
+    "prompt": "Spell (to answer) — tu — future",
+    "answer": "responderás"
+  },
+  {
+    "id": "spell-208",
+    "type": "spell",
+    "prompt": "Spell (to help) — você — future",
+    "answer": "ajudará"
+  },
+  {
+    "id": "spell-209",
+    "type": "spell",
+    "prompt": "Spell (to work) — nós — future",
+    "answer": "trabalharemos"
+  },
+  {
+    "id": "spell-210",
+    "type": "spell",
+    "prompt": "Spell (to rest) — vocês — future",
+    "answer": "descansarão"
+  }
+]

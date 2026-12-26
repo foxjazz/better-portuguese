@@ -1,0 +1,15 @@
+{
+  "verbs": ["ter", "ir", "vir", "dar", "fazer"],
+  "sentences": [
+    { "sentence": "Eu _____ duas irmãs.", "answer": "tenho", "hint": "I have two sisters." },
+    { "sentence": "Tu _____ um carro novo na garagem.", "answer": "tens", "hint": "You have a new car in the garage." },
+    { "sentence": "Ela _____ 20 anos.", "answer": "tem", "hint": "She is 20 years old." },
+    { "sentence": "Nós _____ um teste amanhã.", "answer": "temos", "hint": "We have a test tomorrow." },
+    { "sentence": "Eles _____ três filhos.", "answer": "têm", "hint": "They have three children." },
+    { "sentence": "Eu _____ para Lisboa de manhã.", "answer": "vou", "hint": "I go to Lisbon in the morning." },
+    { "sentence": "Tu _____ de casa para o trabalho.", "answer": "vens", "hint": "You come from home to work." },
+    { "sentence": "Ele _____ o livro ao amigo.", "answer": "dá", "hint": "He gives the book to his friend." },
+    { "sentence": "Nós _____ o jantar em casa.", "answer": "fazemos", "hint": "We make dinner at home." },
+    { "sentence": "Vocês _____ para a escola cedo.", "answer": "vão", "hint": "You all go to school early." }
+  ]
+}

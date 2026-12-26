@@ -1,0 +1,380 @@
+[
+  {
+    "id": "phrase-list-2-correct-001",
+    "title": "Correct Sentence — Phrases About Animals",
+    "questions": [
+      {
+        "id": "phrase-001",
+        "type": "mcq",
+        "prompt": "Which is the correct Portuguese sentence for 'The bird flies away'?",
+        "choices": [
+          {
+            "id": "c1",
+            "text": "O pássaro voa dentro."
+          },
+          {
+            "id": "c2",
+            "text": "O pássaro voa embora."
+          },
+          {
+            "id": "c3",
+            "text": "O pássaro voa aqui."
+          },
+          {
+            "id": "c4",
+            "text": "O pássaro voa longe."
+          }
+        ],
+        "correctChoiceId": "c2"
+      },
+      {
+        "id": "phrase-002",
+        "type": "mcq",
+        "prompt": "Which is the correct Portuguese sentence for 'The birds fly high in the sky'?",
+        "choices": [
+          {
+            "id": "c1",
+            "text": "Os pássaros voam baixo no céu."
+          },
+          {
+            "id": "c2",
+            "text": "Os pássaros voam alto na terra."
+          },
+          {
+            "id": "c3",
+            "text": "Os pássaros voam alto no céu."
+          },
+          {
+            "id": "c4",
+            "text": "Os pássaros voam no céu alto."
+          }
+        ],
+        "correctChoiceId": "c3"
+      },
+      {
+        "id": "phrase-003",
+        "type": "mcq",
+        "prompt": "Which is the correct Portuguese sentence for 'The blue bird sings in the tree'?",
+        "choices": [
+          {
+            "id": "c1",
+            "text": "O pássaro azul canta na árvore."
+          },
+          {
+            "id": "c2",
+            "text": "O pássaro canta azul na árvore."
+          },
+          {
+            "id": "c3",
+            "text": "O azul pássaro canta na árvore."
+          },
+          {
+            "id": "c4",
+            "text": "A pássaro azul canta na árvore."
+          }
+        ],
+        "correctChoiceId": "c1"
+      },
+      {
+        "id": "phrase-004",
+        "type": "mcq",
+        "prompt": "Which is the correct Portuguese sentence for 'The cat jumps onto the fence'?",
+        "choices": [
+          {
+            "id": "c1",
+            "text": "O gato salta de a cerca."
+          },
+          {
+            "id": "c2",
+            "text": "O gato salta para a cerca."
+          },
+          {
+            "id": "c3",
+            "text": "O gato salta na cerca."
+          },
+          {
+            "id": "c4",
+            "text": "O gato salta a cerca."
+          }
+        ],
+        "correctChoiceId": "c2"
+      },
+      {
+        "id": "phrase-005",
+        "type": "mcq",
+        "prompt": "Which is the correct Portuguese sentence for 'The dog fell through a hole while chasing a cat'?",
+        "choices": [
+          {
+            "id": "c1",
+            "text": "O cão caiu através de um buraco quando perseguia um gato."
+          },
+          {
+            "id": "c2",
+            "text": "O cão caiu através de um buraco enquanto perseguia um gato."
+          },
+          {
+            "id": "c3",
+            "text": "O cão caiu em um buraco enquanto perseguia um gato."
+          },
+          {
+            "id": "c4",
+            "text": "O cão caiu sobre um buraco enquanto perseguia um gato."
+          }
+        ],
+        "correctChoiceId": "c2"
+      }
+    ]
+  },
+  {
+    "id": "phrase-list-2-reflexive-001",
+    "title": "Correct Sentence — Reflexive Verbs (Lava-se)",
+    "questions": [
+      {
+        "id": "reflexive-001",
+        "type": "mcq",
+        "prompt": "Which is the correct Portuguese sentence for 'The cat washes itself'?",
+        "choices": [
+          {
+            "id": "c1",
+            "text": "O gato se lava."
+          },
+          {
+            "id": "c2",
+            "text": "O gato lava se."
+          },
+          {
+            "id": "c3",
+            "text": "O gato lava-se."
+          },
+          {
+            "id": "c4",
+            "text": "O gato-se lava."
+          }
+        ],
+        "correctChoiceId": "c3"
+      },
+      {
+        "id": "reflexive-002",
+        "type": "mcq",
+        "prompt": "Which is the correct Portuguese sentence for 'The dog cleans itself every day'?",
+        "choices": [
+          {
+            "id": "c1",
+            "text": "O cão limpa-se todos os dias."
+          },
+          {
+            "id": "c2",
+            "text": "O cão se limpa todos dias."
+          },
+          {
+            "id": "c3",
+            "text": "O cão limpa se todos os dias."
+          },
+          {
+            "id": "c4",
+            "text": "O cão-se limpa todos os dias."
+          }
+        ],
+        "correctChoiceId": "c1"
+      },
+      {
+        "id": "reflexive-003",
+        "type": "mcq",
+        "prompt": "Which is the correct Portuguese sentence for 'She washes herself in the morning'?",
+        "choices": [
+          {
+            "id": "c1",
+            "text": "Ela se lava de manhã."
+          },
+          {
+            "id": "c2",
+            "text": "Ela lava-se de manhã."
+          },
+          {
+            "id": "c3",
+            "text": "Ela lava de manhã se."
+          },
+          {
+            "id": "c4",
+            "text": "Ela-se lava de manhã."
+          }
+        ],
+        "correctChoiceId": "c2"
+      },
+      {
+        "id": "reflexive-004",
+        "type": "mcq",
+        "prompt": "Which is the correct Portuguese sentence for 'They dress themselves quickly'?",
+        "choices": [
+          {
+            "id": "c1",
+            "text": "Eles vestem-se depressa."
+          },
+          {
+            "id": "c2",
+            "text": "Eles se vestem depressa."
+          },
+          {
+            "id": "c3",
+            "text": "Eles vestem se depressa."
+          },
+          {
+            "id": "c4",
+            "text": "Eles-se vestem depressa."
+          }
+        ],
+        "correctChoiceId": "c1"
+      },
+      {
+        "id": "reflexive-005",
+        "type": "mcq",
+        "prompt": "Which is the correct Portuguese sentence for 'He shaves himself every morning'?",
+        "choices": [
+          {
+            "id": "c1",
+            "text": "Ele se barbeia todas as manhãs."
+          },
+          {
+            "id": "c2",
+            "text": "Ele barbeia se todas as manhãs."
+          },
+          {
+            "id": "c3",
+            "text": "Ele barbeia-se todas as manhãs."
+          },
+          {
+            "id": "c4",
+            "text": "Ele-se barbeia todas as manhãs."
+          }
+        ],
+        "correctChoiceId": "c3"
+      }
+    ]
+  },
+  {
+    "id": "phrase-list-2-translation-001",
+    "title": "Translate Phrases — Phrases List 2",
+    "questions": [
+      {
+        "id": "translate-001",
+        "type": "mcq",
+        "prompt": "What is the English translation for 'O pássaro voa embora'?",
+        "choices": [
+          {
+            "id": "c1",
+            "text": "The bird comes back."
+          },
+          {
+            "id": "c2",
+            "text": "The bird flies away."
+          },
+          {
+            "id": "c3",
+            "text": "The bird flies here."
+          },
+          {
+            "id": "c4",
+            "text": "The bird stops flying."
+          }
+        ],
+        "correctChoiceId": "c2"
+      },
+      {
+        "id": "translate-002",
+        "type": "mcq",
+        "prompt": "What is the English translation for 'O gato encontra um poleiro para espreitar a presa'?",
+        "choices": [
+          {
+            "id": "c1",
+            "text": "The cat finds food for the prey."
+          },
+          {
+            "id": "c2",
+            "text": "The cat finds a perch to spy upon prey."
+          },
+          {
+            "id": "c3",
+            "text": "The cat finds the prey to spy on."
+          },
+          {
+            "id": "c4",
+            "text": "The cat finds a place near prey."
+          }
+        ],
+        "correctChoiceId": "c2"
+      },
+      {
+        "id": "translate-003",
+        "type": "mcq",
+        "prompt": "What is the English translation for 'O cão caiu através de um buraco enquanto perseguia um gato'?",
+        "choices": [
+          {
+            "id": "c1",
+            "text": "The dog fell in a hole when chasing a cat."
+          },
+          {
+            "id": "c2",
+            "text": "The dog fell through a hole while chasing a cat."
+          },
+          {
+            "id": "c3",
+            "text": "The dog fell beside a hole while chasing a cat."
+          },
+          {
+            "id": "c4",
+            "text": "The dog fell at a hole while chasing a cat."
+          }
+        ],
+        "correctChoiceId": "c2"
+      },
+      {
+        "id": "translate-004",
+        "type": "mcq",
+        "prompt": "What is the English translation for 'Nós preparamo-nos para a viagem'?",
+        "choices": [
+          {
+            "id": "c1",
+            "text": "We prepare the journey."
+          },
+          {
+            "id": "c2",
+            "text": "We are preparing for the journey."
+          },
+          {
+            "id": "c3",
+            "text": "We prepare ourselves for the trip."
+          },
+          {
+            "id": "c4",
+            "text": "We prepared for the journey."
+          }
+        ],
+        "correctChoiceId": "c3"
+      },
+      {
+        "id": "translate-005",
+        "type": "mcq",
+        "prompt": "What is the English translation for 'O pássaro alia-se'?",
+        "choices": [
+          {
+            "id": "c1",
+            "text": "The bird makes an ally."
+          },
+          {
+            "id": "c2",
+            "text": "The bird preens itself."
+          },
+          {
+            "id": "c3",
+            "text": "The bird is allied."
+          },
+          {
+            "id": "c4",
+            "text": "The bird aligns itself."
+          }
+        ],
+        "correctChoiceId": "c2"
+      }
+    ]
+  }
+]

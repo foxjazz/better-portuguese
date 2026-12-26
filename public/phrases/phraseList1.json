@@ -1,0 +1,51 @@
+[
+  { "id": "1", "en": "The key is on the right.", "pt": "A chave está à direita.", "words": [{"en": "key", "pt": "chave"}, {"en": "is", "pt": "está"}, {"en": "on the right", "pt": "à direita"}] },
+  { "id": "2", "en": "The book is on the left.", "pt": "O livro está à esquerda.", "words": [{"en": "book", "pt": "livro"}, {"en": "is", "pt": "está"}, {"en": "on the left", "pt": "à esquerda"}] },
+  { "id": "3", "en": "The lamp is above the table.", "pt": "A lâmpada está acima da mesa.", "words": [{"en": "lamp", "pt": "lâmpada"}, {"en": "is", "pt": "está"}, {"en": "above", "pt": "acima"}, {"en": "table", "pt": "mesa"}] },
+  { "id": "4", "en": "The box is below the bed.", "pt": "A caixa está debaixo da cama.", "words": [{"en": "box", "pt": "caixa"}, {"en": "is", "pt": "está"}, {"en": "below", "pt": "debaixo"}, {"en": "bed", "pt": "cama"}] },
+  { "id": "5", "en": "The car is in front of the house.", "pt": "O carro está em frente à casa.", "words": [{"en": "car", "pt": "carro"}, {"en": "is", "pt": "está"}, {"en": "in front of", "pt": "em frente a"}, {"en": "house", "pt": "casa"}] },
+  { "id": "6", "en": "The dog is behind the door.", "pt": "O cão está atrás da porta.", "words": [{"en": "dog", "pt": "cão"}, {"en": "is", "pt": "está"}, {"en": "behind", "pt": "atrás"}, {"en": "door", "pt": "porta"}] },
+  { "id": "7", "en": "The phone is inside the bag.", "pt": "O telemóvel está dentro da mala.", "words": [{"en": "phone", "pt": "telemóvel"}, {"en": "is", "pt": "está"}, {"en": "inside", "pt": "dentro"}, {"en": "bag", "pt": "mala"}] },
+  { "id": "8", "en": "The shoes are outside the room.", "pt": "Os sapatos estão fora do quarto.", "words": [{"en": "shoes", "pt": "sapatos"}, {"en": "are", "pt": "estão"}, {"en": "outside", "pt": "fora"}, {"en": "room", "pt": "quarto"}] },
+  { "id": "9", "en": "The supermarket is near the park.", "pt": "O supermercado é perto do parque.", "words": [{"en": "supermarket", "pt": "supermercado"}, {"en": "is", "pt": "é"}, {"en": "near", "pt": "perto"}, {"en": "park", "pt": "parque"}] },
+  { "id": "10", "en": "The beach is far from here.", "pt": "A praia fica longe daqui.", "words": [{"en": "beach", "pt": "praia"}, {"en": "is", "pt": "fica"}, {"en": "far", "pt": "longe"}, {"en": "from here", "pt": "daqui"}] },
+
+  { "id": "11", "en": "Put the glass on the left.", "pt": "Põe o copo à esquerda.", "words": [{"en": "put", "pt": "põe"}, {"en": "glass", "pt": "copo"}, {"en": "on the left", "pt": "à esquerda"}] },
+  { "id": "12", "en": "Place the chair on the right.", "pt": "Coloca a cadeira à direita.", "words": [{"en": "place", "pt": "coloca"}, {"en": "chair", "pt": "cadeira"}, {"en": "on the right", "pt": "à direita"}] },
+  { "id": "13", "en": "Move the table forward.", "pt": "Empurra a mesa para a frente.", "words": [{"en": "move", "pt": "empurra"}, {"en": "table", "pt": "mesa"}, {"en": "forward", "pt": "para a frente"}] },
+  { "id": "14", "en": "Step back, please.", "pt": "Dá um passo para trás, por favor.", "words": [{"en": "step", "pt": "dá um passo"}, {"en": "back", "pt": "para trás"}, {"en": "please", "pt": "por favor"}] },
+  { "id": "15", "en": "Look up at the sign.", "pt": "Olha lá em cima para o sinal.", "words": [{"en": "look", "pt": "olha"}, {"en": "up", "pt": "lá em cima"}, {"en": "sign", "pt": "sinal"}] },
+  { "id": "16", "en": "Look down at the map.", "pt": "Olha lá em baixo para o mapa.", "words": [{"en": "look", "pt": "olha"}, {"en": "down", "pt": "lá em baixo"}, {"en": "map", "pt": "mapa"}] },
+
+  { "id": "17", "en": "The red button is on the right.", "pt": "O botão vermelho está à direita.", "words": [{"en": "red", "pt": "vermelho"}, {"en": "button", "pt": "botão"}, {"en": "is", "pt": "está"}, {"en": "on the right", "pt": "à direita"}] },
+  { "id": "18", "en": "The small door is on the left.", "pt": "A porta pequena está à esquerda.", "words": [{"en": "small", "pt": "pequena"}, {"en": "door", "pt": "porta"}, {"en": "is", "pt": "está"}, {"en": "on the left", "pt": "à esquerda"}] },
+  { "id": "19", "en": "The new shop is in front of the bank.", "pt": "A loja nova fica em frente ao banco.", "words": [{"en": "new", "pt": "nova"}, {"en": "shop", "pt": "loja"}, {"en": "is", "pt": "fica"}, {"en": "in front of", "pt": "em frente a"}, {"en": "bank", "pt": "banco"}] },
+  { "id": "20", "en": "The old bridge is behind the church.", "pt": "A ponte velha fica atrás da igreja.", "words": [{"en": "old", "pt": "velha"}, {"en": "bridge", "pt": "ponte"}, {"en": "is", "pt": "fica"}, {"en": "behind", "pt": "atrás"}, {"en": "church", "pt": "igreja"}] },
+
+  { "id": "21", "en": "The bus stop is just ahead.", "pt": "A paragem de autocarro é mesmo à frente.", "words": [{"en": "bus stop", "pt": "paragem de autocarro"}, {"en": "is", "pt": "é"}, {"en": "just", "pt": "mesmo"}, {"en": "ahead", "pt": "à frente"}] },
+  { "id": "22", "en": "The bathroom is over there on the left.", "pt": "A casa de banho é ali à esquerda.", "words": [{"en": "bathroom", "pt": "casa de banho"}, {"en": "is", "pt": "é"}, {"en": "over there", "pt": "ali"}, {"en": "on the left", "pt": "à esquerda"}] },
+  { "id": "23", "en": "The entrance is on the right side.", "pt": "A entrada é do lado direito.", "words": [{"en": "entrance", "pt": "entrada"}, {"en": "is", "pt": "é"}, {"en": "right side", "pt": "lado direito"}] },
+  { "id": "24", "en": "The exit is on the left side.", "pt": "A saída é do lado esquerdo.", "words": [{"en": "exit", "pt": "saída"}, {"en": "is", "pt": "é"}, {"en": "left side", "pt": "lado esquerdo"}] },
+
+  { "id": "25", "en": "Sit in front of me.", "pt": "Senta-te à minha frente.", "words": [{"en": "sit", "pt": "senta-te"}, {"en": "in front of me", "pt": "à minha frente"}] },
+  { "id": "26", "en": "Stand behind me.", "pt": "Fica atrás de mim.", "words": [{"en": "stand", "pt": "fica"}, {"en": "behind", "pt": "atrás"}, {"en": "me", "pt": "mim"}] },
+  { "id": "27", "en": "Wait here on the right.", "pt": "Espera aqui à direita.", "words": [{"en": "wait", "pt": "espera"}, {"en": "here", "pt": "aqui"}, {"en": "on the right", "pt": "à direita"}] },
+  { "id": "28", "en": "Wait there on the left.", "pt": "Espera ali à esquerda.", "words": [{"en": "wait", "pt": "espera"}, {"en": "there", "pt": "ali"}, {"en": "on the left", "pt": "à esquerda"}] },
+
+  { "id": "29", "en": "The bottle is under the sink.", "pt": "A garrafa está debaixo do lavatório.", "words": [{"en": "bottle", "pt": "garrafa"}, {"en": "is", "pt": "está"}, {"en": "under", "pt": "debaixo"}, {"en": "sink", "pt": "lavatório"}] },
+  { "id": "30", "en": "The picture is over the sofa.", "pt": "O quadro está por cima do sofá.", "words": [{"en": "picture", "pt": "quadro"}, {"en": "is", "pt": "está"}, {"en": "over", "pt": "por cima"}, {"en": "sofa", "pt": "sofá"}] },
+
+  { "id": "31", "en": "The wallet is in the back pocket.", "pt": "A carteira está no bolso de trás.", "words": [{"en": "wallet", "pt": "carteira"}, {"en": "is", "pt": "está"}, {"en": "back pocket", "pt": "bolso de trás"}] },
+  { "id": "32", "en": "The ticket is in the front pocket.", "pt": "O bilhete está no bolso da frente.", "words": [{"en": "ticket", "pt": "bilhete"}, {"en": "is", "pt": "está"}, {"en": "front pocket", "pt": "bolso da frente"}] },
+
+  { "id": "33", "en": "The kids are inside, behind the door.", "pt": "As crianças estão dentro, atrás da porta.", "words": [{"en": "kids", "pt": "crianças"}, {"en": "are", "pt": "estão"}, {"en": "inside", "pt": "dentro"}, {"en": "behind", "pt": "atrás"}, {"en": "door", "pt": "porta"}] },
+  { "id": "34", "en": "The cat is outside, in front of the gate.", "pt": "O gato está fora, em frente ao portão.", "words": [{"en": "cat", "pt": "gato"}, {"en": "is", "pt": "está"}, {"en": "outside", "pt": "fora"}, {"en": "in front of", "pt": "em frente a"}, {"en": "gate", "pt": "portão"}] },
+
+  { "id": "35", "en": "Turn left at the corner.", "pt": "Vira à esquerda na esquina.", "words": [{"en": "turn", "pt": "vira"}, {"en": "left", "pt": "à esquerda"}, {"en": "at the corner", "pt": "na esquina"}] },
+  { "id": "36", "en": "Turn right at the traffic light.", "pt": "Vira à direita no semáforo.", "words": [{"en": "turn", "pt": "vira"}, {"en": "right", "pt": "à direita"}, {"en": "traffic light", "pt": "semáforo"}] },
+  { "id": "37", "en": "Go straight ahead.", "pt": "Segue em frente.", "words": [{"en": "go", "pt": "segue"}, {"en": "straight ahead", "pt": "em frente"}] },
+  { "id": "38", "en": "Come back this way.", "pt": "Volta por aqui.", "words": [{"en": "come back", "pt": "volta"}, {"en": "this way", "pt": "por aqui"}] },
+
+  { "id": "39", "en": "The pharmacy is across from the café.", "pt": "A farmácia fica em frente ao café.", "words": [{"en": "pharmacy", "pt": "farmácia"}, {"en": "is", "pt": "fica"}, {"en": "across from", "pt": "em frente a"}, {"en": "café", "pt": "café"}] },
+  { "id": "40", "en": "The ATM is next to the door.", "pt": "A caixa multibanco fica ao lado da porta.", "words": [{"en": "ATM", "pt": "caixa multibanco"}, {"en": "is", "pt": "fica"}, {"en": "next to", "pt": "ao lado de"}, {"en": "door", "pt": "porta"}] }
+]

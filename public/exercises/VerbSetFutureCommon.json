@@ -1,0 +1,40 @@
+{
+	"verbs": [
+		"ir",
+		"ter",
+		"levar",
+		"preparar",
+		"cozinhar",
+		"correr",
+		"caminhar",
+		"dar",
+		"fazer",
+		"dizer",
+		"ver",
+		"poder"
+	],
+	"sentences": [
+		{ "sentence": "Eu _____ ao trabalho amanhã.", "answer": "irei", "hint": "I will go to work tomorrow." },
+		{ "sentence": "Eu _____ tempo para estudar mais tarde.", "answer": "terei", "hint": "I will have time to study later." },
+		{ "sentence": "Eu _____ os livros para a aula.", "answer": "levarei", "hint": "I will take the books to class." },
+		{ "sentence": "Eu _____ a mala hoje à noite.", "answer": "prepararei", "hint": "I will prepare the bag tonight." },
+		{ "sentence": "Eu _____ o jantar em casa.", "answer": "cozinharei", "hint": "I will cook dinner at home." },
+		{ "sentence": "Eu _____ no parque de manhã.", "answer": "correrei", "hint": "I will run in the park in the morning." },
+		{ "sentence": "Eu _____ até à estação.", "answer": "caminharei", "hint": "I will walk to the station." },
+		{ "sentence": "Eu _____ um presente à minha mãe.", "answer": "darei", "hint": "I will give a gift to my mother." },
+		{ "sentence": "Eu _____ o trabalho antes do jantar.", "answer": "farei", "hint": "I will do the work before dinner." },
+		{ "sentence": "Eu _____ a verdade.", "answer": "direi", "hint": "I will tell the truth." },
+		{ "sentence": "Eu _____ o filme amanhã.", "answer": "verei", "hint": "I will see the movie tomorrow." },
+		{ "sentence": "Eu _____ ajudar-te amanhã.", "answer": "poderei", "hint": "I will be able to help you tomorrow." },
+		{ "sentence": "Tu _____ cedo para a escola.", "answer": "irás", "hint": "You will go to school early." },
+		{ "sentence": "Ele _____ uma reunião importante.", "answer": "terá", "hint": "He will have an important meeting." },
+		{ "sentence": "Nós _____ a comida para o piquenique.", "answer": "levaremos", "hint": "We will take the food to the picnic." },
+		{ "sentence": "Ela _____ o almoço amanhã.", "answer": "preparará", "hint": "She will prepare lunch tomorrow." },
+		{ "sentence": "Nós _____ uma sopa simples.", "answer": "cozinharemos", "hint": "We will cook a simple soup." },
+		{ "sentence": "Eles _____ 5 km no sábado.", "answer": "correrão", "hint": "They will run 5 km on Saturday." },
+		{ "sentence": "Nós _____ pelo centro da cidade.", "answer": "caminharemos", "hint": "We will walk through the city center." },
+		{ "sentence": "Ela _____ conselhos úteis.", "answer": "dará", "hint": "She will give useful advice." },
+		{ "sentence": "Vocês _____ o relatório até sexta.", "answer": "farão", "hint": "You all will do the report by Friday." },
+		{ "sentence": "Ele _____ a verdade na reunião.", "answer": "dirá", "hint": "He will tell the truth in the meeting." }
+	]
+}

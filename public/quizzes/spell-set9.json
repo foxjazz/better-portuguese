@@ -1,0 +1,187 @@
+[
+  {
+    "id": "spell-241",
+    "type": "spell",
+    "prompt": "Spell (to think) — eu — present",
+    "answer": "penso"
+  },
+  {
+    "id": "spell-242",
+    "type": "spell",
+    "prompt": "Spell (to forget) — tu — present",
+    "answer": "esqueces"
+  },
+  {
+    "id": "spell-243",
+    "type": "spell",
+    "prompt": "Spell (to notice) — você — present",
+    "answer": "repara"
+  },
+  {
+    "id": "spell-244",
+    "type": "spell",
+    "prompt": "Spell (to exist) — nós — present",
+    "answer": "existimos"
+  },
+  {
+    "id": "spell-245",
+    "type": "spell",
+    "prompt": "Spell (to depend) — vocês — present",
+    "answer": "dependem"
+  },
+
+  {
+    "id": "spell-246",
+    "type": "spell",
+    "prompt": "Spell (to decide) — eu — past",
+    "answer": "decidi"
+  },
+  {
+    "id": "spell-247",
+    "type": "spell",
+    "prompt": "Spell (to believe) — tu — past",
+    "answer": "acreditaste"
+  },
+  {
+    "id": "spell-248",
+    "type": "spell",
+    "prompt": "Spell (to accept) — você — past",
+    "answer": "aceitou"
+  },
+  {
+    "id": "spell-249",
+    "type": "spell",
+    "prompt": "Spell (to organize) — nós — past",
+    "answer": "organizámos"
+  },
+  {
+    "id": "spell-250",
+    "type": "spell",
+    "prompt": "Spell (to improve) — vocês — past",
+    "answer": "melhoraram"
+  },
+
+  {
+    "id": "spell-251",
+    "type": "spell",
+    "prompt": "Spell (to try) — eu — future",
+    "answer": "tentarei"
+  },
+  {
+    "id": "spell-252",
+    "type": "spell",
+    "prompt": "Spell (to choose) — tu — future",
+    "answer": "escolherás"
+  },
+  {
+    "id": "spell-253",
+    "type": "spell",
+    "prompt": "Spell (to continue) — você — future",
+    "answer": "continuará"
+  },
+  {
+    "id": "spell-254",
+    "type": "spell",
+    "prompt": "Spell (to prepare) — nós — future",
+    "answer": "prepararemos"
+  },
+  {
+    "id": "spell-255",
+    "type": "spell",
+    "prompt": "Spell (to solve) — vocês — future",
+    "answer": "resolverão"
+  },
+
+  {
+    "id": "spell-256",
+    "type": "spell",
+    "prompt": "Spell (to search) — eu — present",
+    "answer": "procuro"
+  },
+  {
+    "id": "spell-257",
+    "type": "spell",
+    "prompt": "Spell (to avoid) — tu — present",
+    "answer": "evitas"
+  },
+  {
+    "id": "spell-258",
+    "type": "spell",
+    "prompt": "Spell (to control) — você — present",
+    "answer": "controla"
+  },
+  {
+    "id": "spell-259",
+    "type": "spell",
+    "prompt": "Spell (to lead) — nós — present",
+    "answer": "lideramos"
+  },
+  {
+    "id": "spell-260",
+    "type": "spell",
+    "prompt": "Spell (to protect) — vocês — present",
+    "answer": "protegem"
+  },
+
+  {
+    "id": "spell-261",
+    "type": "spell",
+    "prompt": "Spell (to change) — eu — past",
+    "answer": "mudei"
+  },
+  {
+    "id": "spell-262",
+    "type": "spell",
+    "prompt": "Spell (to plan) — tu — past",
+    "answer": "planeaste"
+  },
+  {
+    "id": "spell-263",
+    "type": "spell",
+    "prompt": "Spell (to explain) — você — past",
+    "answer": "explicou"
+  },
+  {
+    "id": "spell-264",
+    "type": "spell",
+    "prompt": "Spell (to prepare) — nós — past",
+    "answer": "preparámos"
+  },
+  {
+    "id": "spell-265",
+    "type": "spell",
+    "prompt": "Spell (to react) — vocês — past",
+    "answer": "reagiram"
+  },
+
+  {
+    "id": "spell-266",
+    "type": "spell",
+    "prompt": "Spell (to understand) — eu — future",
+    "answer": "entenderei"
+  },
+  {
+    "id": "spell-267",
+    "type": "spell",
+    "prompt": "Spell (to accept) — tu — future",
+    "answer": "aceitarás"
+  },
+  {
+    "id": "spell-268",
+    "type": "spell",
+    "prompt": "Spell (to help) — você — future",
+    "answer": "ajudará"
+  },
+  {
+    "id": "spell-269",
+    "type": "spell",
+    "prompt": "Spell (to succeed) — nós — future",
+    "answer": "teremos sucesso"
+  },
+  {
+    "id": "spell-270",
+    "type": "spell",
+    "prompt": "Spell (to win) — vocês — future",
+    "answer": "vencerão"
+  }
+]

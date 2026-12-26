@@ -1,0 +1,749 @@
+[
+  {
+    "id": "pt-a2-match-verbs-present-010",
+    "title": "Match Verbs — Present (Eu) — PT → EN",
+    "questions": [
+      {
+        "id": "pres-match-001",
+        "type": "match",
+        "prompt": "Presente (eu): liga o verbo em português ao significado em inglês.",
+        "left": [
+          { "id": "l1", "text": "falo" },
+          { "id": "l2", "text": "como" },
+          { "id": "l3", "text": "bebo" },
+          { "id": "l4", "text": "trabalho" }
+        ],
+        "right": [
+          { "id": "r1", "text": "I drink" },
+          { "id": "r2", "text": "I speak" },
+          { "id": "r3", "text": "I work" },
+          { "id": "r4", "text": "I eat" }
+        ],
+        "correctPairs": { "l1": "r2", "l2": "r4", "l3": "r1", "l4": "r3" }
+      },
+      {
+        "id": "pres-match-002",
+        "type": "match",
+        "prompt": "Presente (eu): liga o verbo em português ao significado em inglês.",
+        "left": [
+          { "id": "l1", "text": "estudo" },
+          { "id": "l2", "text": "leio" },
+          { "id": "l3", "text": "escrevo" },
+          { "id": "l4", "text": "abro" }
+        ],
+        "right": [
+          { "id": "r1", "text": "I read" },
+          { "id": "r2", "text": "I open" },
+          { "id": "r3", "text": "I study" },
+          { "id": "r4", "text": "I write" }
+        ],
+        "correctPairs": { "l1": "r3", "l2": "r1", "l3": "r4", "l4": "r2" }
+      },
+      {
+        "id": "pres-match-003",
+        "type": "match",
+        "prompt": "Presente (eu): liga o verbo em português ao significado em inglês.",
+        "left": [
+          { "id": "l1", "text": "fecho" },
+          { "id": "l2", "text": "entro" },
+          { "id": "l3", "text": "saio" },
+          { "id": "l4", "text": "compro" }
+        ],
+        "right": [
+          { "id": "r1", "text": "I buy" },
+          { "id": "r2", "text": "I enter" },
+          { "id": "r3", "text": "I leave/go out" },
+          { "id": "r4", "text": "I close" }
+        ],
+        "correctPairs": { "l1": "r4", "l2": "r2", "l3": "r3", "l4": "r1" }
+      },
+      {
+        "id": "pres-match-004",
+        "type": "match",
+        "prompt": "Presente (eu): liga o verbo em português ao significado em inglês.",
+        "left": [
+          { "id": "l1", "text": "pago" },
+          { "id": "l2", "text": "peço" },
+          { "id": "l3", "text": "digo" },
+          { "id": "l4", "text": "faço" }
+        ],
+        "right": [
+          { "id": "r1", "text": "I do / I make" },
+          { "id": "r2", "text": "I ask for / I request" },
+          { "id": "r3", "text": "I pay" },
+          { "id": "r4", "text": "I say / I tell" }
+        ],
+        "correctPairs": { "l1": "r3", "l2": "r2", "l3": "r4", "l4": "r1" }
+      },
+      {
+        "id": "pres-match-005",
+        "type": "match",
+        "prompt": "Presente (eu): liga o verbo em português ao significado em inglês.",
+        "left": [
+          { "id": "l1", "text": "vou" },
+          { "id": "l2", "text": "venho" },
+          { "id": "l3", "text": "vejo" },
+          { "id": "l4", "text": "ouço" }
+        ],
+        "right": [
+          { "id": "r1", "text": "I go" },
+          { "id": "r2", "text": "I come" },
+          { "id": "r3", "text": "I see" },
+          { "id": "r4", "text": "I hear / I listen" }
+        ],
+        "correctPairs": { "l1": "r1", "l2": "r2", "l3": "r3", "l4": "r4" }
+      },
+      {
+        "id": "pres-match-006",
+        "type": "match",
+        "prompt": "Presente (eu): liga o verbo em português ao significado em inglês.",
+        "left": [
+          { "id": "l1", "text": "trago" },
+          { "id": "l2", "text": "ponho" },
+          { "id": "l3", "text": "dou" },
+          { "id": "l4", "text": "tenho" }
+        ],
+        "right": [
+          { "id": "r1", "text": "I have" },
+          { "id": "r2", "text": "I bring" },
+          { "id": "r3", "text": "I put" },
+          { "id": "r4", "text": "I give" }
+        ],
+        "correctPairs": { "l1": "r2", "l2": "r3", "l3": "r4", "l4": "r1" }
+      },
+      {
+        "id": "pres-match-007",
+        "type": "match",
+        "prompt": "Presente (eu): liga o verbo em português ao significado em inglês.",
+        "left": [
+          { "id": "l1", "text": "estou" },
+          { "id": "l2", "text": "sou" },
+          { "id": "l3", "text": "posso" },
+          { "id": "l4", "text": "quero" }
+        ],
+        "right": [
+          { "id": "r1", "text": "I want" },
+          { "id": "r2", "text": "I am (temporary/state)" },
+          { "id": "r3", "text": "I can" },
+          { "id": "r4", "text": "I am (essential)" }
+        ],
+        "correctPairs": { "l1": "r2", "l2": "r4", "l3": "r3", "l4": "r1" }
+      },
+      {
+        "id": "pres-match-008",
+        "type": "match",
+        "prompt": "Presente (eu): liga o verbo em português ao significado em inglês.",
+        "left": [
+          { "id": "l1", "text": "sei" },
+          { "id": "l2", "text": "conheço" },
+          { "id": "l3", "text": "vivo" },
+          { "id": "l4", "text": "gosto" }
+        ],
+        "right": [
+          { "id": "r1", "text": "I like" },
+          { "id": "r2", "text": "I know (a fact)" },
+          { "id": "r3", "text": "I live" },
+          { "id": "r4", "text": "I know (a person/place)" }
+        ],
+        "correctPairs": { "l1": "r2", "l2": "r4", "l3": "r3", "l4": "r1" }
+      },
+      {
+        "id": "pres-match-009",
+        "type": "match",
+        "prompt": "Presente (eu): liga o verbo em português ao significado em inglês.",
+        "left": [
+          { "id": "l1", "text": "preciso" },
+          { "id": "l2", "text": "ajudo" },
+          { "id": "l3", "text": "espero" },
+          { "id": "l4", "text": "aprendo" }
+        ],
+        "right": [
+          { "id": "r1", "text": "I learn" },
+          { "id": "r2", "text": "I need" },
+          { "id": "r3", "text": "I help" },
+          { "id": "r4", "text": "I wait / I hope" }
+        ],
+        "correctPairs": { "l1": "r2", "l2": "r3", "l3": "r4", "l4": "r1" }
+      },
+      {
+        "id": "pres-match-010",
+        "type": "match",
+        "prompt": "Presente (eu): liga o verbo em português ao significado em inglês.",
+        "left": [
+          { "id": "l1", "text": "moro" },
+          { "id": "l2", "text": "ligo" },
+          { "id": "l3", "text": "viajo" },
+          { "id": "l4", "text": "cozinho" }
+        ],
+        "right": [
+          { "id": "r1", "text": "I travel" },
+          { "id": "r2", "text": "I live (reside)" },
+          { "id": "r3", "text": "I call (phone)" },
+          { "id": "r4", "text": "I cook" }
+        ],
+        "correctPairs": { "l1": "r2", "l2": "r3", "l3": "r1", "l4": "r4" }
+      }
+    ]
+  },
+
+  {
+    "id": "pt-a2-match-verbs-past-010",
+    "title": "Match Verbs — Past (Pretérito Perfeito, Eu) — PT → EN",
+    "questions": [
+      {
+        "id": "past-match-001",
+        "type": "match",
+        "prompt": "Pretérito perfeito (eu): liga o verbo em português ao significado em inglês.",
+        "left": [
+          { "id": "l1", "text": "falei" },
+          { "id": "l2", "text": "comi" },
+          { "id": "l3", "text": "bebi" },
+          { "id": "l4", "text": "trabalhei" }
+        ],
+        "right": [
+          { "id": "r1", "text": "I worked" },
+          { "id": "r2", "text": "I drank" },
+          { "id": "r3", "text": "I spoke" },
+          { "id": "r4", "text": "I ate" }
+        ],
+        "correctPairs": { "l1": "r3", "l2": "r4", "l3": "r2", "l4": "r1" }
+      },
+      {
+        "id": "past-match-002",
+        "type": "match",
+        "prompt": "Pretérito perfeito (eu): liga o verbo em português ao significado em inglês.",
+        "left": [
+          { "id": "l1", "text": "estudei" },
+          { "id": "l2", "text": "li" },
+          { "id": "l3", "text": "escrevi" },
+          { "id": "l4", "text": "abri" }
+        ],
+        "right": [
+          { "id": "r1", "text": "I wrote" },
+          { "id": "r2", "text": "I studied" },
+          { "id": "r3", "text": "I read" },
+          { "id": "r4", "text": "I opened" }
+        ],
+        "correctPairs": { "l1": "r2", "l2": "r3", "l3": "r1", "l4": "r4" }
+      },
+      {
+        "id": "past-match-003",
+        "type": "match",
+        "prompt": "Pretérito perfeito (eu): liga o verbo em português ao significado em inglês.",
+        "left": [
+          { "id": "l1", "text": "fechei" },
+          { "id": "l2", "text": "entrei" },
+          { "id": "l3", "text": "saí" },
+          { "id": "l4", "text": "comprei" }
+        ],
+        "right": [
+          { "id": "r1", "text": "I left / went out" },
+          { "id": "r2", "text": "I entered" },
+          { "id": "r3", "text": "I bought" },
+          { "id": "r4", "text": "I closed" }
+        ],
+        "correctPairs": { "l1": "r4", "l2": "r2", "l3": "r1", "l4": "r3" }
+      },
+      {
+        "id": "past-match-004",
+        "type": "match",
+        "prompt": "Pretérito perfeito (eu): liga o verbo em português ao significado em inglês.",
+        "left": [
+          { "id": "l1", "text": "paguei" },
+          { "id": "l2", "text": "pedi" },
+          { "id": "l3", "text": "disse" },
+          { "id": "l4", "text": "fiz" }
+        ],
+        "right": [
+          { "id": "r1", "text": "I said / I told" },
+          { "id": "r2", "text": "I did / I made" },
+          { "id": "r3", "text": "I asked for / I requested" },
+          { "id": "r4", "text": "I paid" }
+        ],
+        "correctPairs": { "l1": "r4", "l2": "r3", "l3": "r1", "l4": "r2" }
+      },
+      {
+        "id": "past-match-005",
+        "type": "match",
+        "prompt": "Pretérito perfeito (eu): liga o verbo em português ao significado em inglês.",
+        "left": [
+          { "id": "l1", "text": "fui" },
+          { "id": "l2", "text": "vim" },
+          { "id": "l3", "text": "vi" },
+          { "id": "l4", "text": "ouvi" }
+        ],
+        "right": [
+          { "id": "r1", "text": "I heard / I listened" },
+          { "id": "r2", "text": "I saw" },
+          { "id": "r3", "text": "I went" },
+          { "id": "r4", "text": "I came" }
+        ],
+        "correctPairs": { "l1": "r3", "l2": "r4", "l3": "r2", "l4": "r1" }
+      },
+      {
+        "id": "past-match-006",
+        "type": "match",
+        "prompt": "Pretérito perfeito (eu): liga o verbo em português ao significado em inglês.",
+        "left": [
+          { "id": "l1", "text": "trouxe" },
+          { "id": "l2", "text": "pus" },
+          { "id": "l3", "text": "dei" },
+          { "id": "l4", "text": "tive" }
+        ],
+        "right": [
+          { "id": "r1", "text": "I had" },
+          { "id": "r2", "text": "I gave" },
+          { "id": "r3", "text": "I put" },
+          { "id": "r4", "text": "I brought" }
+        ],
+        "correctPairs": { "l1": "r4", "l2": "r3", "l3": "r2", "l4": "r1" }
+      },
+      {
+        "id": "past-match-007",
+        "type": "match",
+        "prompt": "Pretérito perfeito (eu): liga o verbo em português ao significado em inglês.",
+        "left": [
+          { "id": "l1", "text": "estive" },
+          { "id": "l2", "text": "fui (ser)" },
+          { "id": "l3", "text": "pude" },
+          { "id": "l4", "text": "quis" }
+        ],
+        "right": [
+          { "id": "r1", "text": "I was (temporary/state)" },
+          { "id": "r2", "text": "I wanted" },
+          { "id": "r3", "text": "I was (essential)" },
+          { "id": "r4", "text": "I could" }
+        ],
+        "correctPairs": { "l1": "r1", "l2": "r3", "l3": "r4", "l4": "r2" }
+      },
+      {
+        "id": "past-match-008",
+        "type": "match",
+        "prompt": "Pretérito perfeito (eu): liga o verbo em português ao significado em inglês.",
+        "left": [
+          { "id": "l1", "text": "soube" },
+          { "id": "l2", "text": "conheci" },
+          { "id": "l3", "text": "vivi" },
+          { "id": "l4", "text": "gostei" }
+        ],
+        "right": [
+          { "id": "r1", "text": "I lived" },
+          { "id": "r2", "text": "I knew (a person/place)" },
+          { "id": "r3", "text": "I liked" },
+          { "id": "r4", "text": "I knew (a fact)" }
+        ],
+        "correctPairs": { "l1": "r4", "l2": "r2", "l3": "r1", "l4": "r3" }
+      },
+      {
+        "id": "past-match-009",
+        "type": "match",
+        "prompt": "Pretérito perfeito (eu): liga o verbo em português ao significado em inglês.",
+        "left": [
+          { "id": "l1", "text": "precisei" },
+          { "id": "l2", "text": "ajudei" },
+          { "id": "l3", "text": "esperei" },
+          { "id": "l4", "text": "aprendi" }
+        ],
+        "right": [
+          { "id": "r1", "text": "I helped" },
+          { "id": "r2", "text": "I waited / I hoped" },
+          { "id": "r3", "text": "I learned" },
+          { "id": "r4", "text": "I needed" }
+        ],
+        "correctPairs": { "l1": "r4", "l2": "r1", "l3": "r2", "l4": "r3" }
+      },
+      {
+        "id": "past-match-010",
+        "type": "match",
+        "prompt": "Pretérito perfeito (eu): liga o verbo em português ao significado em inglês.",
+        "left": [
+          { "id": "l1", "text": "morei" },
+          { "id": "l2", "text": "liguei" },
+          { "id": "l3", "text": "viajei" },
+          { "id": "l4", "text": "cozinhei" }
+        ],
+        "right": [
+          { "id": "r1", "text": "I called (phone)" },
+          { "id": "r2", "text": "I cooked" },
+          { "id": "r3", "text": "I traveled" },
+          { "id": "r4", "text": "I lived (resided)" }
+        ],
+        "correctPairs": { "l1": "r4", "l2": "r1", "l3": "r3", "l4": "r2" }
+      }
+    ]
+  },
+
+  {
+    "id": "pt-a2-match-verbs-future-010",
+    "title": "Match Verbs — Future (Futuro simples, Eu) — PT → EN",
+    "questions": [
+      {
+        "id": "fut-match-001",
+        "type": "match",
+        "prompt": "Futuro simples (eu): liga o verbo em português ao significado em inglês.",
+        "left": [
+          { "id": "l1", "text": "falarei" },
+          { "id": "l2", "text": "comerei" },
+          { "id": "l3", "text": "beberei" },
+          { "id": "l4", "text": "trabalharei" }
+        ],
+        "right": [
+          { "id": "r1", "text": "I will speak" },
+          { "id": "r2", "text": "I will work" },
+          { "id": "r3", "text": "I will drink" },
+          { "id": "r4", "text": "I will eat" }
+        ],
+        "correctPairs": { "l1": "r1", "l2": "r4", "l3": "r3", "l4": "r2" }
+      },
+      {
+        "id": "fut-match-002",
+        "type": "match",
+        "prompt": "Futuro simples (eu): liga o verbo em português ao significado em inglês.",
+        "left": [
+          { "id": "l1", "text": "estudarei" },
+          { "id": "l2", "text": "lerei" },
+          { "id": "l3", "text": "escreverei" },
+          { "id": "l4", "text": "abrirei" }
+        ],
+        "right": [
+          { "id": "r1", "text": "I will write" },
+          { "id": "r2", "text": "I will read" },
+          { "id": "r3", "text": "I will open" },
+          { "id": "r4", "text": "I will study" }
+        ],
+        "correctPairs": { "l1": "r4", "l2": "r2", "l3": "r1", "l4": "r3" }
+      },
+      {
+        "id": "fut-match-003",
+        "type": "match",
+        "prompt": "Futuro simples (eu): liga o verbo em português ao significado em inglês.",
+        "left": [
+          { "id": "l1", "text": "fecharei" },
+          { "id": "l2", "text": "entrarei" },
+          { "id": "l3", "text": "sairei" },
+          { "id": "l4", "text": "comprarei" }
+        ],
+        "right": [
+          { "id": "r1", "text": "I will buy" },
+          { "id": "r2", "text": "I will leave/go out" },
+          { "id": "r3", "text": "I will enter" },
+          { "id": "r4", "text": "I will close" }
+        ],
+        "correctPairs": { "l1": "r4", "l2": "r3", "l3": "r2", "l4": "r1" }
+      },
+      {
+        "id": "fut-match-004",
+        "type": "match",
+        "prompt": "Futuro simples (eu): liga o verbo em português ao significado em inglês.",
+        "left": [
+          { "id": "l1", "text": "pagarei" },
+          { "id": "l2", "text": "pedirei" },
+          { "id": "l3", "text": "direi" },
+          { "id": "l4", "text": "farei" }
+        ],
+        "right": [
+          { "id": "r1", "text": "I will do / I will make" },
+          { "id": "r2", "text": "I will pay" },
+          { "id": "r3", "text": "I will say / I will tell" },
+          { "id": "r4", "text": "I will ask for / I will request" }
+        ],
+        "correctPairs": { "l1": "r2", "l2": "r4", "l3": "r3", "l4": "r1" }
+      },
+      {
+        "id": "fut-match-005",
+        "type": "match",
+        "prompt": "Futuro simples (eu): liga o verbo em português ao significado em inglês.",
+        "left": [
+          { "id": "l1", "text": "irei" },
+          { "id": "l2", "text": "virei" },
+          { "id": "l3", "text": "verei" },
+          { "id": "l4", "text": "ouvirei" }
+        ],
+        "right": [
+          { "id": "r1", "text": "I will go" },
+          { "id": "r2", "text": "I will see" },
+          { "id": "r3", "text": "I will hear / I will listen" },
+          { "id": "r4", "text": "I will come" }
+        ],
+        "correctPairs": { "l1": "r1", "l2": "r4", "l3": "r2", "l4": "r3" }
+      },
+      {
+        "id": "fut-match-006",
+        "type": "match",
+        "prompt": "Futuro simples (eu): liga o verbo em português ao significado em inglês.",
+        "left": [
+          { "id": "l1", "text": "trarei" },
+          { "id": "l2", "text": "porei" },
+          { "id": "l3", "text": "darei" },
+          { "id": "l4", "text": "terei" }
+        ],
+        "right": [
+          { "id": "r1", "text": "I will have" },
+          { "id": "r2", "text": "I will bring" },
+          { "id": "r3", "text": "I will put" },
+          { "id": "r4", "text": "I will give" }
+        ],
+        "correctPairs": { "l1": "r2", "l2": "r3", "l3": "r4", "l4": "r1" }
+      },
+      {
+        "id": "fut-match-007",
+        "type": "match",
+        "prompt": "Futuro simples (eu): liga o verbo em português ao significado em inglês.",
+        "left": [
+          { "id": "l1", "text": "estarei" },
+          { "id": "l2", "text": "serei" },
+          { "id": "l3", "text": "poderei" },
+          { "id": "l4", "text": "quererei" }
+        ],
+        "right": [
+          { "id": "r1", "text": "I will be (essential)" },
+          { "id": "r2", "text": "I will be (temporary/state)" },
+          { "id": "r3", "text": "I will be able to / I will can" },
+          { "id": "r4", "text": "I will want" }
+        ],
+        "correctPairs": { "l1": "r2", "l2": "r1", "l3": "r3", "l4": "r4" }
+      },
+      {
+        "id": "fut-match-008",
+        "type": "match",
+        "prompt": "Futuro simples (eu): liga o verbo em português ao significado em inglês.",
+        "left": [
+          { "id": "l1", "text": "saberei" },
+          { "id": "l2", "text": "conhecerei" },
+          { "id": "l3", "text": "viverei" },
+          { "id": "l4", "text": "gostarei" }
+        ],
+        "right": [
+          { "id": "r1", "text": "I will know (a fact)" },
+          { "id": "r2", "text": "I will like" },
+          { "id": "r3", "text": "I will live" },
+          { "id": "r4", "text": "I will know (a person/place)" }
+        ],
+        "correctPairs": { "l1": "r1", "l2": "r4", "l3": "r3", "l4": "r2" }
+      },
+      {
+        "id": "fut-match-009",
+        "type": "match",
+        "prompt": "Futuro simples (eu): liga o verbo em português ao significado em inglês.",
+        "left": [
+          { "id": "l1", "text": "precisarei" },
+          { "id": "l2", "text": "ajudarei" },
+          { "id": "l3", "text": "esperarei" },
+          { "id": "l4", "text": "aprenderei" }
+        ],
+        "right": [
+          { "id": "r1", "text": "I will need" },
+          { "id": "r2", "text": "I will learn" },
+          { "id": "r3", "text": "I will help" },
+          { "id": "r4", "text": "I will wait / I will hope" }
+        ],
+        "correctPairs": { "l1": "r1", "l2": "r3", "l3": "r4", "l4": "r2" }
+      },
+      {
+        "id": "fut-match-010",
+        "type": "match",
+        "prompt": "Futuro simples (eu): liga o verbo em português ao significado em inglês.",
+        "left": [
+          { "id": "l1", "text": "morarei" },
+          { "id": "l2", "text": "ligarei" },
+          { "id": "l3", "text": "viajarei" },
+          { "id": "l4", "text": "cozinharei" }
+        ],
+        "right": [
+          { "id": "r1", "text": "I will live (reside)" },
+          { "id": "r2", "text": "I will call (phone)" },
+          { "id": "r3", "text": "I will travel" },
+          { "id": "r4", "text": "I will cook" }
+        ],
+        "correctPairs": { "l1": "r1", "l2": "r2", "l3": "r3", "l4": "r4" }
+      }
+    ]
+  },
+
+  {
+    "id": "pt-a2-match-verbs-mixed-010",
+    "title": "Match Verbs — Mixed Review (Eu) — PT → EN",
+    "questions": [
+      {
+        "id": "mix-match-001",
+        "type": "match",
+        "prompt": "Revisão mista (eu): liga o verbo em português ao significado em inglês.",
+        "left": [
+          { "id": "l1", "text": "vou" },
+          { "id": "l2", "text": "fui" },
+          { "id": "l3", "text": "irei" },
+          { "id": "l4", "text": "venho" }
+        ],
+        "right": [
+          { "id": "r1", "text": "I came / I come (present)" },
+          { "id": "r2", "text": "I will go" },
+          { "id": "r3", "text": "I went" },
+          { "id": "r4", "text": "I go (present)" }
+        ],
+        "correctPairs": { "l1": "r4", "l2": "r3", "l3": "r2", "l4": "r1" }
+      },
+      {
+        "id": "mix-match-002",
+        "type": "match",
+        "prompt": "Revisão mista (eu): liga o verbo em português ao significado em inglês.",
+        "left": [
+          { "id": "l1", "text": "faço" },
+          { "id": "l2", "text": "fiz" },
+          { "id": "l3", "text": "farei" },
+          { "id": "l4", "text": "digo" }
+        ],
+        "right": [
+          { "id": "r1", "text": "I say (present)" },
+          { "id": "r2", "text": "I did / made" },
+          { "id": "r3", "text": "I do / make (present)" },
+          { "id": "r4", "text": "I will do / make" }
+        ],
+        "correctPairs": { "l1": "r3", "l2": "r2", "l3": "r4", "l4": "r1" }
+      },
+      {
+        "id": "mix-match-003",
+        "type": "match",
+        "prompt": "Revisão mista (eu): liga o verbo em português ao significado em inglês.",
+        "left": [
+          { "id": "l1", "text": "tenho" },
+          { "id": "l2", "text": "tive" },
+          { "id": "l3", "text": "terei" },
+          { "id": "l4", "text": "posso" }
+        ],
+        "right": [
+          { "id": "r1", "text": "I can (present)" },
+          { "id": "r2", "text": "I had" },
+          { "id": "r3", "text": "I have (present)" },
+          { "id": "r4", "text": "I will have" }
+        ],
+        "correctPairs": { "l1": "r3", "l2": "r2", "l3": "r4", "l4": "r1" }
+      },
+      {
+        "id": "mix-match-004",
+        "type": "match",
+        "prompt": "Revisão mista (eu): liga o verbo em português ao significado em inglês.",
+        "left": [
+          { "id": "l1", "text": "sou" },
+          { "id": "l2", "text": "fui (ser)" },
+          { "id": "l3", "text": "serei" },
+          { "id": "l4", "text": "estou" }
+        ],
+        "right": [
+          { "id": "r1", "text": "I am (temporary/state)" },
+          { "id": "r2", "text": "I will be (essential)" },
+          { "id": "r3", "text": "I am (essential)" },
+          { "id": "r4", "text": "I was (essential)" }
+        ],
+        "correctPairs": { "l1": "r3", "l2": "r4", "l3": "r2", "l4": "r1" }
+      },
+      {
+        "id": "mix-match-005",
+        "type": "match",
+        "prompt": "Revisão mista (eu): liga o verbo em português ao significado em inglês.",
+        "left": [
+          { "id": "l1", "text": "leio" },
+          { "id": "l2", "text": "li" },
+          { "id": "l3", "text": "lerei" },
+          { "id": "l4", "text": "escrevo" }
+        ],
+        "right": [
+          { "id": "r1", "text": "I read (past)" },
+          { "id": "r2", "text": "I will read" },
+          { "id": "r3", "text": "I write (present)" },
+          { "id": "r4", "text": "I read (present)" }
+        ],
+        "correctPairs": { "l1": "r4", "l2": "r1", "l3": "r2", "l4": "r3" }
+      },
+      {
+        "id": "mix-match-006",
+        "type": "match",
+        "prompt": "Revisão mista (eu): liga o verbo em português ao significado em inglês.",
+        "left": [
+          { "id": "l1", "text": "compro" },
+          { "id": "l2", "text": "comprei" },
+          { "id": "l3", "text": "comprarei" },
+          { "id": "l4", "text": "pago" }
+        ],
+        "right": [
+          { "id": "r1", "text": "I bought" },
+          { "id": "r2", "text": "I pay (present)" },
+          { "id": "r3", "text": "I will buy" },
+          { "id": "r4", "text": "I buy (present)" }
+        ],
+        "correctPairs": { "l1": "r4", "l2": "r1", "l3": "r3", "l4": "r2" }
+      },
+      {
+        "id": "mix-match-007",
+        "type": "match",
+        "prompt": "Revisão mista (eu): liga o verbo em português ao significado em inglês.",
+        "left": [
+          { "id": "l1", "text": "ouço" },
+          { "id": "l2", "text": "ouvi" },
+          { "id": "l3", "text": "ouvirei" },
+          { "id": "l4", "text": "vejo" }
+        ],
+        "right": [
+          { "id": "r1", "text": "I hear/listen (present)" },
+          { "id": "r2", "text": "I will hear/listen" },
+          { "id": "r3", "text": "I see (present)" },
+          { "id": "r4", "text": "I heard/listened" }
+        ],
+        "correctPairs": { "l1": "r1", "l2": "r4", "l3": "r2", "l4": "r3" }
+      },
+      {
+        "id": "mix-match-008",
+        "type": "match",
+        "prompt": "Revisão mista (eu): liga o verbo em português ao significado em inglês.",
+        "left": [
+          { "id": "l1", "text": "trago" },
+          { "id": "l2", "text": "trouxe" },
+          { "id": "l3", "text": "trarei" },
+          { "id": "l4", "text": "ponho" }
+        ],
+        "right": [
+          { "id": "r1", "text": "I bring (present)" },
+          { "id": "r2", "text": "I put (present)" },
+          { "id": "r3", "text": "I brought" },
+          { "id": "r4", "text": "I will bring" }
+        ],
+        "correctPairs": { "l1": "r1", "l2": "r3", "l3": "r4", "l4": "r2" }
+      },
+      {
+        "id": "mix-match-009",
+        "type": "match",
+        "prompt": "Revisão mista (eu): liga o verbo em português ao significado em inglês.",
+        "left": [
+          { "id": "l1", "text": "gosto" },
+          { "id": "l2", "text": "gostei" },
+          { "id": "l3", "text": "gostarei" },
+          { "id": "l4", "text": "preciso" }
+        ],
+        "right": [
+          { "id": "r1", "text": "I liked" },
+          { "id": "r2", "text": "I will like" },
+          { "id": "r3", "text": "I need (present)" },
+          { "id": "r4", "text": "I like (present)" }
+        ],
+        "correctPairs": { "l1": "r4", "l2": "r1", "l3": "r2", "l4": "r3" }
+      },
+      {
+        "id": "mix-match-010",
+        "type": "match",
+        "prompt": "Revisão mista (eu): liga o verbo em português ao significado em inglês.",
+        "left": [
+          { "id": "l1", "text": "aprendo" },
+          { "id": "l2", "text": "aprendi" },
+          { "id": "l3", "text": "aprenderei" },
+          { "id": "l4", "text": "ajudo" }
+        ],
+        "right": [
+          { "id": "r1", "text": "I learned" },
+          { "id": "r2", "text": "I will learn" },
+          { "id": "r3", "text": "I learn (present)" },
+          { "id": "r4", "text": "I help (present)" }
+        ],
+        "correctPairs": { "l1": "r3", "l2": "r1", "l3": "r2", "l4": "r4" }
+      }
+    ]
+  }
+]

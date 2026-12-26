@@ -1,0 +1,488 @@
+[
+  {
+    "id": "ar-verb-001",
+    "title": "AR Verb Meanings — Identify Translation",
+    "questions": [
+      {
+        "id": "ar-mcq-001",
+        "type": "mcq",
+        "prompt": "What does 'falar' mean?",
+        "choices": [
+          {
+            "id": "c1",
+            "text": "to utter"
+          },
+          {
+            "id": "c2",
+            "text": "to converse"
+          },
+          {
+            "id": "c3",
+            "text": "to discourse"
+          },
+          {
+            "id": "c4",
+            "text": "to speak"
+          }
+        ],
+        "correctChoiceId": "c4"
+      },
+      {
+        "id": "ar-mcq-002",
+        "type": "mcq",
+        "prompt": "What does 'gritar' mean?",
+        "choices": [
+          {
+            "id": "c1",
+            "text": "to bellow"
+          },
+          {
+            "id": "c2",
+            "text": "to yell"
+          },
+          {
+            "id": "c3",
+            "text": "to scream"
+          },
+          {
+            "id": "c4",
+            "text": "to shout"
+          }
+        ],
+        "correctChoiceId": "c4"
+      },
+      {
+        "id": "ar-mcq-003",
+        "type": "mcq",
+        "prompt": "What does 'conversar' mean?",
+        "choices": [
+          {
+            "id": "c1",
+            "text": "to communicate"
+          },
+          {
+            "id": "c2",
+            "text": "to chat"
+          },
+          {
+            "id": "c3",
+            "text": "to talk"
+          },
+          {
+            "id": "c4",
+            "text": "to discuss"
+          }
+        ],
+        "correctChoiceId": "c3"
+      },
+      {
+        "id": "ar-mcq-004",
+        "type": "mcq",
+        "prompt": "What does 'cantar' mean?",
+        "choices": [
+          {
+            "id": "c1",
+            "text": "to croon"
+          },
+          {
+            "id": "c2",
+            "text": "to perform"
+          },
+          {
+            "id": "c3",
+            "text": "to sing"
+          },
+          {
+            "id": "c4",
+            "text": "to chant"
+          }
+        ],
+        "correctChoiceId": "c3"
+      },
+      {
+        "id": "ar-mcq-005",
+        "type": "mcq",
+        "prompt": "What does 'ouvir' mean?",
+        "choices": [
+          {
+            "id": "c1",
+            "text": "to speak"
+          },
+          {
+            "id": "c2",
+            "text": "to talk"
+          },
+          {
+            "id": "c3",
+            "text": "to hear"
+          },
+          {
+            "id": "c4",
+            "text": "to shout"
+          }
+        ],
+        "correctChoiceId": "c3"
+      },
+      {
+        "id": "ar-mcq-006",
+        "type": "mcq",
+        "prompt": "What does 'andar' mean?",
+        "choices": [
+          {
+            "id": "c1",
+            "text": "to traverse"
+          },
+          {
+            "id": "c2",
+            "text": "to stride"
+          },
+          {
+            "id": "c3",
+            "text": "to walk"
+          },
+          {
+            "id": "c4",
+            "text": "to go on foot"
+          }
+        ],
+        "correctChoiceId": "c3"
+      },
+      {
+        "id": "ar-mcq-007",
+        "type": "mcq",
+        "prompt": "What does 'caminhar' mean?",
+        "choices": [
+          {
+            "id": "c1",
+            "text": "to wander"
+          },
+          {
+            "id": "c2",
+            "text": "to hike"
+          },
+          {
+            "id": "c3",
+            "text": "to walk"
+          },
+          {
+            "id": "c4",
+            "text": "to roam"
+          }
+        ],
+        "correctChoiceId": "c3"
+      },
+      {
+        "id": "ar-mcq-008",
+        "type": "mcq",
+        "prompt": "What does 'nadar' mean?",
+        "choices": [
+          {
+            "id": "c1",
+            "text": "to wade"
+          },
+          {
+            "id": "c2",
+            "text": "to splash"
+          },
+          {
+            "id": "c3",
+            "text": "to float"
+          },
+          {
+            "id": "c4",
+            "text": "to swim"
+          }
+        ],
+        "correctChoiceId": "c4"
+      },
+      {
+        "id": "ar-mcq-009",
+        "type": "mcq",
+        "prompt": "What does 'dançar' mean?",
+        "choices": [
+          {
+            "id": "c1",
+            "text": "to tango"
+          },
+          {
+            "id": "c2",
+            "text": "to dance"
+          },
+          {
+            "id": "c3",
+            "text": "to move rhythmically"
+          },
+          {
+            "id": "c4",
+            "text": "to sit still"
+          }
+        ],
+        "correctChoiceId": "c2"
+      },
+      {
+        "id": "ar-mcq-010",
+        "type": "mcq",
+        "prompt": "What does 'jogar' mean?",
+        "choices": [
+          {
+            "id": "c1",
+            "text": "to play"
+          },
+          {
+            "id": "c2",
+            "text": "to throw"
+          },
+          {
+            "id": "c3",
+            "text": "to hurl"
+          },
+          {
+            "id": "c4",
+            "text": "to compete"
+          }
+        ],
+        "correctChoiceId": "c1"
+      },
+      {
+        "id": "ar-mcq-011",
+        "type": "mcq",
+        "prompt": "What does 'brincar' mean?",
+        "choices": [
+          {
+            "id": "c1",
+            "text": "to work"
+          },
+          {
+            "id": "c2",
+            "text": "to gamble"
+          },
+          {
+            "id": "c3",
+            "text": "to joke"
+          },
+          {
+            "id": "c4",
+            "text": "to play"
+          }
+        ],
+        "correctChoiceId": "c4"
+      },
+      {
+        "id": "ar-mcq-012",
+        "type": "mcq",
+        "prompt": "What does 'trabalhar' mean?",
+        "choices": [
+          {
+            "id": "c1",
+            "text": "to work"
+          },
+          {
+            "id": "c2",
+            "text": "to labor"
+          },
+          {
+            "id": "c3",
+            "text": "to function"
+          },
+          {
+            "id": "c4",
+            "text": "to operate"
+          }
+        ],
+        "correctChoiceId": "c1"
+      },
+      {
+        "id": "ar-mcq-013",
+        "type": "mcq",
+        "prompt": "What does 'estudar' mean?",
+        "choices": [
+          {
+            "id": "c1",
+            "text": "to study"
+          },
+          {
+            "id": "c2",
+            "text": "to review"
+          },
+          {
+            "id": "c3",
+            "text": "to learn"
+          },
+          {
+            "id": "c4",
+            "text": "to read"
+          }
+        ],
+        "correctChoiceId": "c1"
+      },
+      {
+        "id": "ar-mcq-014",
+        "type": "mcq",
+        "prompt": "What does 'ensinar' mean?",
+        "choices": [
+          {
+            "id": "c1",
+            "text": "to educate"
+          },
+          {
+            "id": "c2",
+            "text": "to teach"
+          },
+          {
+            "id": "c3",
+            "text": "to coach"
+          },
+          {
+            "id": "c4",
+            "text": "to tutor"
+          }
+        ],
+        "correctChoiceId": "c2"
+      },
+      {
+        "id": "ar-mcq-015",
+        "type": "mcq",
+        "prompt": "What does 'ajudar' mean?",
+        "choices": [
+          {
+            "id": "c1",
+            "text": "to support"
+          },
+          {
+            "id": "c2",
+            "text": "to facilitate"
+          },
+          {
+            "id": "c3",
+            "text": "to hinder"
+          },
+          {
+            "id": "c4",
+            "text": "to help"
+          }
+        ],
+        "correctChoiceId": "c4"
+      },
+      {
+        "id": "ar-mcq-016",
+        "type": "mcq",
+        "prompt": "What does 'amar' mean?",
+        "choices": [
+          {
+            "id": "c1",
+            "text": "to love"
+          },
+          {
+            "id": "c2",
+            "text": "to hate"
+          },
+          {
+            "id": "c3",
+            "text": "to adore"
+          },
+          {
+            "id": "c4",
+            "text": "to like"
+          }
+        ],
+        "correctChoiceId": "c1"
+      },
+      {
+        "id": "ar-mcq-017",
+        "type": "mcq",
+        "prompt": "What does 'gostar' mean?",
+        "choices": [
+          {
+            "id": "c1",
+            "text": "to enjoy"
+          },
+          {
+            "id": "c2",
+            "text": "to love"
+          },
+          {
+            "id": "c3",
+            "text": "to like"
+          },
+          {
+            "id": "c4",
+            "text": "to prefer"
+          }
+        ],
+        "correctChoiceId": "c3"
+      },
+      {
+        "id": "ar-mcq-018",
+        "type": "mcq",
+        "prompt": "What does 'comprar' mean?",
+        "choices": [
+          {
+            "id": "c1",
+            "text": "to buy"
+          },
+          {
+            "id": "c2",
+            "text": "to shop"
+          },
+          {
+            "id": "c3",
+            "text": "to acquire"
+          },
+          {
+            "id": "c4",
+            "text": "to purchase"
+          }
+        ],
+        "correctChoiceId": "c1"
+      },
+      {
+        "id": "ar-mcq-019",
+        "type": "mcq",
+        "prompt": "What does 'pagar' mean?",
+        "choices": [
+          {
+            "id": "c1",
+            "text": "to buy"
+          },
+          {
+            "id": "c2",
+            "text": "to sell"
+          },
+          {
+            "id": "c3",
+            "text": "to pay"
+          },
+          {
+            "id": "c4",
+            "text": "to owe"
+          }
+        ],
+        "correctChoiceId": "c3"
+      },
+      {
+        "id": "ar-mcq-020",
+        "type": "mcq",
+        "prompt": "What does 'voltar' mean?",
+        "choices": [
+          {
+            "id": "c1",
+            "text": "to revisit"
+          },
+          {
+            "id": "c2",
+            "text": "to depart"
+          },
+          {
+            "id": "c3",
+            "text": "to return"
+          },
+          {
+            "id": "c4",
+            "text": "to go back"
+          }
+        ],
+        "correctChoiceId": "c3"
+      }
+    ]
+  }
+]

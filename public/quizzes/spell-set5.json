@@ -1,0 +1,187 @@
+[
+  {
+    "id": "spell-121",
+    "type": "spell",
+    "prompt": "Spell (to hear) — eu — present",
+    "answer": "ouço"
+  },
+  {
+    "id": "spell-122",
+    "type": "spell",
+    "prompt": "Spell (to feel) — tu — present",
+    "answer": "sentes"
+  },
+  {
+    "id": "spell-123",
+    "type": "spell",
+    "prompt": "Spell (to believe) — você — present",
+    "answer": "acredita"
+  },
+  {
+    "id": "spell-124",
+    "type": "spell",
+    "prompt": "Spell (to exist) — nós — present",
+    "answer": "existimos"
+  },
+  {
+    "id": "spell-125",
+    "type": "spell",
+    "prompt": "Spell (to allow) — vocês — present",
+    "answer": "permitem"
+  },
+
+  {
+    "id": "spell-126",
+    "type": "spell",
+    "prompt": "Spell (to receive) — eu — past",
+    "answer": "recebi"
+  },
+  {
+    "id": "spell-127",
+    "type": "spell",
+    "prompt": "Spell (to send) — tu — past",
+    "answer": "enviaste"
+  },
+  {
+    "id": "spell-128",
+    "type": "spell",
+    "prompt": "Spell (to accept) — você — past",
+    "answer": "aceitou"
+  },
+  {
+    "id": "spell-129",
+    "type": "spell",
+    "prompt": "Spell (to lose) — nós — past",
+    "answer": "perdemos"
+  },
+  {
+    "id": "spell-130",
+    "type": "spell",
+    "prompt": "Spell (to earn) — vocês — past",
+    "answer": "ganharam"
+  },
+
+  {
+    "id": "spell-131",
+    "type": "spell",
+    "prompt": "Spell (to change) — eu — future",
+    "answer": "mudarei"
+  },
+  {
+    "id": "spell-132",
+    "type": "spell",
+    "prompt": "Spell (to improve) — tu — future",
+    "answer": "melhorarás"
+  },
+  {
+    "id": "spell-133",
+    "type": "spell",
+    "prompt": "Spell (to decide) — você — future",
+    "answer": "decidirá"
+  },
+  {
+    "id": "spell-134",
+    "type": "spell",
+    "prompt": "Spell (to finish) — nós — future",
+    "answer": "acabaremos"
+  },
+  {
+    "id": "spell-135",
+    "type": "spell",
+    "prompt": "Spell (to wait) — vocês — future",
+    "answer": "esperarão"
+  },
+
+  {
+    "id": "spell-136",
+    "type": "spell",
+    "prompt": "Spell (to enter) — eu — present",
+    "answer": "entro"
+  },
+  {
+    "id": "spell-137",
+    "type": "spell",
+    "prompt": "Spell (to leave) — tu — present",
+    "answer": "sais"
+  },
+  {
+    "id": "spell-138",
+    "type": "spell",
+    "prompt": "Spell (to return) — você — present",
+    "answer": "volta"
+  },
+  {
+    "id": "spell-139",
+    "type": "spell",
+    "prompt": "Spell (to continue) — nós — present",
+    "answer": "continuamos"
+  },
+  {
+    "id": "spell-140",
+    "type": "spell",
+    "prompt": "Spell (to stop) — vocês — present",
+    "answer": "param"
+  },
+
+  {
+    "id": "spell-141",
+    "type": "spell",
+    "prompt": "Spell (to open) — eu — past",
+    "answer": "abri"
+  },
+  {
+    "id": "spell-142",
+    "type": "spell",
+    "prompt": "Spell (to close) — tu — past",
+    "answer": "fechaste"
+  },
+  {
+    "id": "spell-143",
+    "type": "spell",
+    "prompt": "Spell (to clean) — você — past",
+    "answer": "limpou"
+  },
+  {
+    "id": "spell-144",
+    "type": "spell",
+    "prompt": "Spell (to cook) — nós — past",
+    "answer": "cozinhámos"
+  },
+  {
+    "id": "spell-145",
+    "type": "spell",
+    "prompt": "Spell (to fix) — vocês — past",
+    "answer": "arranjaram"
+  },
+
+  {
+    "id": "spell-146",
+    "type": "spell",
+    "prompt": "Spell (to understand) — eu — future",
+    "answer": "entenderei"
+  },
+  {
+    "id": "spell-147",
+    "type": "spell",
+    "prompt": "Spell (to remember) — tu — future",
+    "answer": "lembrarás"
+  },
+  {
+    "id": "spell-148",
+    "type": "spell",
+    "prompt": "Spell (to forget) — você — future",
+    "answer": "esquecerá"
+  },
+  {
+    "id": "spell-149",
+    "type": "spell",
+    "prompt": "Spell (to meet) — nós — future",
+    "answer": "reunir-nos-emos"
+  },
+  {
+    "id": "spell-150",
+    "type": "spell",
+    "prompt": "Spell (to travel) — vocês — future",
+    "answer": "viajarão"
+  }
+]

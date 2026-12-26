@@ -1,0 +1,187 @@
+[
+  {
+    "id": "spell-271",
+    "type": "spell",
+    "prompt": "Spell (to hope) — eu — present",
+    "answer": "espero"
+  },
+  {
+    "id": "spell-272",
+    "type": "spell",
+    "prompt": "Spell (to fear) — tu — present",
+    "answer": "temes"
+  },
+  {
+    "id": "spell-273",
+    "type": "spell",
+    "prompt": "Spell (to prefer) — você — present",
+    "answer": "prefere"
+  },
+  {
+    "id": "spell-274",
+    "type": "spell",
+    "prompt": "Spell (to agree) — nós — present",
+    "answer": "concordamos"
+  },
+  {
+    "id": "spell-275",
+    "type": "spell",
+    "prompt": "Spell (to disagree) — vocês — present",
+    "answer": "discordam"
+  },
+
+  {
+    "id": "spell-276",
+    "type": "spell",
+    "prompt": "Spell (to hope) — eu — past",
+    "answer": "esperei"
+  },
+  {
+    "id": "spell-277",
+    "type": "spell",
+    "prompt": "Spell (to fear) — tu — past",
+    "answer": "temeste"
+  },
+  {
+    "id": "spell-278",
+    "type": "spell",
+    "prompt": "Spell (to prefer) — você — past",
+    "answer": "preferiu"
+  },
+  {
+    "id": "spell-279",
+    "type": "spell",
+    "prompt": "Spell (to agree) — nós — past",
+    "answer": "concordámos"
+  },
+  {
+    "id": "spell-280",
+    "type": "spell",
+    "prompt": "Spell (to disagree) — vocês — past",
+    "answer": "discordaram"
+  },
+
+  {
+    "id": "spell-281",
+    "type": "spell",
+    "prompt": "Spell (to hope) — eu — future",
+    "answer": "esperarei"
+  },
+  {
+    "id": "spell-282",
+    "type": "spell",
+    "prompt": "Spell (to fear) — tu — future",
+    "answer": "temerás"
+  },
+  {
+    "id": "spell-283",
+    "type": "spell",
+    "prompt": "Spell (to prefer) — você — future",
+    "answer": "preferirá"
+  },
+  {
+    "id": "spell-284",
+    "type": "spell",
+    "prompt": "Spell (to agree) — nós — future",
+    "answer": "concordaremos"
+  },
+  {
+    "id": "spell-285",
+    "type": "spell",
+    "prompt": "Spell (to disagree) — vocês — future",
+    "answer": "discordarão"
+  },
+
+  {
+    "id": "spell-286",
+    "type": "spell",
+    "prompt": "Spell (to repeat) — eu — present",
+    "answer": "repito"
+  },
+  {
+    "id": "spell-287",
+    "type": "spell",
+    "prompt": "Spell (to admit) — tu — present",
+    "answer": "admites"
+  },
+  {
+    "id": "spell-288",
+    "type": "spell",
+    "prompt": "Spell (to deny) — você — present",
+    "answer": "nega"
+  },
+  {
+    "id": "spell-289",
+    "type": "spell",
+    "prompt": "Spell (to insist) — nós — present",
+    "answer": "insistimos"
+  },
+  {
+    "id": "spell-290",
+    "type": "spell",
+    "prompt": "Spell (to resist) — vocês — present",
+    "answer": "resistem"
+  },
+
+  {
+    "id": "spell-291",
+    "type": "spell",
+    "prompt": "Spell (to repeat) — eu — past",
+    "answer": "repeti"
+  },
+  {
+    "id": "spell-292",
+    "type": "spell",
+    "prompt": "Spell (to admit) — tu — past",
+    "answer": "admitiste"
+  },
+  {
+    "id": "spell-293",
+    "type": "spell",
+    "prompt": "Spell (to deny) — você — past",
+    "answer": "negou"
+  },
+  {
+    "id": "spell-294",
+    "type": "spell",
+    "prompt": "Spell (to insist) — nós — past",
+    "answer": "insistimos"
+  },
+  {
+    "id": "spell-295",
+    "type": "spell",
+    "prompt": "Spell (to resist) — vocês — past",
+    "answer": "resistiram"
+  },
+
+  {
+    "id": "spell-296",
+    "type": "spell",
+    "prompt": "Spell (to repeat) — eu — future",
+    "answer": "repetirei"
+  },
+  {
+    "id": "spell-297",
+    "type": "spell",
+    "prompt": "Spell (to admit) — tu — future",
+    "answer": "admitirás"
+  },
+  {
+    "id": "spell-298",
+    "type": "spell",
+    "prompt": "Spell (to deny) — você — future",
+    "answer": "negará"
+  },
+  {
+    "id": "spell-299",
+    "type": "spell",
+    "prompt": "Spell (to insist) — nós — future",
+    "answer": "insistiremos"
+  },
+  {
+    "id": "spell-300",
+    "type": "spell",
+    "prompt": "Spell (to resist) — vocês — future",
+    "answer": "resistirão"
+  }
+]
