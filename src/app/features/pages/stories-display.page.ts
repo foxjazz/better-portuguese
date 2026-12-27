@@ -3,6 +3,7 @@ import { CommonModule } from '@angular/common';
 import { ActivatedRoute, Router } from '@angular/router';
 import { HttpClient } from '@angular/common/http';
 import { DomSanitizer, SafeHtml } from '@angular/platform-browser';
+import { isSafeAssetFilename } from '../../core/utils/input-scrubber';
 
 @Component({
   selector: 'app-stories-display',
@@ -297,6 +298,10 @@ export class StoriesDisplayPage implements OnInit {
   }
 
   loadStory() {
+    if (!isSafeAssetFilename(this.filename, ['.html', '.md', '.txt'])) {
+      this.storyContent.set(this.sanitizer.bypassSecurityTrustHtml('<p>Invalid story file.</p>'));
+      return;
+    }
     const url = `/stories/${this.filename}`;
     this.http.get(url, { responseType: 'text' }).subscribe({
       next: (content) => {

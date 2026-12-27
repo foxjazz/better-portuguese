@@ -3,11 +3,13 @@ import { Component, EventEmitter, Input, Output, signal, ViewChild, ElementRef, 
 import { FormsModule } from '@angular/forms';
 import { SpellQuestion } from '../../core/models/quiz.models';
 import { QuizService } from '../../core/services/quiz.service';
+import { scrubUserInput } from '../../core/utils/input-scrubber';
+import { ScrubInputDirective } from '../directives/scrub-input.directive';
 
 @Component({
   standalone: true,
   selector: 'app-spell-word',
-  imports: [CommonModule, FormsModule],
+  imports: [CommonModule, FormsModule, ScrubInputDirective],
   template: `
     <div class="spellContainer">
       <div class="prompt">
@@ -63,7 +65,9 @@ import { QuizService } from '../../core/services/quiz.service';
           [disabled]="showFeedback() && isCorrect()"
           placeholder="Type the word..."
           autocomplete="off"
+          autocapitalize="off"
           spellcheck="false"
+          appScrubInput
         />
         <button
           class="checkBtn"
@@ -424,7 +428,7 @@ export class SpellWordComponent implements OnInit, OnChanges {
   private initializeQuestion() {
     const prev = this.quizSvc.getAnswer(this.question.id);
     if (prev?.type === 'spell') {
-      this.userInput = prev.answer;
+      this.userInput = scrubUserInput(prev.answer);
       this.errorCount = prev.errorCount || 0;
     } else {
       this.userInput = '';
@@ -481,6 +485,7 @@ export class SpellWordComponent implements OnInit, OnChanges {
   }
 
   submit() {
+    this.userInput = scrubUserInput(this.userInput);
     if (!this.userInput.trim()) return;
 
     const normalized = this.normalizeSpellAnswer(this.userInput);
@@ -530,13 +535,14 @@ export class SpellWordComponent implements OnInit, OnChanges {
   }
 
   private persist() {
-    const normalized = this.normalizeSpellAnswer(this.userInput);
+    const cleaned = scrubUserInput(this.userInput);
+    const normalized = this.normalizeSpellAnswer(cleaned);
     const correctNormalized = this.normalizeSpellAnswer(this.question.answer);
     const correct = normalized === correctNormalized;
     
     this.quizSvc.setAnswer(this.question.id, {
       type: 'spell',
-      answer: this.userInput.trim(),
+      answer: cleaned.trim(),
       correctAnswer: this.question.answer,
       isCorrect: correct,
       wasIncorrect: !correct,
@@ -545,7 +551,7 @@ export class SpellWordComponent implements OnInit, OnChanges {
   }
 
   private normalizeSpellAnswer(input: string): string {
-    const trimmed = input.trim().toLowerCase();
+    const trimmed = scrubUserInput(input).trim().toLowerCase();
     const pronouns = [
       'eu',
       'tu',

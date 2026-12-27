@@ -3,6 +3,8 @@ import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
 import { HttpClient } from '@angular/common/http';
 import { ActivatedRoute, Router } from '@angular/router';
+import { isSafeAssetFilename, scrubUserInput } from '../../core/utils/input-scrubber';
+import { ScrubInputDirective } from '../directives/scrub-input.directive';
 
 interface SentenceExercise {
   sentence: string;
@@ -18,7 +20,7 @@ interface VerbSet {
 @Component({
   selector: 'app-correct-sentence',
   standalone: true,
-  imports: [CommonModule, FormsModule],
+  imports: [CommonModule, FormsModule, ScrubInputDirective],
   template: `
     <div class="exercise-container">
       <div class="header">
@@ -69,6 +71,9 @@ interface VerbSet {
                 [class.incorrect]="showFeedback() && !isCorrect()"
                 placeholder="verb"
                 autocomplete="off"
+                autocapitalize="off"
+                spellcheck="false"
+                appScrubInput
               />
               {{ getSentenceParts(exercise.sentence)[1] }}
             </div>
@@ -497,6 +502,11 @@ export class CorrectSentenceComponent implements OnInit {
   }
 
   loadExercises(setFile: string) {
+    if (!isSafeAssetFilename(setFile, ['.json'])) {
+      this.error.set(true);
+      this.loading.set(false);
+      return;
+    }
     this.http.get<VerbSet>(`/exercises/${setFile}`).subscribe({
       next: (data) => {
         this.verbs.set(data.verbs);
@@ -538,10 +548,10 @@ export class CorrectSentenceComponent implements OnInit {
   }
 
   checkAnswer() {
+    this.userAnswer = scrubUserInput(this.userAnswer);
     if (!this.userAnswer.trim()) return;
 
-    const correct = this.userAnswer.trim().toLowerCase() === 
-                    this.currentExercise().answer.toLowerCase();
+    const correct = this.isCorrect();
     
     if (correct) {
       this.correctCount.update(v => v + 1);
@@ -562,8 +572,8 @@ export class CorrectSentenceComponent implements OnInit {
   }
 
   isCorrect() {
-    return this.userAnswer.trim().toLowerCase() === 
-           this.currentExercise().answer.toLowerCase();
+    return scrubUserInput(this.userAnswer).trim().toLowerCase() === 
+           scrubUserInput(this.currentExercise().answer).trim().toLowerCase();
   }
 
   nextExercise() {

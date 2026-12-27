@@ -2,12 +2,15 @@ import { ChangeDetectionStrategy, Component, OnDestroy, OnInit, computed, signal
 import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
 import { HttpClient } from '@angular/common/http';
+import { DomSanitizer, SafeUrl } from '@angular/platform-browser';
 import { ActivatedRoute, Router } from '@angular/router';
-import { Subscription } from 'rxjs';
+import { Subscription, retry } from 'rxjs';
 import {
   INTERACTIVE_PHRASE_SETS,
   InteractivePhraseSetConfig,
 } from '../data/interactive-phrases.config';
+import { isSafeAssetFilename, scrubUserInput } from '../../core/utils/input-scrubber';
+import { ScrubInputDirective } from '../directives/scrub-input.directive';
 
 export interface PhraseSegment {
   type: 'text' | 'blank';
@@ -55,7 +58,7 @@ type PracticeMode = 'both' | 'verbs' | 'pronouns';
 @Component({
   selector: 'app-interactive-phrases',
   standalone: true,
-  imports: [CommonModule, FormsModule],
+  imports: [CommonModule, FormsModule, ScrubInputDirective],
   changeDetection: ChangeDetectionStrategy.Eager,
   template: `
     <div class="wrap">
@@ -77,7 +80,10 @@ type PracticeMode = 'both' | 'verbs' | 'pronouns';
       <ng-container *ngIf="currentSet().dataFile; else placeholderView">
         <div *ngIf="loading()" class="card status-card">Loading phrases…</div>
         <div *ngIf="error() && !loading()" class="card status-card error-card">
-          Could not load this phrase set. Please try again.
+          <p class="error-msg">Could not load this phrase set. Please try again.</p>
+          <button type="button" class="action-btn retry-load-btn" (click)="retryLoad()">
+            Retry
+          </button>
         </div>
 
         <ng-container *ngIf="!loading() && !error() && items().length > 0">
@@ -177,6 +183,7 @@ type PracticeMode = 'both' | 'verbs' | 'pronouns';
                     autocomplete="off"
                     autocapitalize="off"
                     spellcheck="false"
+                    appScrubInput
                   />
                 </ng-container>
               </div>
@@ -197,21 +204,22 @@ type PracticeMode = 'both' | 'verbs' | 'pronouns';
                   type="button"
                   class="audio-btn"
                   [class.active]="openAudioId() === v.id"
-                  (click)="toggleAudioPlayer(v.id)"
+                  (click)="toggleAudioPlayer(v.item)"
                   [attr.aria-label]="'Play audio for sentence ' + (i + 1)"
                 >
                   {{ openAudioId() === v.id ? 'Hide Player' : '🔊 Play Audio' }}
                 </button>
 
-                <a
+                <button
                   *ngIf="v.item.audioUrl"
+                  type="button"
                   class="audio-link"
-                  [href]="v.item.audioUrl"
-                  target="_blank"
-                  rel="noopener"
+                  (click)="downloadAudio(v.item)"
+                  [disabled]="audioDownloadingId() === v.id"
+                  [attr.aria-label]="'Download MP3 for sentence ' + (i + 1)"
                 >
-                  Open MP3 ↗
-                </a>
+                  {{ audioDownloadingId() === v.id ? 'Downloading…' : 'Download MP3 ↓' }}
+                </button>
 
                 <div class="feedback correct-text" *ngIf="getItemStatus(v.id) === 'correct'">
                   ✓ Correct! <span class="full-pt">{{ v.item.fullPt }}</span>
@@ -229,13 +237,18 @@ type PracticeMode = 'both' | 'verbs' | 'pronouns';
               </div>
 
               <div class="audio-player-wrap" *ngIf="v.item.audioUrl && openAudioId() === v.id">
+                <div class="audio-status" *ngIf="audioLoadingId() === v.id">Loading audio…</div>
+                <div class="audio-error" *ngIf="audioErrors()[v.id] as err">{{ err }}</div>
                 <audio
+                  *ngIf="activeAudioSrc()[v.id] as src"
                   controls
-                  autoplay
-                  preload="none"
+                  preload="auto"
                   class="audio-player"
-                  [src]="v.item.audioUrl"
+                  [attr.data-audio-id]="v.id"
+                  [src]="src"
+                  (error)="onAudioElementError(v.id)"
                 ></audio>
+                <div class="audio-status" *ngIf="audioNotes()[v.id] as note">{{ note }}</div>
               </div>
             </div>
           </div>
@@ -645,27 +658,46 @@ type PracticeMode = 'both' | 'verbs' | 'pronouns';
     .audio-link {
       padding: 6px 10px;
       border-radius: 7px;
-      border: 1px solid #1f2937;
+      border: 1px solid #334155;
+      background: #111827;
       color: #a8b3cf;
       font-size: 12px;
       font-weight: 600;
-      text-decoration: none;
+      cursor: pointer;
       transition: border-color 0.2s, color 0.2s;
     }
 
-    .audio-link:hover {
+    .audio-link:hover:not(:disabled) {
       border-color: #60a5fa;
       color: #e6edf3;
     }
 
+    .audio-link:disabled {
+      opacity: 0.6;
+      cursor: wait;
+    }
+
     .audio-player-wrap {
       margin-top: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
     }
 
     .audio-player {
       width: 100%;
       max-width: 420px;
       height: 36px;
+    }
+
+    .audio-status {
+      font-size: 12px;
+      color: #93c5fd;
+    }
+
+    .audio-error {
+      font-size: 12px;
+      color: #fca5a5;
     }
 
     .feedback {
@@ -706,6 +738,21 @@ type PracticeMode = 'both' | 'verbs' | 'pronouns';
     .error-card {
       border-color: #7f1d1d;
       color: #fca5a5;
+    }
+
+    .error-msg {
+      margin: 0 0 14px;
+    }
+
+    .retry-load-btn {
+      background: #1f2937;
+      border-color: #ef4444;
+      color: #fca5a5;
+    }
+
+    .retry-load-btn:hover {
+      background: #7f1d1d;
+      color: #ffffff;
     }
 
     .badge {
@@ -770,6 +817,11 @@ export class InteractivePhrasesPage implements OnInit, OnDestroy {
   focusedKey = signal<string | null>(null);
   practiceMode = signal<PracticeMode>('both');
   openAudioId = signal<string | null>(null);
+  audioLoadingId = signal<string | null>(null);
+  audioDownloadingId = signal<string | null>(null);
+  activeAudioSrc = signal<Record<string, SafeUrl>>({});
+  audioErrors = signal<Record<string, string>>({});
+  audioNotes = signal<Record<string, string>>({});
 
   correctCount = computed(() => {
     const map = this.itemStatuses();
@@ -806,11 +858,14 @@ export class InteractivePhrasesPage implements OnInit, OnDestroy {
 
   private paramSub?: Subscription;
   private dataSub?: Subscription;
+  private audioBlobUrls = new Map<string, string>();
+  private audioInflight = new Map<string, Promise<string | null>>();
 
   constructor(
     private route: ActivatedRoute,
     private router: Router,
-    private http: HttpClient
+    private http: HttpClient,
+    private sanitizer: DomSanitizer
   ) {}
 
   ngOnInit(): void {
@@ -827,6 +882,7 @@ export class InteractivePhrasesPage implements OnInit, OnDestroy {
   ngOnDestroy(): void {
     this.paramSub?.unsubscribe();
     this.dataSub?.unsubscribe();
+    this.clearAudioCache();
   }
 
   selectSet(id: string): void {
@@ -894,7 +950,8 @@ export class InteractivePhrasesPage implements OnInit, OnDestroy {
 
   setBlankAnswer(itemId: string, blankKey: string, value: string): void {
     const key = this.makeKey(itemId, blankKey);
-    this.answers.update((prev) => ({ ...prev, [key]: value }));
+    const cleaned = scrubUserInput(value);
+    this.answers.update((prev) => ({ ...prev, [key]: cleaned }));
     if (this.blankStatuses()[key] && this.blankStatuses()[key] !== 'idle') {
       this.blankStatuses.update((prev) => ({ ...prev, [key]: 'idle' }));
     }
@@ -974,6 +1031,9 @@ export class InteractivePhrasesPage implements OnInit, OnDestroy {
   }
 
   insertAccent(char: string): void {
+    if (!this.accentChars.includes(char)) {
+      return;
+    }
     let target = this.focusedKey();
     if (!target) {
       const firstView = this.viewItems()[0];
@@ -990,8 +1050,195 @@ export class InteractivePhrasesPage implements OnInit, OnDestroy {
     this.setBlankAnswer(itemId, blankKey, `${current}${char}`);
   }
 
-  toggleAudioPlayer(itemId: string): void {
-    this.openAudioId.update((current) => (current === itemId ? null : itemId));
+  async toggleAudioPlayer(item: InteractivePhraseItem): Promise<void> {
+    if (this.openAudioId() === item.id) {
+      const currentEl = document.querySelector<HTMLAudioElement>(
+        `audio[data-audio-id="${item.id}"]`
+      );
+      currentEl?.pause();
+      this.openAudioId.set(null);
+      return;
+    }
+
+    // Pause any other open player
+    document.querySelectorAll<HTMLAudioElement>('audio.audio-player').forEach((el) => {
+      el.pause();
+    });
+
+    this.openAudioId.set(item.id);
+    this.setAudioError(item.id, '');
+    this.setAudioNote(item.id, '');
+
+    if (!item.audioUrl) {
+      this.setAudioError(item.id, 'No audio file is linked for this sentence.');
+      return;
+    }
+
+    const blobUrl = await this.ensureAudioBlobUrl(item.id, item.audioUrl);
+    if (!blobUrl || this.openAudioId() !== item.id) {
+      return;
+    }
+
+    setTimeout(() => {
+      const audioEl = document.querySelector<HTMLAudioElement>(
+        `audio[data-audio-id="${item.id}"]`
+      );
+      if (!audioEl) {
+        return;
+      }
+      audioEl.currentTime = 0;
+      audioEl.play().catch(() => {
+        this.setAudioNote(item.id, 'Press play on the audio bar above to listen.');
+      });
+    }, 0);
+  }
+
+  async downloadAudio(item: InteractivePhraseItem): Promise<void> {
+    if (!item.audioUrl) {
+      return;
+    }
+    const filename = this.getSafeAudioFilename(item.audioUrl);
+    if (!filename) {
+      this.openAudioId.set(item.id);
+      this.setAudioError(item.id, 'Invalid audio file path.');
+      return;
+    }
+
+    this.audioDownloadingId.set(item.id);
+    this.setAudioError(item.id, '');
+    try {
+      const blobUrl = await this.ensureAudioBlobUrl(item.id, item.audioUrl);
+      if (!blobUrl) {
+        this.openAudioId.set(item.id);
+        return;
+      }
+      const link = document.createElement('a');
+      link.href = blobUrl;
+      link.download = filename;
+      link.style.display = 'none';
+      document.body.appendChild(link);
+      link.click();
+      link.remove();
+    } finally {
+      if (this.audioDownloadingId() === item.id) {
+        this.audioDownloadingId.set(null);
+      }
+    }
+  }
+
+  onAudioElementError(itemId: string): void {
+    this.setAudioError(itemId, 'Browser could not play this MP3. Try Download MP3 instead.');
+  }
+
+  private async ensureAudioBlobUrl(itemId: string, audioUrl: string): Promise<string | null> {
+    const cached = this.audioBlobUrls.get(itemId);
+    if (cached) {
+      return cached;
+    }
+
+    const existing = this.audioInflight.get(itemId);
+    if (existing) {
+      return existing;
+    }
+
+    const filename = this.getSafeAudioFilename(audioUrl);
+    if (!filename) {
+      this.setAudioError(itemId, 'Invalid audio file path.');
+      return null;
+    }
+
+    this.audioLoadingId.set(itemId);
+    const task = (async () => {
+      try {
+        const res = await fetch(`/phrases/audio/${filename}`, {
+          credentials: 'same-origin',
+        });
+        if (!res.ok) {
+          this.setAudioError(itemId, `Could not load audio (HTTP ${res.status}).`);
+          return null;
+        }
+        const buffer = await res.arrayBuffer();
+        if (buffer.byteLength === 0) {
+          this.setAudioError(itemId, 'Audio file is empty.');
+          return null;
+        }
+        const blob = new Blob([buffer], { type: 'audio/mpeg' });
+        const blobUrl = URL.createObjectURL(blob);
+        this.audioBlobUrls.set(itemId, blobUrl);
+        this.activeAudioSrc.update((prev) => ({
+          ...prev,
+          [itemId]: this.sanitizer.bypassSecurityTrustUrl(blobUrl),
+        }));
+        return blobUrl;
+      } catch (err) {
+        console.error('Failed to load audio:', err);
+        this.setAudioError(itemId, 'Could not load audio. Please try again.');
+        return null;
+      } finally {
+        this.audioInflight.delete(itemId);
+        if (this.audioLoadingId() === itemId) {
+          this.audioLoadingId.set(null);
+        }
+      }
+    })();
+
+    this.audioInflight.set(itemId, task);
+    return task;
+  }
+
+  private getSafeAudioFilename(audioUrl: string): string | null {
+    const prefix = '/phrases/audio/';
+    if (!audioUrl.startsWith(prefix)) {
+      return null;
+    }
+    const name = audioUrl.slice(prefix.length);
+    return isSafeAssetFilename(name, ['.mp3']) ? name : null;
+  }
+
+  private setAudioError(itemId: string, msg: string): void {
+    this.audioErrors.update((prev) => {
+      if (!msg && !(itemId in prev)) {
+        return prev;
+      }
+      const next = { ...prev };
+      if (msg) {
+        next[itemId] = msg;
+      } else {
+        delete next[itemId];
+      }
+      return next;
+    });
+  }
+
+  private setAudioNote(itemId: string, msg: string): void {
+    this.audioNotes.update((prev) => {
+      if (!msg && !(itemId in prev)) {
+        return prev;
+      }
+      const next = { ...prev };
+      if (msg) {
+        next[itemId] = msg;
+      } else {
+        delete next[itemId];
+      }
+      return next;
+    });
+  }
+
+  private clearAudioCache(): void {
+    document.querySelectorAll<HTMLAudioElement>('audio.audio-player').forEach((el) => {
+      el.pause();
+    });
+    for (const url of this.audioBlobUrls.values()) {
+      URL.revokeObjectURL(url);
+    }
+    this.audioBlobUrls.clear();
+    this.audioInflight.clear();
+    this.activeAudioSrc.set({});
+    this.audioErrors.set({});
+    this.audioNotes.set({});
+    this.audioLoadingId.set(null);
+    this.audioDownloadingId.set(null);
   }
 
   private makeKey(itemId: string, blankKey: string): string {
@@ -999,12 +1246,17 @@ export class InteractivePhrasesPage implements OnInit, OnDestroy {
   }
 
   private normalize(value: string): string {
-    return value.trim().toLocaleLowerCase('pt-PT');
+    return scrubUserInput(value).trim().toLocaleLowerCase('pt-PT');
+  }
+
+  retryLoad(): void {
+    this.loadSet(this.currentSet());
   }
 
   private loadSet(config: InteractivePhraseSetConfig): void {
     this.dataSub?.unsubscribe();
     this.openAudioId.set(null);
+    this.clearAudioCache();
     this.items.set([]);
     this.answers.set({});
     this.blankStatuses.set({});
@@ -1020,16 +1272,19 @@ export class InteractivePhrasesPage implements OnInit, OnDestroy {
     }
 
     this.loading.set(true);
-    this.dataSub = this.http.get<InteractivePhraseItem[]>(config.dataFile).subscribe({
-      next: (data) => {
-        this.items.set(Array.isArray(data) ? data : []);
-        this.loading.set(false);
-      },
-      error: (err) => {
-        console.error('Failed to load interactive phrases:', err);
-        this.error.set(true);
-        this.loading.set(false);
-      },
-    });
+    this.dataSub = this.http
+      .get<InteractivePhraseItem[]>(config.dataFile)
+      .pipe(retry({ count: 1, delay: 600 }))
+      .subscribe({
+        next: (data) => {
+          this.items.set(Array.isArray(data) ? data : []);
+          this.loading.set(false);
+        },
+        error: (err) => {
+          console.error('Failed to load interactive phrases:', err);
+          this.error.set(true);
+          this.loading.set(false);
+        },
+      });
   }
 }
