@@ -13,6 +13,7 @@ export interface PhraseSegment {
   type: 'text' | 'blank';
   value?: string;
   key?: string;
+  category?: 'verb' | 'pronoun';
   answer?: string;
   hint?: string;
   placeholder?: string;
@@ -36,6 +37,7 @@ export interface InteractivePhraseItem {
 }
 
 type CheckStatus = 'idle' | 'correct' | 'incorrect';
+type PracticeMode = 'both' | 'verbs' | 'pronouns';
 
 @Component({
   selector: 'app-interactive-phrases',
@@ -66,6 +68,34 @@ type CheckStatus = 'idle' | 'correct' | 'incorrect';
         </div>
 
         <ng-container *ngIf="!loading() && !error() && items().length > 0">
+          <div class="mode-bar" *ngIf="currentSet().enablePracticeMode" role="group" aria-label="Practice mode">
+            <span class="mode-label">Practice:</span>
+            <button
+              type="button"
+              class="mode-btn"
+              [class.active]="practiceMode() === 'both'"
+              (click)="setPracticeMode('both')"
+            >
+              Both (All Hidden)
+            </button>
+            <button
+              type="button"
+              class="mode-btn"
+              [class.active]="practiceMode() === 'verbs'"
+              (click)="setPracticeMode('verbs')"
+            >
+              Verbs Only
+            </button>
+            <button
+              type="button"
+              class="mode-btn"
+              [class.active]="practiceMode() === 'pronouns'"
+              (click)="setPracticeMode('pronouns')"
+            >
+              Pronouns Only
+            </button>
+          </div>
+
           <div class="toolbar">
             <div class="score-box">
               Score: <span class="score-value">{{ correctCount() }} / {{ items().length }}</span>
@@ -117,8 +147,9 @@ type CheckStatus = 'idle' | 'correct' | 'incorrect';
               <div class="sentence-row">
                 <ng-container *ngFor="let seg of getSegments(item)">
                   <span class="sentence-text" *ngIf="seg.type === 'text'">{{ seg.value }}</span>
+                  <span class="sentence-text revealed-word" *ngIf="seg.type === 'blank' && !isBlankActive(seg)">{{ seg.answer }}</span>
                   <input
-                    *ngIf="seg.type === 'blank' && seg.key"
+                    *ngIf="seg.type === 'blank' && seg.key && isBlankActive(seg)"
                     type="text"
                     class="verb-input"
                     [class.input-compact]="isMultiBlank(item)"
@@ -138,8 +169,8 @@ type CheckStatus = 'idle' | 'correct' | 'incorrect';
               </div>
 
               <div class="blank-hints" *ngIf="hasBlankHints(item)">
-                <span class="blank-hint-chip" *ngFor="let b of getBlanks(item); let bi = index">
-                  Blank {{ bi + 1 }}: <strong>{{ b.hint }}</strong>
+                <span class="blank-hint-chip" *ngFor="let b of getActiveBlanks(item); let bi = index">
+                  Blank {{ bi + 1 }}<ng-container *ngIf="currentSet().enablePracticeMode && b.category"> ({{ b.category }})</ng-container>: <strong>{{ b.hint }}</strong>
                 </span>
               </div>
 
@@ -230,6 +261,53 @@ type CheckStatus = 'idle' | 'correct' | 'incorrect';
       background: #10b981;
       border-color: #059669;
       color: #ffffff;
+    }
+
+    .mode-bar {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding: 12px 16px;
+      margin-bottom: 12px;
+      border-radius: 12px;
+      border: 1px solid #1f2937;
+      background: #0f1623;
+    }
+
+    .mode-label {
+      font-size: 13px;
+      font-weight: 600;
+      color: #a8b3cf;
+      margin-right: 4px;
+    }
+
+    .mode-btn {
+      padding: 7px 14px;
+      border-radius: 8px;
+      border: 1px solid #334155;
+      background: #111827;
+      color: #cbd5e1;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .mode-btn:hover {
+      border-color: #60a5fa;
+      color: #e6edf3;
+    }
+
+    .mode-btn.active {
+      background: #2563eb;
+      border-color: #3b82f6;
+      color: #ffffff;
+    }
+
+    .revealed-word {
+      color: #e6edf3;
     }
 
     .toolbar {
@@ -597,6 +675,7 @@ export class InteractivePhrasesPage implements OnInit, OnDestroy {
   error = signal(false);
   showAnswers = signal(false);
   focusedKey = signal<string | null>(null);
+  practiceMode = signal<PracticeMode>('both');
 
   correctCount = computed(() => {
     const map = this.itemStatuses();
@@ -656,16 +735,43 @@ export class InteractivePhrasesPage implements OnInit, OnDestroy {
     return segs;
   }
 
-  getBlanks(item: InteractivePhraseItem): PhraseSegment[] {
-    return this.getSegments(item).filter((s) => s.type === 'blank' && !!s.key);
+  setPracticeMode(mode: PracticeMode): void {
+    if (this.practiceMode() === mode) {
+      return;
+    }
+    this.practiceMode.set(mode);
+    this.blankStatuses.set({});
+    this.itemStatuses.set({});
+    this.focusedKey.set(null);
+  }
+
+  isBlankActive(seg: PhraseSegment): boolean {
+    if (seg.type !== 'blank') {
+      return false;
+    }
+    if (!this.currentSet().enablePracticeMode) {
+      return true;
+    }
+    const mode = this.practiceMode();
+    if (mode === 'both') {
+      return true;
+    }
+    if (mode === 'verbs') {
+      return seg.category === 'verb';
+    }
+    return seg.category === 'pronoun';
+  }
+
+  getActiveBlanks(item: InteractivePhraseItem): PhraseSegment[] {
+    return this.getSegments(item).filter((s) => s.type === 'blank' && !!s.key && this.isBlankActive(s));
   }
 
   isMultiBlank(item: InteractivePhraseItem): boolean {
-    return this.getBlanks(item).length > 1;
+    return this.getActiveBlanks(item).length > 1;
   }
 
   hasBlankHints(item: InteractivePhraseItem): boolean {
-    return this.getBlanks(item).some((b) => !!b.hint);
+    return this.getActiveBlanks(item).some((b) => !!b.hint);
   }
 
   getHintLabel(item: InteractivePhraseItem): string {
@@ -677,7 +783,7 @@ export class InteractivePhrasesPage implements OnInit, OnDestroy {
   }
 
   formatExpected(item: InteractivePhraseItem): string {
-    return this.getBlanks(item)
+    return this.getActiveBlanks(item)
       .map((b) => b.answer ?? '')
       .join(' / ');
   }
@@ -710,7 +816,7 @@ export class InteractivePhrasesPage implements OnInit, OnDestroy {
   }
 
   checkOne(item: InteractivePhraseItem): void {
-    const blanks = this.getBlanks(item);
+    const blanks = this.getActiveBlanks(item);
     const nextBlankStatuses = { ...this.blankStatuses() };
     let allCorrect = true;
 
@@ -737,7 +843,7 @@ export class InteractivePhrasesPage implements OnInit, OnDestroy {
     const nextItemStatuses: Record<string, CheckStatus> = {};
 
     for (const item of this.items()) {
-      const blanks = this.getBlanks(item);
+      const blanks = this.getActiveBlanks(item);
       let allCorrect = true;
 
       for (const b of blanks) {
@@ -773,7 +879,7 @@ export class InteractivePhrasesPage implements OnInit, OnDestroy {
     let target = this.focusedKey();
     if (!target) {
       const firstItem = this.items()[0];
-      const firstBlank = firstItem ? this.getBlanks(firstItem)[0] : undefined;
+      const firstBlank = firstItem ? this.getActiveBlanks(firstItem)[0] : undefined;
       if (firstItem && firstBlank?.key) {
         target = this.makeKey(firstItem.id, firstBlank.key);
       }
@@ -802,6 +908,7 @@ export class InteractivePhrasesPage implements OnInit, OnDestroy {
     this.itemStatuses.set({});
     this.showAnswers.set(false);
     this.focusedKey.set(null);
+    this.practiceMode.set('both');
     this.error.set(false);
 
     if (!config.dataFile) {

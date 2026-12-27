@@ -3,6 +3,7 @@ export interface InteractivePhraseSetConfig {
   label: string;
   description: string;
   dataFile?: string;
+  enablePracticeMode?: boolean;
 }
 
 export const INTERACTIVE_PHRASE_SETS: InteractivePhraseSetConfig[] = [
@@ -26,13 +27,17 @@ export const INTERACTIVE_PHRASE_SETS: InteractivePhraseSetConfig[] = [
   },
   {
     id: 'set-4',
-    label: 'Interactive Phrases 4',
-    description: 'Scaffolded set 4 — ready for content.',
+    label: 'Future Plans & Actions',
+    description: 'Choose whether to practice Both, Verbs, or Pronouns for common future sentences (case-insensitive).',
+    dataFile: '/phrases/interactive-phrases-4.json',
+    enablePracticeMode: true,
   },
   {
     id: 'set-5',
-    label: 'Interactive Phrases 5',
-    description: 'Scaffolded set 5 — ready for content.',
+    label: 'Garden, Kitchen & Errands',
+    description: 'Practice mixed tenses (past, present, and future) across gardening, cooking lunch, shopping, and errands.',
+    dataFile: '/phrases/interactive-phrases-5.json',
+    enablePracticeMode: true,
   },
   {
     id: 'set-6',
