@@ -5,14 +5,45 @@
     "hintLabel": "Focus",
     "hintText": "future (ir + infinitive)",
     "segments": [
-      { "type": "blank", "key": "b1", "category": "pronoun", "answer": "Eu", "hint": "I", "placeholder": "pronoun" },
-      { "type": "text", "value": " " },
-      { "type": "blank", "key": "b2", "category": "verb", "answer": "vou", "hint": "will / going to (ir)", "placeholder": "verb" },
-      { "type": "text", "value": " " },
-      { "type": "blank", "key": "b3", "category": "verb", "answer": "trabalhar", "hint": "to work (inf.)", "placeholder": "verb" },
-      { "type": "text", "value": " nisso de manhã." }
+      {
+        "type": "blank",
+        "key": "b1",
+        "category": "pronoun",
+        "answer": "Eu",
+        "hint": "I",
+        "placeholder": "pronoun"
+      },
+      {
+        "type": "text",
+        "value": " "
+      },
+      {
+        "type": "blank",
+        "key": "b2",
+        "category": "verb",
+        "answer": "vou",
+        "hint": "will / going to (ir)",
+        "placeholder": "verb"
+      },
+      {
+        "type": "text",
+        "value": " "
+      },
+      {
+        "type": "blank",
+        "key": "b3",
+        "category": "verb",
+        "answer": "trabalhar",
+        "hint": "to work (inf.)",
+        "placeholder": "verb"
+      },
+      {
+        "type": "text",
+        "value": " nisso de manhã."
+      }
     ],
-    "fullPt": "Eu vou trabalhar nisso de manhã."
+    "fullPt": "Eu vou trabalhar nisso de manhã.",
+    "audioUrl": "/phrases/audio/ip4-1.mp3"
   },
   {
     "id": "ip4-2",
@@ -20,16 +51,57 @@
     "hintLabel": "Focus",
     "hintText": "future plan (planear + infinitive)",
     "segments": [
-      { "type": "blank", "key": "b1", "category": "pronoun", "answer": "Eu", "hint": "I", "placeholder": "pronoun" },
-      { "type": "text", "value": " " },
-      { "type": "blank", "key": "b2", "category": "verb", "answer": "planeio", "hint": "plan (planear)", "placeholder": "verb" },
-      { "type": "text", "value": " " },
-      { "type": "blank", "key": "b3", "category": "verb", "answer": "arranjar", "hint": "to fix (inf.)", "placeholder": "verb" },
-      { "type": "text", "value": " " },
-      { "type": "blank", "key": "b4", "category": "pronoun", "answer": "isso", "hint": "that", "placeholder": "pronoun" },
-      { "type": "text", "value": " amanhã ou na terça-feira." }
+      {
+        "type": "blank",
+        "key": "b1",
+        "category": "pronoun",
+        "answer": "Eu",
+        "hint": "I",
+        "placeholder": "pronoun"
+      },
+      {
+        "type": "text",
+        "value": " "
+      },
+      {
+        "type": "blank",
+        "key": "b2",
+        "category": "verb",
+        "answer": "planeio",
+        "hint": "plan (planear)",
+        "placeholder": "verb"
+      },
+      {
+        "type": "text",
+        "value": " "
+      },
+      {
+        "type": "blank",
+        "key": "b3",
+        "category": "verb",
+        "answer": "arranjar",
+        "hint": "to fix (inf.)",
+        "placeholder": "verb"
+      },
+      {
+        "type": "text",
+        "value": " "
+      },
+      {
+        "type": "blank",
+        "key": "b4",
+        "category": "pronoun",
+        "answer": "isso",
+        "hint": "that",
+        "placeholder": "pronoun"
+      },
+      {
+        "type": "text",
+        "value": " amanhã ou na terça-feira."
+      }
     ],
-    "fullPt": "Eu planeio arranjar isso amanhã ou na terça-feira."
+    "fullPt": "Eu planeio arranjar isso amanhã ou na terça-feira.",
+    "audioUrl": "/phrases/audio/ip4-2.mp3"
   },
   {
     "id": "ip4-3",
@@ -37,15 +109,49 @@
     "hintLabel": "Focus",
     "hintText": "polite request for next week",
     "segments": [
-      { "type": "text", "value": "Por favor, " },
-      { "type": "blank", "key": "b1", "category": "verb", "answer": "tenta", "hint": "try / work on (tentar)", "placeholder": "verb" },
-      { "type": "text", "value": " " },
-      { "type": "blank", "key": "b2", "category": "verb", "answer": "cortar", "hint": "to cut (inf.)", "placeholder": "verb" },
-      { "type": "text", "value": " " },
-      { "type": "blank", "key": "b3", "category": "pronoun", "answer": "esses", "hint": "those (masc. pl.)", "placeholder": "pronoun" },
-      { "type": "text", "value": " ramos na próxima semana." }
+      {
+        "type": "text",
+        "value": "Por favor, "
+      },
+      {
+        "type": "blank",
+        "key": "b1",
+        "category": "verb",
+        "answer": "tenta",
+        "hint": "try / work on (tentar)",
+        "placeholder": "verb"
+      },
+      {
+        "type": "text",
+        "value": " "
+      },
+      {
+        "type": "blank",
+        "key": "b2",
+        "category": "verb",
+        "answer": "cortar",
+        "hint": "to cut (inf.)",
+        "placeholder": "verb"
+      },
+      {
+        "type": "text",
+        "value": " "
+      },
+      {
+        "type": "blank",
+        "key": "b3",
+        "category": "pronoun",
+        "answer": "esses",
+        "hint": "those (masc. pl.)",
+        "placeholder": "pronoun"
+      },
+      {
+        "type": "text",
+        "value": " ramos na próxima semana."
+      }
     ],
-    "fullPt": "Por favor, tenta cortar esses ramos na próxima semana."
+    "fullPt": "Por favor, tenta cortar esses ramos na próxima semana.",
+    "audioUrl": "/phrases/audio/ip4-3.mp3"
   },
   {
     "id": "ip4-4",
@@ -53,16 +159,57 @@
     "hintLabel": "Focus",
     "hintText": "future expectation (dever + infinitive)",
     "segments": [
-      { "type": "blank", "key": "b1", "category": "pronoun", "answer": "Eles", "hint": "they (masc.)", "placeholder": "pronoun" },
-      { "type": "text", "value": " " },
-      { "type": "blank", "key": "b2", "category": "verb", "answer": "devem", "hint": "should (dever)", "placeholder": "verb" },
-      { "type": "text", "value": " " },
-      { "type": "blank", "key": "b3", "category": "verb", "answer": "arranjar", "hint": "to fix (inf.)", "placeholder": "verb" },
-      { "type": "text", "value": " " },
-      { "type": "blank", "key": "b4", "category": "pronoun", "answer": "isso", "hint": "that", "placeholder": "pronoun" },
-      { "type": "text", "value": " no próximo mês." }
+      {
+        "type": "blank",
+        "key": "b1",
+        "category": "pronoun",
+        "answer": "Eles",
+        "hint": "they (masc.)",
+        "placeholder": "pronoun"
+      },
+      {
+        "type": "text",
+        "value": " "
+      },
+      {
+        "type": "blank",
+        "key": "b2",
+        "category": "verb",
+        "answer": "devem",
+        "hint": "should (dever)",
+        "placeholder": "verb"
+      },
+      {
+        "type": "text",
+        "value": " "
+      },
+      {
+        "type": "blank",
+        "key": "b3",
+        "category": "verb",
+        "answer": "arranjar",
+        "hint": "to fix (inf.)",
+        "placeholder": "verb"
+      },
+      {
+        "type": "text",
+        "value": " "
+      },
+      {
+        "type": "blank",
+        "key": "b4",
+        "category": "pronoun",
+        "answer": "isso",
+        "hint": "that",
+        "placeholder": "pronoun"
+      },
+      {
+        "type": "text",
+        "value": " no próximo mês."
+      }
     ],
-    "fullPt": "Eles devem arranjar isso no próximo mês."
+    "fullPt": "Eles devem arranjar isso no próximo mês.",
+    "audioUrl": "/phrases/audio/ip4-4.mp3"
   },
   {
     "id": "ip4-5",
@@ -70,14 +217,45 @@
     "hintLabel": "Focus",
     "hintText": "future (ir + infinitive)",
     "segments": [
-      { "type": "blank", "key": "b1", "category": "pronoun", "answer": "Nós", "hint": "we", "placeholder": "pronoun" },
-      { "type": "text", "value": " " },
-      { "type": "blank", "key": "b2", "category": "verb", "answer": "vamos", "hint": "will / going to (ir)", "placeholder": "verb" },
-      { "type": "text", "value": " " },
-      { "type": "blank", "key": "b3", "category": "verb", "answer": "pintar", "hint": "to paint (inf.)", "placeholder": "verb" },
-      { "type": "text", "value": " a vedação neste fim de semana." }
+      {
+        "type": "blank",
+        "key": "b1",
+        "category": "pronoun",
+        "answer": "Nós",
+        "hint": "we",
+        "placeholder": "pronoun"
+      },
+      {
+        "type": "text",
+        "value": " "
+      },
+      {
+        "type": "blank",
+        "key": "b2",
+        "category": "verb",
+        "answer": "vamos",
+        "hint": "will / going to (ir)",
+        "placeholder": "verb"
+      },
+      {
+        "type": "text",
+        "value": " "
+      },
+      {
+        "type": "blank",
+        "key": "b3",
+        "category": "verb",
+        "answer": "pintar",
+        "hint": "to paint (inf.)",
+        "placeholder": "verb"
+      },
+      {
+        "type": "text",
+        "value": " a vedação neste fim de semana."
+      }
     ],
-    "fullPt": "Nós vamos pintar a vedação neste fim de semana."
+    "fullPt": "Nós vamos pintar a vedação neste fim de semana.",
+    "audioUrl": "/phrases/audio/ip4-5.mp3"
   },
   {
     "id": "ip4-6",
@@ -85,16 +263,57 @@
     "hintLabel": "Focus",
     "hintText": "near future & possessive",
     "segments": [
-      { "type": "blank", "key": "b1", "category": "pronoun", "answer": "Ela", "hint": "she", "placeholder": "pronoun" },
-      { "type": "text", "value": " " },
-      { "type": "blank", "key": "b2", "category": "verb", "answer": "vai", "hint": "is going to (ir)", "placeholder": "verb" },
-      { "type": "text", "value": " " },
-      { "type": "blank", "key": "b3", "category": "verb", "answer": "ligar", "hint": "to call (inf.)", "placeholder": "verb" },
-      { "type": "text", "value": " à amiga " },
-      { "type": "blank", "key": "b4", "category": "pronoun", "answer": "dela", "hint": "her / of her", "placeholder": "pronoun" },
-      { "type": "text", "value": " hoje à noite." }
+      {
+        "type": "blank",
+        "key": "b1",
+        "category": "pronoun",
+        "answer": "Ela",
+        "hint": "she",
+        "placeholder": "pronoun"
+      },
+      {
+        "type": "text",
+        "value": " "
+      },
+      {
+        "type": "blank",
+        "key": "b2",
+        "category": "verb",
+        "answer": "vai",
+        "hint": "is going to (ir)",
+        "placeholder": "verb"
+      },
+      {
+        "type": "text",
+        "value": " "
+      },
+      {
+        "type": "blank",
+        "key": "b3",
+        "category": "verb",
+        "answer": "ligar",
+        "hint": "to call (inf.)",
+        "placeholder": "verb"
+      },
+      {
+        "type": "text",
+        "value": " à amiga "
+      },
+      {
+        "type": "blank",
+        "key": "b4",
+        "category": "pronoun",
+        "answer": "dela",
+        "hint": "her / of her",
+        "placeholder": "pronoun"
+      },
+      {
+        "type": "text",
+        "value": " hoje à noite."
+      }
     ],
-    "fullPt": "Ela vai ligar à amiga dela hoje à noite."
+    "fullPt": "Ela vai ligar à amiga dela hoje à noite.",
+    "audioUrl": "/phrases/audio/ip4-6.mp3"
   },
   {
     "id": "ip4-7",
@@ -102,14 +321,45 @@
     "hintLabel": "Focus",
     "hintText": "future question (tu)",
     "segments": [
-      { "type": "blank", "key": "b1", "category": "pronoun", "answer": "Tu", "hint": "you (informal)", "placeholder": "pronoun" },
-      { "type": "text", "value": " " },
-      { "type": "blank", "key": "b2", "category": "verb", "answer": "vais", "hint": "are going to (ir)", "placeholder": "verb" },
-      { "type": "text", "value": " " },
-      { "type": "blank", "key": "b3", "category": "verb", "answer": "limpar", "hint": "to clean (inf.)", "placeholder": "verb" },
-      { "type": "text", "value": " a garagem amanhã?" }
+      {
+        "type": "blank",
+        "key": "b1",
+        "category": "pronoun",
+        "answer": "Tu",
+        "hint": "you (informal)",
+        "placeholder": "pronoun"
+      },
+      {
+        "type": "text",
+        "value": " "
+      },
+      {
+        "type": "blank",
+        "key": "b2",
+        "category": "verb",
+        "answer": "vais",
+        "hint": "are going to (ir)",
+        "placeholder": "verb"
+      },
+      {
+        "type": "text",
+        "value": " "
+      },
+      {
+        "type": "blank",
+        "key": "b3",
+        "category": "verb",
+        "answer": "limpar",
+        "hint": "to clean (inf.)",
+        "placeholder": "verb"
+      },
+      {
+        "type": "text",
+        "value": " a garagem amanhã?"
+      }
     ],
-    "fullPt": "Tu vais limpar a garagem amanhã?"
+    "fullPt": "Tu vais limpar a garagem amanhã?",
+    "audioUrl": "/phrases/audio/ip4-7.mp3"
   },
   {
     "id": "ip4-8",
@@ -117,16 +367,57 @@
     "hintLabel": "Focus",
     "hintText": "future & possessive",
     "segments": [
-      { "type": "blank", "key": "b1", "category": "pronoun", "answer": "Ele", "hint": "he", "placeholder": "pronoun" },
-      { "type": "text", "value": " " },
-      { "type": "blank", "key": "b2", "category": "verb", "answer": "vai", "hint": "will / going to (ir)", "placeholder": "verb" },
-      { "type": "text", "value": " " },
-      { "type": "blank", "key": "b3", "category": "verb", "answer": "trazer", "hint": "to bring (inf.)", "placeholder": "verb" },
-      { "type": "text", "value": " as ferramentas " },
-      { "type": "blank", "key": "b4", "category": "pronoun", "answer": "dele", "hint": "his / of him", "placeholder": "pronoun" },
-      { "type": "text", "value": " na segunda-feira." }
+      {
+        "type": "blank",
+        "key": "b1",
+        "category": "pronoun",
+        "answer": "Ele",
+        "hint": "he",
+        "placeholder": "pronoun"
+      },
+      {
+        "type": "text",
+        "value": " "
+      },
+      {
+        "type": "blank",
+        "key": "b2",
+        "category": "verb",
+        "answer": "vai",
+        "hint": "will / going to (ir)",
+        "placeholder": "verb"
+      },
+      {
+        "type": "text",
+        "value": " "
+      },
+      {
+        "type": "blank",
+        "key": "b3",
+        "category": "verb",
+        "answer": "trazer",
+        "hint": "to bring (inf.)",
+        "placeholder": "verb"
+      },
+      {
+        "type": "text",
+        "value": " as ferramentas "
+      },
+      {
+        "type": "blank",
+        "key": "b4",
+        "category": "pronoun",
+        "answer": "dele",
+        "hint": "his / of him",
+        "placeholder": "pronoun"
+      },
+      {
+        "type": "text",
+        "value": " na segunda-feira."
+      }
     ],
-    "fullPt": "Ele vai trazer as ferramentas dele na segunda-feira."
+    "fullPt": "Ele vai trazer as ferramentas dele na segunda-feira.",
+    "audioUrl": "/phrases/audio/ip4-8.mp3"
   },
   {
     "id": "ip4-9",
@@ -134,14 +425,45 @@
     "hintLabel": "Focus",
     "hintText": "near future (ir + fazer)",
     "segments": [
-      { "type": "blank", "key": "b1", "category": "pronoun", "answer": "Nós", "hint": "we", "placeholder": "pronoun" },
-      { "type": "text", "value": " " },
-      { "type": "blank", "key": "b2", "category": "verb", "answer": "vamos", "hint": "are going to (ir)", "placeholder": "verb" },
-      { "type": "text", "value": " " },
-      { "type": "blank", "key": "b3", "category": "verb", "answer": "fazer", "hint": "to do / go (fazer)", "placeholder": "verb" },
-      { "type": "text", "value": " compras mais logo à noite." }
+      {
+        "type": "blank",
+        "key": "b1",
+        "category": "pronoun",
+        "answer": "Nós",
+        "hint": "we",
+        "placeholder": "pronoun"
+      },
+      {
+        "type": "text",
+        "value": " "
+      },
+      {
+        "type": "blank",
+        "key": "b2",
+        "category": "verb",
+        "answer": "vamos",
+        "hint": "are going to (ir)",
+        "placeholder": "verb"
+      },
+      {
+        "type": "text",
+        "value": " "
+      },
+      {
+        "type": "blank",
+        "key": "b3",
+        "category": "verb",
+        "answer": "fazer",
+        "hint": "to do / go (fazer)",
+        "placeholder": "verb"
+      },
+      {
+        "type": "text",
+        "value": " compras mais logo à noite."
+      }
     ],
-    "fullPt": "Nós vamos fazer compras mais logo à noite."
+    "fullPt": "Nós vamos fazer compras mais logo à noite.",
+    "audioUrl": "/phrases/audio/ip4-9.mp3"
   },
   {
     "id": "ip4-10",
@@ -149,16 +471,57 @@
     "hintLabel": "Focus",
     "hintText": "future advice (dever + infinitive)",
     "segments": [
-      { "type": "blank", "key": "b1", "category": "pronoun", "answer": "Tu", "hint": "you (informal)", "placeholder": "pronoun" },
-      { "type": "text", "value": " " },
-      { "type": "blank", "key": "b2", "category": "verb", "answer": "deves", "hint": "should (dever)", "placeholder": "verb" },
-      { "type": "text", "value": " " },
-      { "type": "blank", "key": "b3", "category": "verb", "answer": "verificar", "hint": "to check (inf.)", "placeholder": "verb" },
-      { "type": "text", "value": " " },
-      { "type": "blank", "key": "b4", "category": "pronoun", "answer": "essa", "hint": "that (fem.)", "placeholder": "pronoun" },
-      { "type": "text", "value": " porta antes do inverno." }
+      {
+        "type": "blank",
+        "key": "b1",
+        "category": "pronoun",
+        "answer": "Tu",
+        "hint": "you (informal)",
+        "placeholder": "pronoun"
+      },
+      {
+        "type": "text",
+        "value": " "
+      },
+      {
+        "type": "blank",
+        "key": "b2",
+        "category": "verb",
+        "answer": "deves",
+        "hint": "should (dever)",
+        "placeholder": "verb"
+      },
+      {
+        "type": "text",
+        "value": " "
+      },
+      {
+        "type": "blank",
+        "key": "b3",
+        "category": "verb",
+        "answer": "verificar",
+        "hint": "to check (inf.)",
+        "placeholder": "verb"
+      },
+      {
+        "type": "text",
+        "value": " "
+      },
+      {
+        "type": "blank",
+        "key": "b4",
+        "category": "pronoun",
+        "answer": "essa",
+        "hint": "that (fem.)",
+        "placeholder": "pronoun"
+      },
+      {
+        "type": "text",
+        "value": " porta antes do inverno."
+      }
     ],
-    "fullPt": "Tu deves verificar essa porta antes do inverno."
+    "fullPt": "Tu deves verificar essa porta antes do inverno.",
+    "audioUrl": "/phrases/audio/ip4-10.mp3"
   },
   {
     "id": "ip4-11",
@@ -166,16 +529,57 @@
     "hintLabel": "Focus",
     "hintText": "future & possessive",
     "segments": [
-      { "type": "blank", "key": "b1", "category": "pronoun", "answer": "Eles", "hint": "they (masc.)", "placeholder": "pronoun" },
-      { "type": "text", "value": " " },
-      { "type": "blank", "key": "b2", "category": "verb", "answer": "vão", "hint": "will / going to (ir)", "placeholder": "verb" },
-      { "type": "text", "value": " " },
-      { "type": "blank", "key": "b3", "category": "verb", "answer": "chegar", "hint": "to arrive (inf.)", "placeholder": "verb" },
-      { "type": "text", "value": " a " },
-      { "type": "blank", "key": "b4", "category": "pronoun", "answer": "nossa", "hint": "our (fem.)", "placeholder": "pronoun" },
-      { "type": "text", "value": " casa à tarde." }
+      {
+        "type": "blank",
+        "key": "b1",
+        "category": "pronoun",
+        "answer": "Eles",
+        "hint": "they (masc.)",
+        "placeholder": "pronoun"
+      },
+      {
+        "type": "text",
+        "value": " "
+      },
+      {
+        "type": "blank",
+        "key": "b2",
+        "category": "verb",
+        "answer": "vão",
+        "hint": "will / going to (ir)",
+        "placeholder": "verb"
+      },
+      {
+        "type": "text",
+        "value": " "
+      },
+      {
+        "type": "blank",
+        "key": "b3",
+        "category": "verb",
+        "answer": "chegar",
+        "hint": "to arrive (inf.)",
+        "placeholder": "verb"
+      },
+      {
+        "type": "text",
+        "value": " a "
+      },
+      {
+        "type": "blank",
+        "key": "b4",
+        "category": "pronoun",
+        "answer": "nossa",
+        "hint": "our (fem.)",
+        "placeholder": "pronoun"
+      },
+      {
+        "type": "text",
+        "value": " casa à tarde."
+      }
     ],
-    "fullPt": "Eles vão chegar a nossa casa à tarde."
+    "fullPt": "Eles vão chegar a nossa casa à tarde.",
+    "audioUrl": "/phrases/audio/ip4-11.mp3"
   },
   {
     "id": "ip4-12",
@@ -183,15 +587,56 @@
     "hintLabel": "Focus",
     "hintText": "future & demonstrative",
     "segments": [
-      { "type": "blank", "key": "b1", "category": "pronoun", "answer": "Eu", "hint": "I", "placeholder": "pronoun" },
-      { "type": "text", "value": " " },
-      { "type": "blank", "key": "b2", "category": "verb", "answer": "vou", "hint": "will / going to (ir)", "placeholder": "verb" },
-      { "type": "text", "value": " " },
-      { "type": "blank", "key": "b3", "category": "verb", "answer": "acabar", "hint": "to finish (inf.)", "placeholder": "verb" },
-      { "type": "text", "value": " de ler " },
-      { "type": "blank", "key": "b4", "category": "pronoun", "answer": "esse", "hint": "that (masc.)", "placeholder": "pronoun" },
-      { "type": "text", "value": " livro na próxima sexta-feira." }
+      {
+        "type": "blank",
+        "key": "b1",
+        "category": "pronoun",
+        "answer": "Eu",
+        "hint": "I",
+        "placeholder": "pronoun"
+      },
+      {
+        "type": "text",
+        "value": " "
+      },
+      {
+        "type": "blank",
+        "key": "b2",
+        "category": "verb",
+        "answer": "vou",
+        "hint": "will / going to (ir)",
+        "placeholder": "verb"
+      },
+      {
+        "type": "text",
+        "value": " "
+      },
+      {
+        "type": "blank",
+        "key": "b3",
+        "category": "verb",
+        "answer": "acabar",
+        "hint": "to finish (inf.)",
+        "placeholder": "verb"
+      },
+      {
+        "type": "text",
+        "value": " de ler "
+      },
+      {
+        "type": "blank",
+        "key": "b4",
+        "category": "pronoun",
+        "answer": "esse",
+        "hint": "that (masc.)",
+        "placeholder": "pronoun"
+      },
+      {
+        "type": "text",
+        "value": " livro na próxima sexta-feira."
+      }
     ],
-    "fullPt": "Eu vou acabar de ler esse livro na próxima sexta-feira."
+    "fullPt": "Eu vou acabar de ler esse livro na próxima sexta-feira.",
+    "audioUrl": "/phrases/audio/ip4-12.mp3"
   }
 ]

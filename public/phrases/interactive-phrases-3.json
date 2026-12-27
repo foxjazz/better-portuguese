@@ -5,11 +5,24 @@
     "hintLabel": "Focus",
     "hintText": "quantity (fem. sing.)",
     "segments": [
-      { "type": "text", "value": "Eu preciso de " },
-      { "type": "blank", "key": "b1", "answer": "muita", "hint": "a lot of (fem.)", "placeholder": "word" },
-      { "type": "text", "value": " tinta." }
+      {
+        "type": "text",
+        "value": "Eu preciso de "
+      },
+      {
+        "type": "blank",
+        "key": "b1",
+        "answer": "muita",
+        "hint": "a lot of (fem.)",
+        "placeholder": "word"
+      },
+      {
+        "type": "text",
+        "value": " tinta."
+      }
     ],
-    "fullPt": "Eu preciso de muita tinta."
+    "fullPt": "Eu preciso de muita tinta.",
+    "audioUrl": "/phrases/audio/ip3-1.mp3"
   },
   {
     "id": "ip3-2",
@@ -17,12 +30,31 @@
     "hintLabel": "Focus",
     "hintText": "question & quantity",
     "segments": [
-      { "type": "blank", "key": "b1", "answer": "Quanto", "hint": "how much", "placeholder": "word" },
-      { "type": "text", "value": " custa isso, é " },
-      { "type": "blank", "key": "b2", "answer": "muito", "hint": "a lot", "placeholder": "word" },
-      { "type": "text", "value": "?" }
+      {
+        "type": "blank",
+        "key": "b1",
+        "answer": "Quanto",
+        "hint": "how much",
+        "placeholder": "word"
+      },
+      {
+        "type": "text",
+        "value": " custa isso, é "
+      },
+      {
+        "type": "blank",
+        "key": "b2",
+        "answer": "muito",
+        "hint": "a lot",
+        "placeholder": "word"
+      },
+      {
+        "type": "text",
+        "value": "?"
+      }
     ],
-    "fullPt": "Quanto custa isso, é muito?"
+    "fullPt": "Quanto custa isso, é muito?",
+    "audioUrl": "/phrases/audio/ip3-2.mp3"
   },
   {
     "id": "ip3-3",
@@ -30,15 +62,46 @@
     "hintLabel": "Focus",
     "hintText": "height & comparison",
     "segments": [
-      { "type": "text", "value": "Quão " },
-      { "type": "blank", "key": "b1", "answer": "alto", "hint": "tall (masc.)", "placeholder": "adj" },
-      { "type": "text", "value": " pode ele ser? Ele é " },
-      { "type": "blank", "key": "b2", "answer": "muito", "hint": "much", "placeholder": "word" },
-      { "type": "text", "value": " " },
-      { "type": "blank", "key": "b3", "answer": "mais", "hint": "more (-er)", "placeholder": "word" },
-      { "type": "text", "value": " alto do que eu." }
+      {
+        "type": "text",
+        "value": "Quão "
+      },
+      {
+        "type": "blank",
+        "key": "b1",
+        "answer": "alto",
+        "hint": "tall (masc.)",
+        "placeholder": "adj"
+      },
+      {
+        "type": "text",
+        "value": " pode ele ser? Ele é "
+      },
+      {
+        "type": "blank",
+        "key": "b2",
+        "answer": "muito",
+        "hint": "much",
+        "placeholder": "word"
+      },
+      {
+        "type": "text",
+        "value": " "
+      },
+      {
+        "type": "blank",
+        "key": "b3",
+        "answer": "mais",
+        "hint": "more (-er)",
+        "placeholder": "word"
+      },
+      {
+        "type": "text",
+        "value": " alto do que eu."
+      }
     ],
-    "fullPt": "Quão alto pode ele ser? Ele é muito mais alto do que eu."
+    "fullPt": "Quão alto pode ele ser? Ele é muito mais alto do que eu.",
+    "audioUrl": "/phrases/audio/ip3-3.mp3"
   },
   {
     "id": "ip3-4",
@@ -46,13 +109,35 @@
     "hintLabel": "Focus",
     "hintText": "intensifier & adjective (fem.)",
     "segments": [
-      { "type": "text", "value": "Essa é uma viagem " },
-      { "type": "blank", "key": "b1", "answer": "muito", "hint": "very", "placeholder": "word" },
-      { "type": "text", "value": " " },
-      { "type": "blank", "key": "b2", "answer": "curta", "hint": "short (fem.)", "placeholder": "adj" },
-      { "type": "text", "value": "." }
+      {
+        "type": "text",
+        "value": "Essa é uma viagem "
+      },
+      {
+        "type": "blank",
+        "key": "b1",
+        "answer": "muito",
+        "hint": "very",
+        "placeholder": "word"
+      },
+      {
+        "type": "text",
+        "value": " "
+      },
+      {
+        "type": "blank",
+        "key": "b2",
+        "answer": "curta",
+        "hint": "short (fem.)",
+        "placeholder": "adj"
+      },
+      {
+        "type": "text",
+        "value": "."
+      }
     ],
-    "fullPt": "Essa é uma viagem muito curta."
+    "fullPt": "Essa é uma viagem muito curta.",
+    "audioUrl": "/phrases/audio/ip3-4.mp3"
   },
   {
     "id": "ip3-5",
@@ -60,13 +145,35 @@
     "hintLabel": "Focus",
     "hintText": "distance & comparison",
     "segments": [
-      { "type": "text", "value": "É um caminho " },
-      { "type": "blank", "key": "b1", "answer": "longo", "hint": "long (masc.)", "placeholder": "adj" },
-      { "type": "text", "value": " até à loja, mas fica " },
-      { "type": "blank", "key": "b2", "answer": "mais", "hint": "more / closer", "placeholder": "word" },
-      { "type": "text", "value": " perto do que pensas." }
+      {
+        "type": "text",
+        "value": "É um caminho "
+      },
+      {
+        "type": "blank",
+        "key": "b1",
+        "answer": "longo",
+        "hint": "long (masc.)",
+        "placeholder": "adj"
+      },
+      {
+        "type": "text",
+        "value": " até à loja, mas fica "
+      },
+      {
+        "type": "blank",
+        "key": "b2",
+        "answer": "mais",
+        "hint": "more / closer",
+        "placeholder": "word"
+      },
+      {
+        "type": "text",
+        "value": " perto do que pensas."
+      }
     ],
-    "fullPt": "É um caminho longo até à loja, mas fica mais perto do que pensas."
+    "fullPt": "É um caminho longo até à loja, mas fica mais perto do que pensas.",
+    "audioUrl": "/phrases/audio/ip3-5.mp3"
   },
   {
     "id": "ip3-6",
@@ -74,13 +181,35 @@
     "hintLabel": "Focus",
     "hintText": "adjective & comparison",
     "segments": [
-      { "type": "text", "value": "A caminhada é " },
-      { "type": "blank", "key": "b1", "answer": "curta", "hint": "short (fem.)", "placeholder": "adj" },
-      { "type": "text", "value": ", por isso temos " },
-      { "type": "blank", "key": "b2", "answer": "mais", "hint": "more", "placeholder": "word" },
-      { "type": "text", "value": " tempo." }
+      {
+        "type": "text",
+        "value": "A caminhada é "
+      },
+      {
+        "type": "blank",
+        "key": "b1",
+        "answer": "curta",
+        "hint": "short (fem.)",
+        "placeholder": "adj"
+      },
+      {
+        "type": "text",
+        "value": ", por isso temos "
+      },
+      {
+        "type": "blank",
+        "key": "b2",
+        "answer": "mais",
+        "hint": "more",
+        "placeholder": "word"
+      },
+      {
+        "type": "text",
+        "value": " tempo."
+      }
     ],
-    "fullPt": "A caminhada é curta, por isso temos mais tempo."
+    "fullPt": "A caminhada é curta, por isso temos mais tempo.",
+    "audioUrl": "/phrases/audio/ip3-6.mp3"
   },
   {
     "id": "ip3-7",
@@ -88,13 +217,35 @@
     "hintLabel": "Focus",
     "hintText": "direction & comparison",
     "segments": [
-      { "type": "text", "value": "É " },
-      { "type": "blank", "key": "b1", "answer": "mesmo", "hint": "right / really", "placeholder": "word" },
-      { "type": "text", "value": " ao virar da esquina, só um pouco " },
-      { "type": "blank", "key": "b2", "answer": "mais", "hint": "more / further", "placeholder": "word" },
-      { "type": "text", "value": " à frente." }
+      {
+        "type": "text",
+        "value": "É "
+      },
+      {
+        "type": "blank",
+        "key": "b1",
+        "answer": "mesmo",
+        "hint": "right / really",
+        "placeholder": "word"
+      },
+      {
+        "type": "text",
+        "value": " ao virar da esquina, só um pouco "
+      },
+      {
+        "type": "blank",
+        "key": "b2",
+        "answer": "mais",
+        "hint": "more / further",
+        "placeholder": "word"
+      },
+      {
+        "type": "text",
+        "value": " à frente."
+      }
     ],
-    "fullPt": "É mesmo ao virar da esquina, só um pouco mais à frente."
+    "fullPt": "É mesmo ao virar da esquina, só um pouco mais à frente.",
+    "audioUrl": "/phrases/audio/ip3-7.mp3"
   },
   {
     "id": "ip3-8",
@@ -102,15 +253,46 @@
     "hintLabel": "Focus",
     "hintText": "directions & adjective",
     "segments": [
-      { "type": "text", "value": "Lá em " },
-      { "type": "blank", "key": "b1", "answer": "cima", "hint": "up", "placeholder": "word" },
-      { "type": "text", "value": " na estrada, à " },
-      { "type": "blank", "key": "b2", "answer": "esquerda", "hint": "left", "placeholder": "word" },
-      { "type": "text", "value": ", ao lado da casa " },
-      { "type": "blank", "key": "b3", "answer": "grande", "hint": "big", "placeholder": "adj" },
-      { "type": "text", "value": "." }
+      {
+        "type": "text",
+        "value": "Lá em "
+      },
+      {
+        "type": "blank",
+        "key": "b1",
+        "answer": "cima",
+        "hint": "up",
+        "placeholder": "word"
+      },
+      {
+        "type": "text",
+        "value": " na estrada, à "
+      },
+      {
+        "type": "blank",
+        "key": "b2",
+        "answer": "esquerda",
+        "hint": "left",
+        "placeholder": "word"
+      },
+      {
+        "type": "text",
+        "value": ", ao lado da casa "
+      },
+      {
+        "type": "blank",
+        "key": "b3",
+        "answer": "grande",
+        "hint": "big",
+        "placeholder": "adj"
+      },
+      {
+        "type": "text",
+        "value": "."
+      }
     ],
-    "fullPt": "Lá em cima na estrada, à esquerda, ao lado da casa grande."
+    "fullPt": "Lá em cima na estrada, à esquerda, ao lado da casa grande.",
+    "audioUrl": "/phrases/audio/ip3-8.mp3"
   },
   {
     "id": "ip3-9",
@@ -118,15 +300,46 @@
     "hintLabel": "Focus",
     "hintText": "muitas, mais & comparative",
     "segments": [
-      { "type": "text", "value": "Temos " },
-      { "type": "blank", "key": "b1", "answer": "muitas", "hint": "a lot of (fem. pl.)", "placeholder": "word" },
-      { "type": "text", "value": " caixas, mas ainda precisamos de " },
-      { "type": "blank", "key": "b2", "answer": "mais", "hint": "more", "placeholder": "word" },
-      { "type": "text", "value": " tinta e de um pincel " },
-      { "type": "blank", "key": "b3", "answer": "maior", "hint": "bigger", "placeholder": "adj" },
-      { "type": "text", "value": "." }
+      {
+        "type": "text",
+        "value": "Temos "
+      },
+      {
+        "type": "blank",
+        "key": "b1",
+        "answer": "muitas",
+        "hint": "a lot of (fem. pl.)",
+        "placeholder": "word"
+      },
+      {
+        "type": "text",
+        "value": " caixas, mas ainda precisamos de "
+      },
+      {
+        "type": "blank",
+        "key": "b2",
+        "answer": "mais",
+        "hint": "more",
+        "placeholder": "word"
+      },
+      {
+        "type": "text",
+        "value": " tinta e de um pincel "
+      },
+      {
+        "type": "blank",
+        "key": "b3",
+        "answer": "maior",
+        "hint": "bigger",
+        "placeholder": "adj"
+      },
+      {
+        "type": "text",
+        "value": "."
+      }
     ],
-    "fullPt": "Temos muitas caixas, mas ainda precisamos de mais tinta e de um pincel maior."
+    "fullPt": "Temos muitas caixas, mas ainda precisamos de mais tinta e de um pincel maior.",
+    "audioUrl": "/phrases/audio/ip3-9.mp3"
   },
   {
     "id": "ip3-10",
@@ -134,15 +347,46 @@
     "hintLabel": "Focus",
     "hintText": "intensifier, adjective & mais",
     "segments": [
-      { "type": "text", "value": "A rua é " },
-      { "type": "blank", "key": "b1", "answer": "muito", "hint": "very", "placeholder": "word" },
-      { "type": "text", "value": " " },
-      { "type": "blank", "key": "b2", "answer": "estreita", "hint": "narrow (fem.)", "placeholder": "adj" },
-      { "type": "text", "value": " e os carros vão " },
-      { "type": "blank", "key": "b3", "answer": "mais", "hint": "more (slower)", "placeholder": "word" },
-      { "type": "text", "value": " devagar." }
+      {
+        "type": "text",
+        "value": "A rua é "
+      },
+      {
+        "type": "blank",
+        "key": "b1",
+        "answer": "muito",
+        "hint": "very",
+        "placeholder": "word"
+      },
+      {
+        "type": "text",
+        "value": " "
+      },
+      {
+        "type": "blank",
+        "key": "b2",
+        "answer": "estreita",
+        "hint": "narrow (fem.)",
+        "placeholder": "adj"
+      },
+      {
+        "type": "text",
+        "value": " e os carros vão "
+      },
+      {
+        "type": "blank",
+        "key": "b3",
+        "answer": "mais",
+        "hint": "more (slower)",
+        "placeholder": "word"
+      },
+      {
+        "type": "text",
+        "value": " devagar."
+      }
     ],
-    "fullPt": "A rua é muito estreita e os carros vão mais devagar."
+    "fullPt": "A rua é muito estreita e os carros vão mais devagar.",
+    "audioUrl": "/phrases/audio/ip3-10.mp3"
   },
   {
     "id": "ip3-11",
@@ -150,15 +394,46 @@
     "hintLabel": "Focus",
     "hintText": "muito mais & adjective",
     "segments": [
-      { "type": "text", "value": "Este café está " },
-      { "type": "blank", "key": "b1", "answer": "muito", "hint": "much", "placeholder": "word" },
-      { "type": "text", "value": " " },
-      { "type": "blank", "key": "b2", "answer": "mais", "hint": "more (-er)", "placeholder": "word" },
-      { "type": "text", "value": " quente, e a chávena é " },
-      { "type": "blank", "key": "b3", "answer": "pequena", "hint": "small (fem.)", "placeholder": "adj" },
-      { "type": "text", "value": "." }
+      {
+        "type": "text",
+        "value": "Este café está "
+      },
+      {
+        "type": "blank",
+        "key": "b1",
+        "answer": "muito",
+        "hint": "much",
+        "placeholder": "word"
+      },
+      {
+        "type": "text",
+        "value": " "
+      },
+      {
+        "type": "blank",
+        "key": "b2",
+        "answer": "mais",
+        "hint": "more (-er)",
+        "placeholder": "word"
+      },
+      {
+        "type": "text",
+        "value": " quente, e a chávena é "
+      },
+      {
+        "type": "blank",
+        "key": "b3",
+        "answer": "pequena",
+        "hint": "small (fem.)",
+        "placeholder": "adj"
+      },
+      {
+        "type": "text",
+        "value": "."
+      }
     ],
-    "fullPt": "Este café está muito mais quente, e a chávena é pequena."
+    "fullPt": "Este café está muito mais quente, e a chávena é pequena.",
+    "audioUrl": "/phrases/audio/ip3-11.mp3"
   },
   {
     "id": "ip3-12",
@@ -166,12 +441,34 @@
     "hintLabel": "Focus",
     "hintText": "quantity & adjective (fem.)",
     "segments": [
-      { "type": "text", "value": "Tens " },
-      { "type": "blank", "key": "b1", "answer": "muita", "hint": "a lot of (fem.)", "placeholder": "word" },
-      { "type": "text", "value": " bagagem ou é só uma mala " },
-      { "type": "blank", "key": "b2", "answer": "pequena", "hint": "small (fem.)", "placeholder": "adj" },
-      { "type": "text", "value": "?" }
+      {
+        "type": "text",
+        "value": "Tens "
+      },
+      {
+        "type": "blank",
+        "key": "b1",
+        "answer": "muita",
+        "hint": "a lot of (fem.)",
+        "placeholder": "word"
+      },
+      {
+        "type": "text",
+        "value": " bagagem ou é só uma mala "
+      },
+      {
+        "type": "blank",
+        "key": "b2",
+        "answer": "pequena",
+        "hint": "small (fem.)",
+        "placeholder": "adj"
+      },
+      {
+        "type": "text",
+        "value": "?"
+      }
     ],
-    "fullPt": "Tens muita bagagem ou é só uma mala pequena?"
+    "fullPt": "Tens muita bagagem ou é só uma mala pequena?",
+    "audioUrl": "/phrases/audio/ip3-12.mp3"
   }
 ]

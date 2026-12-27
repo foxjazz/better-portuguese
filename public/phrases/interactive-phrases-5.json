@@ -5,14 +5,45 @@
     "hintLabel": "Topic / Tense",
     "hintText": "planting veggies · past",
     "segments": [
-      { "type": "blank", "key": "b1", "category": "pronoun", "answer": "Eu", "hint": "I", "placeholder": "pronoun" },
-      { "type": "text", "value": " " },
-      { "type": "blank", "key": "b2", "category": "verb", "answer": "plantei", "hint": "planted (plantar)", "placeholder": "verb" },
-      { "type": "text", "value": " tomates na " },
-      { "type": "blank", "key": "b3", "category": "pronoun", "answer": "nossa", "hint": "our (fem.)", "placeholder": "pronoun" },
-      { "type": "text", "value": " horta ontem." }
+      {
+        "type": "blank",
+        "key": "b1",
+        "category": "pronoun",
+        "answer": "Eu",
+        "hint": "I",
+        "placeholder": "pronoun"
+      },
+      {
+        "type": "text",
+        "value": " "
+      },
+      {
+        "type": "blank",
+        "key": "b2",
+        "category": "verb",
+        "answer": "plantei",
+        "hint": "planted (plantar)",
+        "placeholder": "verb"
+      },
+      {
+        "type": "text",
+        "value": " tomates na "
+      },
+      {
+        "type": "blank",
+        "key": "b3",
+        "category": "pronoun",
+        "answer": "nossa",
+        "hint": "our (fem.)",
+        "placeholder": "pronoun"
+      },
+      {
+        "type": "text",
+        "value": " horta ontem."
+      }
     ],
-    "fullPt": "Eu plantei tomates na nossa horta ontem."
+    "fullPt": "Eu plantei tomates na nossa horta ontem.",
+    "audioUrl": "/phrases/audio/ip5-1.mp3"
   },
   {
     "id": "ip5-2",
@@ -20,14 +51,45 @@
     "hintLabel": "Topic / Tense",
     "hintText": "planting veggies · future",
     "segments": [
-      { "type": "blank", "key": "b1", "category": "pronoun", "answer": "Nós", "hint": "we", "placeholder": "pronoun" },
-      { "type": "text", "value": " " },
-      { "type": "blank", "key": "b2", "category": "verb", "answer": "vamos", "hint": "are going to (ir)", "placeholder": "verb" },
-      { "type": "text", "value": " " },
-      { "type": "blank", "key": "b3", "category": "verb", "answer": "regar", "hint": "to water (inf.)", "placeholder": "verb" },
-      { "type": "text", "value": " os legumes ao fim da tarde." }
+      {
+        "type": "blank",
+        "key": "b1",
+        "category": "pronoun",
+        "answer": "Nós",
+        "hint": "we",
+        "placeholder": "pronoun"
+      },
+      {
+        "type": "text",
+        "value": " "
+      },
+      {
+        "type": "blank",
+        "key": "b2",
+        "category": "verb",
+        "answer": "vamos",
+        "hint": "are going to (ir)",
+        "placeholder": "verb"
+      },
+      {
+        "type": "text",
+        "value": " "
+      },
+      {
+        "type": "blank",
+        "key": "b3",
+        "category": "verb",
+        "answer": "regar",
+        "hint": "to water (inf.)",
+        "placeholder": "verb"
+      },
+      {
+        "type": "text",
+        "value": " os legumes ao fim da tarde."
+      }
     ],
-    "fullPt": "Nós vamos regar os legumes ao fim da tarde."
+    "fullPt": "Nós vamos regar os legumes ao fim da tarde.",
+    "audioUrl": "/phrases/audio/ip5-2.mp3"
   },
   {
     "id": "ip5-3",
@@ -35,16 +97,57 @@
     "hintLabel": "Topic / Tense",
     "hintText": "planting veggies · present",
     "segments": [
-      { "type": "blank", "key": "b1", "category": "pronoun", "answer": "Ela", "hint": "she", "placeholder": "pronoun" },
-      { "type": "text", "value": " " },
-      { "type": "blank", "key": "b2", "category": "verb", "answer": "corta", "hint": "cuts (cortar)", "placeholder": "verb" },
-      { "type": "text", "value": " " },
-      { "type": "blank", "key": "b3", "category": "pronoun", "answer": "essas", "hint": "those (fem. pl.)", "placeholder": "pronoun" },
-      { "type": "text", "value": " ervas secas e " },
-      { "type": "blank", "key": "b4", "category": "verb", "answer": "põe", "hint": "puts (pôr)", "placeholder": "verb" },
-      { "type": "text", "value": " tudo num vaso." }
+      {
+        "type": "blank",
+        "key": "b1",
+        "category": "pronoun",
+        "answer": "Ela",
+        "hint": "she",
+        "placeholder": "pronoun"
+      },
+      {
+        "type": "text",
+        "value": " "
+      },
+      {
+        "type": "blank",
+        "key": "b2",
+        "category": "verb",
+        "answer": "corta",
+        "hint": "cuts (cortar)",
+        "placeholder": "verb"
+      },
+      {
+        "type": "text",
+        "value": " "
+      },
+      {
+        "type": "blank",
+        "key": "b3",
+        "category": "pronoun",
+        "answer": "essas",
+        "hint": "those (fem. pl.)",
+        "placeholder": "pronoun"
+      },
+      {
+        "type": "text",
+        "value": " ervas secas e "
+      },
+      {
+        "type": "blank",
+        "key": "b4",
+        "category": "verb",
+        "answer": "põe",
+        "hint": "puts (pôr)",
+        "placeholder": "verb"
+      },
+      {
+        "type": "text",
+        "value": " tudo num vaso."
+      }
     ],
-    "fullPt": "Ela corta essas ervas secas e põe tudo num vaso."
+    "fullPt": "Ela corta essas ervas secas e põe tudo num vaso.",
+    "audioUrl": "/phrases/audio/ip5-3.mp3"
   },
   {
     "id": "ip5-4",
@@ -52,16 +155,57 @@
     "hintLabel": "Topic / Tense",
     "hintText": "making lunch · past",
     "segments": [
-      { "type": "blank", "key": "b1", "category": "pronoun", "answer": "Eu", "hint": "I", "placeholder": "pronoun" },
-      { "type": "text", "value": " " },
-      { "type": "blank", "key": "b2", "category": "verb", "answer": "fiz", "hint": "made (fazer)", "placeholder": "verb" },
-      { "type": "text", "value": " o almoço " },
-      { "type": "blank", "key": "b3", "category": "pronoun", "answer": "dele", "hint": "his / of him", "placeholder": "pronoun" },
-      { "type": "text", "value": " e " },
-      { "type": "blank", "key": "b4", "category": "verb", "answer": "lavei", "hint": "washed (lavar)", "placeholder": "verb" },
-      { "type": "text", "value": " a frigideira." }
+      {
+        "type": "blank",
+        "key": "b1",
+        "category": "pronoun",
+        "answer": "Eu",
+        "hint": "I",
+        "placeholder": "pronoun"
+      },
+      {
+        "type": "text",
+        "value": " "
+      },
+      {
+        "type": "blank",
+        "key": "b2",
+        "category": "verb",
+        "answer": "fiz",
+        "hint": "made (fazer)",
+        "placeholder": "verb"
+      },
+      {
+        "type": "text",
+        "value": " o almoço "
+      },
+      {
+        "type": "blank",
+        "key": "b3",
+        "category": "pronoun",
+        "answer": "dele",
+        "hint": "his / of him",
+        "placeholder": "pronoun"
+      },
+      {
+        "type": "text",
+        "value": " e "
+      },
+      {
+        "type": "blank",
+        "key": "b4",
+        "category": "verb",
+        "answer": "lavei",
+        "hint": "washed (lavar)",
+        "placeholder": "verb"
+      },
+      {
+        "type": "text",
+        "value": " a frigideira."
+      }
     ],
-    "fullPt": "Eu fiz o almoço dele e lavei a frigideira."
+    "fullPt": "Eu fiz o almoço dele e lavei a frigideira.",
+    "audioUrl": "/phrases/audio/ip5-4.mp3"
   },
   {
     "id": "ip5-5",
@@ -69,14 +213,45 @@
     "hintLabel": "Topic / Tense",
     "hintText": "making lunch · present",
     "segments": [
-      { "type": "blank", "key": "b1", "category": "pronoun", "answer": "Tu", "hint": "you (informal)", "placeholder": "pronoun" },
-      { "type": "text", "value": " " },
-      { "type": "blank", "key": "b2", "category": "verb", "answer": "cozinhas", "hint": "cook (cozinhar)", "placeholder": "verb" },
-      { "type": "text", "value": " o arroz com " },
-      { "type": "blank", "key": "b3", "category": "pronoun", "answer": "esse", "hint": "that (masc.)", "placeholder": "pronoun" },
-      { "type": "text", "value": " alho?" }
+      {
+        "type": "blank",
+        "key": "b1",
+        "category": "pronoun",
+        "answer": "Tu",
+        "hint": "you (informal)",
+        "placeholder": "pronoun"
+      },
+      {
+        "type": "text",
+        "value": " "
+      },
+      {
+        "type": "blank",
+        "key": "b2",
+        "category": "verb",
+        "answer": "cozinhas",
+        "hint": "cook (cozinhar)",
+        "placeholder": "verb"
+      },
+      {
+        "type": "text",
+        "value": " o arroz com "
+      },
+      {
+        "type": "blank",
+        "key": "b3",
+        "category": "pronoun",
+        "answer": "esse",
+        "hint": "that (masc.)",
+        "placeholder": "pronoun"
+      },
+      {
+        "type": "text",
+        "value": " alho?"
+      }
     ],
-    "fullPt": "Tu cozinhas o arroz com esse alho?"
+    "fullPt": "Tu cozinhas o arroz com esse alho?",
+    "audioUrl": "/phrases/audio/ip5-5.mp3"
   },
   {
     "id": "ip5-6",
@@ -84,16 +259,57 @@
     "hintLabel": "Topic / Tense",
     "hintText": "making lunch · future",
     "segments": [
-      { "type": "blank", "key": "b1", "category": "pronoun", "answer": "Eles", "hint": "they (masc.)", "placeholder": "pronoun" },
-      { "type": "text", "value": " " },
-      { "type": "blank", "key": "b2", "category": "verb", "answer": "vão", "hint": "are going to (ir)", "placeholder": "verb" },
-      { "type": "text", "value": " " },
-      { "type": "blank", "key": "b3", "category": "verb", "answer": "levar", "hint": "to take/bring (inf.)", "placeholder": "verb" },
-      { "type": "text", "value": " a salada " },
-      { "type": "blank", "key": "b4", "category": "pronoun", "answer": "dela", "hint": "her / of her", "placeholder": "pronoun" },
-      { "type": "text", "value": " para a mesa." }
+      {
+        "type": "blank",
+        "key": "b1",
+        "category": "pronoun",
+        "answer": "Eles",
+        "hint": "they (masc.)",
+        "placeholder": "pronoun"
+      },
+      {
+        "type": "text",
+        "value": " "
+      },
+      {
+        "type": "blank",
+        "key": "b2",
+        "category": "verb",
+        "answer": "vão",
+        "hint": "are going to (ir)",
+        "placeholder": "verb"
+      },
+      {
+        "type": "text",
+        "value": " "
+      },
+      {
+        "type": "blank",
+        "key": "b3",
+        "category": "verb",
+        "answer": "levar",
+        "hint": "to take/bring (inf.)",
+        "placeholder": "verb"
+      },
+      {
+        "type": "text",
+        "value": " a salada "
+      },
+      {
+        "type": "blank",
+        "key": "b4",
+        "category": "pronoun",
+        "answer": "dela",
+        "hint": "her / of her",
+        "placeholder": "pronoun"
+      },
+      {
+        "type": "text",
+        "value": " para a mesa."
+      }
     ],
-    "fullPt": "Eles vão levar a salada dela para a mesa."
+    "fullPt": "Eles vão levar a salada dela para a mesa.",
+    "audioUrl": "/phrases/audio/ip5-6.mp3"
   },
   {
     "id": "ip5-7",
@@ -101,14 +317,45 @@
     "hintLabel": "Topic / Tense",
     "hintText": "shopping · past (pt-PT)",
     "segments": [
-      { "type": "blank", "key": "b1", "category": "pronoun", "answer": "Nós", "hint": "we", "placeholder": "pronoun" },
-      { "type": "text", "value": " " },
-      { "type": "blank", "key": "b2", "category": "verb", "answer": "comprámos", "hint": "bought (comprar, pt-PT)", "placeholder": "verb" },
-      { "type": "text", "value": " " },
-      { "type": "blank", "key": "b3", "category": "pronoun", "answer": "esse", "hint": "that (masc.)", "placeholder": "pronoun" },
-      { "type": "text", "value": " pão na padaria ontem." }
+      {
+        "type": "blank",
+        "key": "b1",
+        "category": "pronoun",
+        "answer": "Nós",
+        "hint": "we",
+        "placeholder": "pronoun"
+      },
+      {
+        "type": "text",
+        "value": " "
+      },
+      {
+        "type": "blank",
+        "key": "b2",
+        "category": "verb",
+        "answer": "comprámos",
+        "hint": "bought (comprar, pt-PT)",
+        "placeholder": "verb"
+      },
+      {
+        "type": "text",
+        "value": " "
+      },
+      {
+        "type": "blank",
+        "key": "b3",
+        "category": "pronoun",
+        "answer": "esse",
+        "hint": "that (masc.)",
+        "placeholder": "pronoun"
+      },
+      {
+        "type": "text",
+        "value": " pão na padaria ontem."
+      }
     ],
-    "fullPt": "Nós comprámos esse pão na padaria ontem."
+    "fullPt": "Nós comprámos esse pão na padaria ontem.",
+    "audioUrl": "/phrases/audio/ip5-7.mp3"
   },
   {
     "id": "ip5-8",
@@ -116,16 +363,57 @@
     "hintLabel": "Topic / Tense",
     "hintText": "shopping · present",
     "segments": [
-      { "type": "blank", "key": "b1", "category": "pronoun", "answer": "Eu", "hint": "I", "placeholder": "pronoun" },
-      { "type": "text", "value": " " },
-      { "type": "blank", "key": "b2", "category": "verb", "answer": "preciso", "hint": "need (precisar)", "placeholder": "verb" },
-      { "type": "text", "value": " de " },
-      { "type": "blank", "key": "b3", "category": "verb", "answer": "pagar", "hint": "to pay (inf.)", "placeholder": "verb" },
-      { "type": "text", "value": " " },
-      { "type": "blank", "key": "b4", "category": "pronoun", "answer": "estas", "hint": "these (fem. pl.)", "placeholder": "pronoun" },
-      { "type": "text", "value": " maçãs na caixa." }
+      {
+        "type": "blank",
+        "key": "b1",
+        "category": "pronoun",
+        "answer": "Eu",
+        "hint": "I",
+        "placeholder": "pronoun"
+      },
+      {
+        "type": "text",
+        "value": " "
+      },
+      {
+        "type": "blank",
+        "key": "b2",
+        "category": "verb",
+        "answer": "preciso",
+        "hint": "need (precisar)",
+        "placeholder": "verb"
+      },
+      {
+        "type": "text",
+        "value": " de "
+      },
+      {
+        "type": "blank",
+        "key": "b3",
+        "category": "verb",
+        "answer": "pagar",
+        "hint": "to pay (inf.)",
+        "placeholder": "verb"
+      },
+      {
+        "type": "text",
+        "value": " "
+      },
+      {
+        "type": "blank",
+        "key": "b4",
+        "category": "pronoun",
+        "answer": "estas",
+        "hint": "these (fem. pl.)",
+        "placeholder": "pronoun"
+      },
+      {
+        "type": "text",
+        "value": " maçãs na caixa."
+      }
     ],
-    "fullPt": "Eu preciso de pagar estas maçãs na caixa."
+    "fullPt": "Eu preciso de pagar estas maçãs na caixa.",
+    "audioUrl": "/phrases/audio/ip5-8.mp3"
   },
   {
     "id": "ip5-9",
@@ -133,16 +421,57 @@
     "hintLabel": "Topic / Tense",
     "hintText": "shopping / errands · future",
     "segments": [
-      { "type": "blank", "key": "b1", "category": "pronoun", "answer": "Ele", "hint": "he", "placeholder": "pronoun" },
-      { "type": "text", "value": " " },
-      { "type": "blank", "key": "b2", "category": "verb", "answer": "vai", "hint": "will / going to (ir)", "placeholder": "verb" },
-      { "type": "text", "value": " " },
-      { "type": "blank", "key": "b3", "category": "verb", "answer": "levantar", "hint": "to pick up (inf.)", "placeholder": "verb" },
-      { "type": "text", "value": " " },
-      { "type": "blank", "key": "b4", "category": "pronoun", "answer": "essa", "hint": "that (fem.)", "placeholder": "pronoun" },
-      { "type": "text", "value": " encomenda nos correios amanhã." }
+      {
+        "type": "blank",
+        "key": "b1",
+        "category": "pronoun",
+        "answer": "Ele",
+        "hint": "he",
+        "placeholder": "pronoun"
+      },
+      {
+        "type": "text",
+        "value": " "
+      },
+      {
+        "type": "blank",
+        "key": "b2",
+        "category": "verb",
+        "answer": "vai",
+        "hint": "will / going to (ir)",
+        "placeholder": "verb"
+      },
+      {
+        "type": "text",
+        "value": " "
+      },
+      {
+        "type": "blank",
+        "key": "b3",
+        "category": "verb",
+        "answer": "levantar",
+        "hint": "to pick up (inf.)",
+        "placeholder": "verb"
+      },
+      {
+        "type": "text",
+        "value": " "
+      },
+      {
+        "type": "blank",
+        "key": "b4",
+        "category": "pronoun",
+        "answer": "essa",
+        "hint": "that (fem.)",
+        "placeholder": "pronoun"
+      },
+      {
+        "type": "text",
+        "value": " encomenda nos correios amanhã."
+      }
     ],
-    "fullPt": "Ele vai levantar essa encomenda nos correios amanhã."
+    "fullPt": "Ele vai levantar essa encomenda nos correios amanhã.",
+    "audioUrl": "/phrases/audio/ip5-9.mp3"
   },
   {
     "id": "ip5-10",
@@ -150,16 +479,57 @@
     "hintLabel": "Topic / Tense",
     "hintText": "driving / errands · past",
     "segments": [
-      { "type": "blank", "key": "b1", "category": "pronoun", "answer": "Ela", "hint": "she", "placeholder": "pronoun" },
-      { "type": "text", "value": " " },
-      { "type": "blank", "key": "b2", "category": "verb", "answer": "conduziu", "hint": "drove (conduzir)", "placeholder": "verb" },
-      { "type": "text", "value": " até à farmácia e " },
-      { "type": "blank", "key": "b3", "category": "verb", "answer": "comprou", "hint": "bought (comprar)", "placeholder": "verb" },
-      { "type": "text", "value": " o " },
-      { "type": "blank", "key": "b4", "category": "pronoun", "answer": "meu", "hint": "my (masc.)", "placeholder": "pronoun" },
-      { "type": "text", "value": " medicamento." }
+      {
+        "type": "blank",
+        "key": "b1",
+        "category": "pronoun",
+        "answer": "Ela",
+        "hint": "she",
+        "placeholder": "pronoun"
+      },
+      {
+        "type": "text",
+        "value": " "
+      },
+      {
+        "type": "blank",
+        "key": "b2",
+        "category": "verb",
+        "answer": "conduziu",
+        "hint": "drove (conduzir)",
+        "placeholder": "verb"
+      },
+      {
+        "type": "text",
+        "value": " até à farmácia e "
+      },
+      {
+        "type": "blank",
+        "key": "b3",
+        "category": "verb",
+        "answer": "comprou",
+        "hint": "bought (comprar)",
+        "placeholder": "verb"
+      },
+      {
+        "type": "text",
+        "value": " o "
+      },
+      {
+        "type": "blank",
+        "key": "b4",
+        "category": "pronoun",
+        "answer": "meu",
+        "hint": "my (masc.)",
+        "placeholder": "pronoun"
+      },
+      {
+        "type": "text",
+        "value": " medicamento."
+      }
     ],
-    "fullPt": "Ela conduziu até à farmácia e comprou o meu medicamento."
+    "fullPt": "Ela conduziu até à farmácia e comprou o meu medicamento.",
+    "audioUrl": "/phrases/audio/ip5-10.mp3"
   },
   {
     "id": "ip5-11",
@@ -167,14 +537,45 @@
     "hintLabel": "Topic / Tense",
     "hintText": "driving / errands · present",
     "segments": [
-      { "type": "blank", "key": "b1", "category": "pronoun", "answer": "Tu", "hint": "you (informal)", "placeholder": "pronoun" },
-      { "type": "text", "value": " " },
-      { "type": "blank", "key": "b2", "category": "verb", "answer": "conduzes", "hint": "drive (conduzir)", "placeholder": "verb" },
-      { "type": "text", "value": " o " },
-      { "type": "blank", "key": "b3", "category": "pronoun", "answer": "nosso", "hint": "our (masc.)", "placeholder": "pronoun" },
-      { "type": "text", "value": " carro até à oficina hoje." }
+      {
+        "type": "blank",
+        "key": "b1",
+        "category": "pronoun",
+        "answer": "Tu",
+        "hint": "you (informal)",
+        "placeholder": "pronoun"
+      },
+      {
+        "type": "text",
+        "value": " "
+      },
+      {
+        "type": "blank",
+        "key": "b2",
+        "category": "verb",
+        "answer": "conduzes",
+        "hint": "drive (conduzir)",
+        "placeholder": "verb"
+      },
+      {
+        "type": "text",
+        "value": " o "
+      },
+      {
+        "type": "blank",
+        "key": "b3",
+        "category": "pronoun",
+        "answer": "nosso",
+        "hint": "our (masc.)",
+        "placeholder": "pronoun"
+      },
+      {
+        "type": "text",
+        "value": " carro até à oficina hoje."
+      }
     ],
-    "fullPt": "Tu conduzes o nosso carro até à oficina hoje."
+    "fullPt": "Tu conduzes o nosso carro até à oficina hoje.",
+    "audioUrl": "/phrases/audio/ip5-11.mp3"
   },
   {
     "id": "ip5-12",
@@ -182,17 +583,68 @@
     "hintLabel": "Topic / Tense",
     "hintText": "driving / errands · future",
     "segments": [
-      { "type": "blank", "key": "b1", "category": "pronoun", "answer": "Nós", "hint": "we", "placeholder": "pronoun" },
-      { "type": "text", "value": " " },
-      { "type": "blank", "key": "b2", "category": "verb", "answer": "vamos", "hint": "are going to (ir)", "placeholder": "verb" },
-      { "type": "text", "value": " " },
-      { "type": "blank", "key": "b3", "category": "verb", "answer": "meter", "hint": "to put/get (gas)", "placeholder": "verb" },
-      { "type": "text", "value": " gasolina antes de " },
-      { "type": "blank", "key": "b4", "category": "verb", "answer": "deixar", "hint": "to drop off (inf.)", "placeholder": "verb" },
-      { "type": "text", "value": " as caixas " },
-      { "type": "blank", "key": "b5", "category": "pronoun", "answer": "deles", "hint": "their (masc.)", "placeholder": "pronoun" },
-      { "type": "text", "value": "." }
+      {
+        "type": "blank",
+        "key": "b1",
+        "category": "pronoun",
+        "answer": "Nós",
+        "hint": "we",
+        "placeholder": "pronoun"
+      },
+      {
+        "type": "text",
+        "value": " "
+      },
+      {
+        "type": "blank",
+        "key": "b2",
+        "category": "verb",
+        "answer": "vamos",
+        "hint": "are going to (ir)",
+        "placeholder": "verb"
+      },
+      {
+        "type": "text",
+        "value": " "
+      },
+      {
+        "type": "blank",
+        "key": "b3",
+        "category": "verb",
+        "answer": "meter",
+        "hint": "to put/get (gas)",
+        "placeholder": "verb"
+      },
+      {
+        "type": "text",
+        "value": " gasolina antes de "
+      },
+      {
+        "type": "blank",
+        "key": "b4",
+        "category": "verb",
+        "answer": "deixar",
+        "hint": "to drop off (inf.)",
+        "placeholder": "verb"
+      },
+      {
+        "type": "text",
+        "value": " as caixas "
+      },
+      {
+        "type": "blank",
+        "key": "b5",
+        "category": "pronoun",
+        "answer": "deles",
+        "hint": "their (masc.)",
+        "placeholder": "pronoun"
+      },
+      {
+        "type": "text",
+        "value": "."
+      }
     ],
-    "fullPt": "Nós vamos meter gasolina antes de deixar as caixas deles."
+    "fullPt": "Nós vamos meter gasolina antes de deixar as caixas deles.",
+    "audioUrl": "/phrases/audio/ip5-12.mp3"
   }
 ]

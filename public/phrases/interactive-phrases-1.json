@@ -7,7 +7,8 @@
     "correctVerb": "paguei",
     "infinitive": "pagar",
     "tense": "past",
-    "fullPt": "Eu paguei por isso."
+    "fullPt": "Eu paguei por isso.",
+    "audioUrl": "/phrases/audio/ip1-1.mp3"
   },
   {
     "id": "ip1-2",
@@ -17,7 +18,8 @@
     "correctVerb": "queres",
     "infinitive": "querer",
     "tense": "present",
-    "fullPt": "Tu queres pagar?"
+    "fullPt": "Tu queres pagar?",
+    "audioUrl": "/phrases/audio/ip1-2.mp3"
   },
   {
     "id": "ip1-3",
@@ -27,7 +29,8 @@
     "correctVerb": "acabei",
     "infinitive": "acabar",
     "tense": "past",
-    "fullPt": "Eu já acabei o jantar."
+    "fullPt": "Eu já acabei o jantar.",
+    "audioUrl": "/phrases/audio/ip1-3.mp3"
   },
   {
     "id": "ip1-4",
@@ -37,7 +40,8 @@
     "correctVerb": "Põe",
     "infinitive": "pôr",
     "tense": "command (tu)",
-    "fullPt": "Põe a encomenda por cima do portão."
+    "fullPt": "Põe a encomenda por cima do portão.",
+    "audioUrl": "/phrases/audio/ip1-4.mp3"
   },
   {
     "id": "ip1-5",
@@ -47,7 +51,8 @@
     "correctVerb": "pus",
     "infinitive": "pôr",
     "tense": "past",
-    "fullPt": "Eu pus a encomenda lá."
+    "fullPt": "Eu pus a encomenda lá.",
+    "audioUrl": "/phrases/audio/ip1-5.mp3"
   },
   {
     "id": "ip1-6",
@@ -57,7 +62,8 @@
     "correctVerb": "deixei",
     "infinitive": "deixar",
     "tense": "past",
-    "fullPt": "Eu deixei as chaves na mesa."
+    "fullPt": "Eu deixei as chaves na mesa.",
+    "audioUrl": "/phrases/audio/ip1-6.mp3"
   },
   {
     "id": "ip1-7",
@@ -67,7 +73,8 @@
     "correctVerb": "podes",
     "infinitive": "poder",
     "tense": "present",
-    "fullPt": "Tu podes abrir a porta?"
+    "fullPt": "Tu podes abrir a porta?",
+    "audioUrl": "/phrases/audio/ip1-7.mp3"
   },
   {
     "id": "ip1-8",
@@ -77,7 +84,8 @@
     "correctVerb": "comemos",
     "infinitive": "comer",
     "tense": "past",
-    "fullPt": "Nós já comemos o almoço."
+    "fullPt": "Nós já comemos o almoço.",
+    "audioUrl": "/phrases/audio/ip1-8.mp3"
   },
   {
     "id": "ip1-9",
@@ -87,7 +95,8 @@
     "correctVerb": "trouxe",
     "infinitive": "trazer",
     "tense": "past",
-    "fullPt": "Eu trouxe os sacos para dentro."
+    "fullPt": "Eu trouxe os sacos para dentro.",
+    "audioUrl": "/phrases/audio/ip1-9.mp3"
   },
   {
     "id": "ip1-10",
@@ -97,6 +106,7 @@
     "correctVerb": "Fecha",
     "infinitive": "fechar",
     "tense": "command (tu)",
-    "fullPt": "Fecha a janela, por favor."
+    "fullPt": "Fecha a janela, por favor.",
+    "audioUrl": "/phrases/audio/ip1-10.mp3"
   }
 ]

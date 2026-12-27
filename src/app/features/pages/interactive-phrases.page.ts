@@ -34,6 +34,19 @@ export interface InteractivePhraseItem {
   placeholder?: string;
   segments?: PhraseSegment[];
   fullPt: string;
+  audioUrl?: string;
+}
+
+interface PhraseViewItem {
+  id: string;
+  item: InteractivePhraseItem;
+  segments: PhraseSegment[];
+  activeBlanks: PhraseSegment[];
+  isMultiBlank: boolean;
+  hasBlankHints: boolean;
+  hintLabel: string;
+  hintPrimary: string;
+  expectedText: string;
 }
 
 type CheckStatus = 'idle' | 'correct' | 'incorrect';
@@ -129,37 +142,37 @@ type PracticeMode = 'both' | 'verbs' | 'pronouns';
           <div class="phrase-list">
             <div
               class="phrase-card"
-              *ngFor="let item of items(); let i = index; trackBy: trackById"
-              [class.correct]="getItemStatus(item.id) === 'correct'"
-              [class.incorrect]="getItemStatus(item.id) === 'incorrect'"
+              *ngFor="let v of viewItems(); let i = index; trackBy: trackByViewId"
+              [class.correct]="getItemStatus(v.id) === 'correct'"
+              [class.incorrect]="getItemStatus(v.id) === 'incorrect'"
             >
               <div class="phrase-top">
                 <span class="phrase-num">{{ i + 1 }}</span>
-                <span class="phrase-en">{{ item.en }}</span>
+                <span class="phrase-en">{{ v.item.en }}</span>
                 <div class="hint-group">
-                  <span class="connector-tag" *ngIf="item.connector">Connector: <strong>{{ item.connector }}</strong></span>
+                  <span class="connector-tag" *ngIf="v.item.connector">Connector: <strong>{{ v.item.connector }}</strong></span>
                   <span class="verb-hint">
-                    {{ getHintLabel(item) }}: <strong>{{ getHintPrimary(item) }}</strong><ng-container *ngIf="item.tense"> · {{ item.tense }}</ng-container>
+                    {{ v.hintLabel }}: <strong>{{ v.hintPrimary }}</strong><ng-container *ngIf="v.item.tense"> · {{ v.item.tense }}</ng-container>
                   </span>
                 </div>
               </div>
 
               <div class="sentence-row">
-                <ng-container *ngFor="let seg of getSegments(item)">
+                <ng-container *ngFor="let seg of v.segments; let si = index; trackBy: trackBySeg">
                   <span class="sentence-text" *ngIf="seg.type === 'text'">{{ seg.value }}</span>
                   <span class="sentence-text revealed-word" *ngIf="seg.type === 'blank' && !isBlankActive(seg)">{{ seg.answer }}</span>
                   <input
                     *ngIf="seg.type === 'blank' && seg.key && isBlankActive(seg)"
                     type="text"
                     class="verb-input"
-                    [class.input-compact]="isMultiBlank(item)"
-                    [class.input-correct]="getBlankStatus(item.id, seg.key) === 'correct'"
-                    [class.input-incorrect]="getBlankStatus(item.id, seg.key) === 'incorrect'"
-                    [ngModel]="getBlankAnswer(item.id, seg.key)"
-                    (ngModelChange)="setBlankAnswer(item.id, seg.key, $event)"
-                    (focus)="setFocused(item.id, seg.key)"
-                    (keydown.enter)="checkOne(item)"
-                    [attr.aria-label]="'Type ' + (seg.hint || seg.placeholder || 'word') + ' for: ' + item.en"
+                    [class.input-compact]="v.isMultiBlank"
+                    [class.input-correct]="getBlankStatus(v.id, seg.key) === 'correct'"
+                    [class.input-incorrect]="getBlankStatus(v.id, seg.key) === 'incorrect'"
+                    [ngModel]="getBlankAnswer(v.id, seg.key)"
+                    (ngModelChange)="setBlankAnswer(v.id, seg.key, $event)"
+                    (focus)="setFocused(v.id, seg.key)"
+                    (keydown.enter)="checkOne(v)"
+                    [attr.aria-label]="'Type ' + (seg.hint || seg.placeholder || 'word') + ' for: ' + v.item.en"
                     [placeholder]="seg.placeholder || 'word'"
                     autocomplete="off"
                     autocapitalize="off"
@@ -168,30 +181,61 @@ type PracticeMode = 'both' | 'verbs' | 'pronouns';
                 </ng-container>
               </div>
 
-              <div class="blank-hints" *ngIf="hasBlankHints(item)">
-                <span class="blank-hint-chip" *ngFor="let b of getActiveBlanks(item); let bi = index">
+              <div class="blank-hints" *ngIf="v.hasBlankHints">
+                <span class="blank-hint-chip" *ngFor="let b of v.activeBlanks; let bi = index; trackBy: trackBySeg">
                   Blank {{ bi + 1 }}<ng-container *ngIf="currentSet().enablePracticeMode && b.category"> ({{ b.category }})</ng-container>: <strong>{{ b.hint }}</strong>
                 </span>
               </div>
 
               <div class="row-footer">
-                <button type="button" class="check-btn" (click)="checkOne(item)">
+                <button type="button" class="check-btn" (click)="checkOne(v)">
                   Check
                 </button>
 
-                <div class="feedback correct-text" *ngIf="getItemStatus(item.id) === 'correct'">
-                  ✓ Correct! <span class="full-pt">{{ item.fullPt }}</span>
+                <button
+                  *ngIf="v.item.audioUrl"
+                  type="button"
+                  class="audio-btn"
+                  [class.active]="openAudioId() === v.id"
+                  (click)="toggleAudioPlayer(v.id)"
+                  [attr.aria-label]="'Play audio for sentence ' + (i + 1)"
+                >
+                  {{ openAudioId() === v.id ? 'Hide Player' : '🔊 Play Audio' }}
+                </button>
+
+                <a
+                  *ngIf="v.item.audioUrl"
+                  class="audio-link"
+                  [href]="v.item.audioUrl"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  Open MP3 ↗
+                </a>
+
+                <div class="feedback correct-text" *ngIf="getItemStatus(v.id) === 'correct'">
+                  ✓ Correct! <span class="full-pt">{{ v.item.fullPt }}</span>
                 </div>
 
-                <div class="feedback incorrect-text" *ngIf="getItemStatus(item.id) === 'incorrect'">
-                  ✗ Not quite — expected <strong>{{ formatExpected(item) }}</strong>
-                  <span class="full-pt">({{ item.fullPt }})</span>
+                <div class="feedback incorrect-text" *ngIf="getItemStatus(v.id) === 'incorrect'">
+                  ✗ Not quite — expected <strong>{{ v.expectedText }}</strong>
+                  <span class="full-pt">({{ v.item.fullPt }})</span>
                 </div>
 
-                <div class="feedback answer-text" *ngIf="showAnswers() && getItemStatus(item.id) === 'idle'">
-                  Answer: <strong>{{ formatExpected(item) }}</strong>
-                  <span class="full-pt">({{ item.fullPt }})</span>
+                <div class="feedback answer-text" *ngIf="showAnswers() && getItemStatus(v.id) === 'idle'">
+                  Answer: <strong>{{ v.expectedText }}</strong>
+                  <span class="full-pt">({{ v.item.fullPt }})</span>
                 </div>
+              </div>
+
+              <div class="audio-player-wrap" *ngIf="v.item.audioUrl && openAudioId() === v.id">
+                <audio
+                  controls
+                  autoplay
+                  preload="none"
+                  class="audio-player"
+                  [src]="v.item.audioUrl"
+                ></audio>
               </div>
             </div>
           </div>
@@ -575,6 +619,55 @@ type PracticeMode = 'both' | 'verbs' | 'pronouns';
       color: #ffffff;
     }
 
+    .audio-btn {
+      padding: 6px 12px;
+      border-radius: 7px;
+      border: 1px solid #334155;
+      background: #111827;
+      color: #93c5fd;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .audio-btn:hover {
+      border-color: #60a5fa;
+      color: #e6edf3;
+    }
+
+    .audio-btn.active {
+      background: #2563eb;
+      border-color: #3b82f6;
+      color: #ffffff;
+    }
+
+    .audio-link {
+      padding: 6px 10px;
+      border-radius: 7px;
+      border: 1px solid #1f2937;
+      color: #a8b3cf;
+      font-size: 12px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: border-color 0.2s, color 0.2s;
+    }
+
+    .audio-link:hover {
+      border-color: #60a5fa;
+      color: #e6edf3;
+    }
+
+    .audio-player-wrap {
+      margin-top: 12px;
+    }
+
+    .audio-player {
+      width: 100%;
+      max-width: 420px;
+      height: 36px;
+    }
+
     .feedback {
       font-size: 13px;
       line-height: 1.4;
@@ -676,10 +769,39 @@ export class InteractivePhrasesPage implements OnInit, OnDestroy {
   showAnswers = signal(false);
   focusedKey = signal<string | null>(null);
   practiceMode = signal<PracticeMode>('both');
+  openAudioId = signal<string | null>(null);
 
   correctCount = computed(() => {
     const map = this.itemStatuses();
     return this.items().filter((item) => map[item.id] === 'correct').length;
+  });
+
+  viewItems = computed<PhraseViewItem[]>(() => {
+    const mode = this.practiceMode();
+    const enableMode = !!this.currentSet().enablePracticeMode;
+    return this.items().map((item) => {
+      const segments = this.buildSegments(item);
+      const activeBlanks = segments.filter((s) => {
+        if (s.type !== 'blank' || !s.key) {
+          return false;
+        }
+        if (!enableMode || mode === 'both') {
+          return true;
+        }
+        return mode === 'verbs' ? s.category === 'verb' : s.category === 'pronoun';
+      });
+      return {
+        id: item.id,
+        item,
+        segments,
+        activeBlanks,
+        isMultiBlank: activeBlanks.length > 1,
+        hasBlankHints: activeBlanks.some((b) => !!b.hint),
+        hintLabel: item.hintLabel ?? 'Verb',
+        hintPrimary: item.hintText ?? item.infinitive ?? '',
+        expectedText: activeBlanks.map((b) => b.answer ?? '').join(' / '),
+      };
+    });
   });
 
   private paramSub?: Subscription;
@@ -711,11 +833,15 @@ export class InteractivePhrasesPage implements OnInit, OnDestroy {
     this.router.navigate(['/interactive-phrases', id]);
   }
 
-  trackById(_: number, item: InteractivePhraseItem): string {
-    return item.id;
+  trackByViewId(_: number, v: PhraseViewItem): string {
+    return v.id;
   }
 
-  getSegments(item: InteractivePhraseItem): PhraseSegment[] {
+  trackBySeg(index: number, seg: PhraseSegment): string {
+    return seg.key ? `blank-${seg.key}` : `text-${index}`;
+  }
+
+  private buildSegments(item: InteractivePhraseItem): PhraseSegment[] {
     if (item.segments && item.segments.length > 0) {
       return item.segments;
     }
@@ -762,32 +888,6 @@ export class InteractivePhrasesPage implements OnInit, OnDestroy {
     return seg.category === 'pronoun';
   }
 
-  getActiveBlanks(item: InteractivePhraseItem): PhraseSegment[] {
-    return this.getSegments(item).filter((s) => s.type === 'blank' && !!s.key && this.isBlankActive(s));
-  }
-
-  isMultiBlank(item: InteractivePhraseItem): boolean {
-    return this.getActiveBlanks(item).length > 1;
-  }
-
-  hasBlankHints(item: InteractivePhraseItem): boolean {
-    return this.getActiveBlanks(item).some((b) => !!b.hint);
-  }
-
-  getHintLabel(item: InteractivePhraseItem): string {
-    return item.hintLabel ?? 'Verb';
-  }
-
-  getHintPrimary(item: InteractivePhraseItem): string {
-    return item.hintText ?? item.infinitive ?? '';
-  }
-
-  formatExpected(item: InteractivePhraseItem): string {
-    return this.getActiveBlanks(item)
-      .map((b) => b.answer ?? '')
-      .join(' / ');
-  }
-
   getBlankAnswer(itemId: string, blankKey: string): string {
     return this.answers()[this.makeKey(itemId, blankKey)] ?? '';
   }
@@ -815,13 +915,12 @@ export class InteractivePhrasesPage implements OnInit, OnDestroy {
     this.focusedKey.set(this.makeKey(itemId, blankKey));
   }
 
-  checkOne(item: InteractivePhraseItem): void {
-    const blanks = this.getActiveBlanks(item);
+  checkOne(v: PhraseViewItem): void {
     const nextBlankStatuses = { ...this.blankStatuses() };
     let allCorrect = true;
 
-    for (const b of blanks) {
-      const key = this.makeKey(item.id, b.key!);
+    for (const b of v.activeBlanks) {
+      const key = this.makeKey(v.id, b.key!);
       const userVal = this.normalize(this.answers()[key] ?? '');
       const expected = this.normalize(b.answer ?? '');
       const isRight = userVal === expected;
@@ -834,7 +933,7 @@ export class InteractivePhrasesPage implements OnInit, OnDestroy {
     this.blankStatuses.set(nextBlankStatuses);
     this.itemStatuses.update((prev) => ({
       ...prev,
-      [item.id]: allCorrect ? 'correct' : 'incorrect',
+      [v.id]: allCorrect ? 'correct' : 'incorrect',
     }));
   }
 
@@ -842,12 +941,11 @@ export class InteractivePhrasesPage implements OnInit, OnDestroy {
     const nextBlankStatuses: Record<string, CheckStatus> = {};
     const nextItemStatuses: Record<string, CheckStatus> = {};
 
-    for (const item of this.items()) {
-      const blanks = this.getActiveBlanks(item);
+    for (const v of this.viewItems()) {
       let allCorrect = true;
 
-      for (const b of blanks) {
-        const key = this.makeKey(item.id, b.key!);
+      for (const b of v.activeBlanks) {
+        const key = this.makeKey(v.id, b.key!);
         const userVal = this.normalize(this.answers()[key] ?? '');
         const expected = this.normalize(b.answer ?? '');
         const isRight = userVal === expected;
@@ -857,7 +955,7 @@ export class InteractivePhrasesPage implements OnInit, OnDestroy {
         }
       }
 
-      nextItemStatuses[item.id] = allCorrect ? 'correct' : 'incorrect';
+      nextItemStatuses[v.id] = allCorrect ? 'correct' : 'incorrect';
     }
 
     this.blankStatuses.set(nextBlankStatuses);
@@ -878,10 +976,10 @@ export class InteractivePhrasesPage implements OnInit, OnDestroy {
   insertAccent(char: string): void {
     let target = this.focusedKey();
     if (!target) {
-      const firstItem = this.items()[0];
-      const firstBlank = firstItem ? this.getActiveBlanks(firstItem)[0] : undefined;
-      if (firstItem && firstBlank?.key) {
-        target = this.makeKey(firstItem.id, firstBlank.key);
+      const firstView = this.viewItems()[0];
+      const firstBlank = firstView?.activeBlanks[0];
+      if (firstView && firstBlank?.key) {
+        target = this.makeKey(firstView.id, firstBlank.key);
       }
     }
     if (!target) {
@@ -890,6 +988,10 @@ export class InteractivePhrasesPage implements OnInit, OnDestroy {
     const [itemId, blankKey] = target.split('::');
     const current = this.answers()[target] ?? '';
     this.setBlankAnswer(itemId, blankKey, `${current}${char}`);
+  }
+
+  toggleAudioPlayer(itemId: string): void {
+    this.openAudioId.update((current) => (current === itemId ? null : itemId));
   }
 
   private makeKey(itemId: string, blankKey: string): string {
@@ -902,6 +1004,7 @@ export class InteractivePhrasesPage implements OnInit, OnDestroy {
 
   private loadSet(config: InteractivePhraseSetConfig): void {
     this.dataSub?.unsubscribe();
+    this.openAudioId.set(null);
     this.items.set([]);
     this.answers.set({});
     this.blankStatuses.set({});
