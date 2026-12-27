@@ -9,6 +9,7 @@ const ROUTE_TITLES: Record<string, string> = {
   'flash-cards': 'Flash Cards — Phrases',
   'flash-cards-reflexive': 'Flash Reflexives',
   'interactive-phrases': 'Interactive Phrases',
+  'audio-help': 'Audio Help',
   'spell-nouns': 'Spell Nouns',
   'spell-it': 'Verb Conjugations',
   'spell-verb-endings': 'Verb Endings',

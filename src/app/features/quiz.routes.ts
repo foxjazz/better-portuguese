@@ -26,6 +26,7 @@ import { AdverbsMcqPickerPage } from './pages/adverbs-mcq-picker.page';
 import { FlashCardsPage } from './pages/flash-cards.page';
 import { FlashCardsReflexivePage } from './pages/flash-cards-reflexive.page';
 import { InteractivePhrasesPage } from './pages/interactive-phrases.page';
+import { AudioHelpPage } from './pages/audio-help.page';
 import { StoriesPickerPage } from './pages/stories-picker.page';
 import { StoriesDisplayPage } from './pages/stories-display.page';
 import { CorrectSentenceComponent } from './components/correct-sentence.component';
@@ -52,6 +53,7 @@ export const quizRoutes: Routes = [
   { path: 'flash-cards-reflexive', component: FlashCardsReflexivePage },
   { path: 'interactive-phrases', redirectTo: 'interactive-phrases/set-1', pathMatch: 'full' },
   { path: 'interactive-phrases/:id', component: InteractivePhrasesPage },
+  { path: 'audio-help', component: AudioHelpPage },
   { path: 'stories-picker', component: StoriesPickerPage },
   { path: 'stories-display/:filename', component: StoriesDisplayPage },
   { path: 'spell-sets', component: SpellSetsPickerPage },

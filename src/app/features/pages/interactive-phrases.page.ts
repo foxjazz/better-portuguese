@@ -9,7 +9,14 @@ import {
   INTERACTIVE_PHRASE_SETS,
   InteractivePhraseSetConfig,
 } from '../data/interactive-phrases.config';
-import { isSafeAssetFilename, scrubUserInput } from '../../core/utils/input-scrubber';
+import { scrubUserInput } from '../../core/utils/input-scrubber';
+import {
+  LoadedMp3,
+  describeMediaError,
+  fetchVerifiedMp3,
+  getSafeAudioFilename,
+  triggerBlobDownload,
+} from '../../core/utils/mp3-player';
 import { ScrubInputDirective } from '../directives/scrub-input.directive';
 
 export interface PhraseSegment {
@@ -129,6 +136,9 @@ type PracticeMode = 'both' | 'verbs' | 'pronouns';
               <button type="button" class="action-btn reset-btn" (click)="resetAll()">
                 Reset
               </button>
+              <button type="button" class="action-btn help-btn" (click)="openAudioHelp()">
+                Audio Help ?
+              </button>
             </div>
           </div>
 
@@ -239,14 +249,24 @@ type PracticeMode = 'both' | 'verbs' | 'pronouns';
               <div class="audio-player-wrap" *ngIf="v.item.audioUrl && openAudioId() === v.id">
                 <div class="audio-status" *ngIf="audioLoadingId() === v.id">Loading audio…</div>
                 <div class="audio-error" *ngIf="audioErrors()[v.id] as err">{{ err }}</div>
+                <div class="webaudio-row" *ngIf="audioFallbackIds()[v.id]">
+                  <button
+                    type="button"
+                    class="audio-btn active"
+                    (click)="playViaWebAudio(v.id)"
+                  >
+                    {{ webAudioPlayingId() === v.id ? '■ Stop Audio' : '🔊 Play Audio' }}
+                  </button>
+                </div>
                 <audio
                   *ngIf="activeAudioSrc()[v.id] as src"
+                  [hidden]="audioFallbackIds()[v.id]"
                   controls
                   preload="auto"
                   class="audio-player"
                   [attr.data-audio-id]="v.id"
                   [src]="src"
-                  (error)="onAudioElementError(v.id)"
+                  (error)="onAudioElementError(v.id, $event)"
                 ></audio>
                 <div class="audio-status" *ngIf="audioNotes()[v.id] as note">{{ note }}</div>
               </div>
@@ -435,6 +455,17 @@ type PracticeMode = 'both' | 'verbs' | 'pronouns';
 
     .reset-btn:hover {
       background: #334155;
+    }
+
+    .help-btn {
+      background: #0f1623;
+      border-color: #334155;
+      color: #93c5fd;
+    }
+
+    .help-btn:hover {
+      border-color: #60a5fa;
+      color: #e6edf3;
     }
 
     .accent-bar {
@@ -819,7 +850,9 @@ export class InteractivePhrasesPage implements OnInit, OnDestroy {
   openAudioId = signal<string | null>(null);
   audioLoadingId = signal<string | null>(null);
   audioDownloadingId = signal<string | null>(null);
+  webAudioPlayingId = signal<string | null>(null);
   activeAudioSrc = signal<Record<string, SafeUrl>>({});
+  audioFallbackIds = signal<Record<string, boolean>>({});
   audioErrors = signal<Record<string, string>>({});
   audioNotes = signal<Record<string, string>>({});
 
@@ -858,8 +891,10 @@ export class InteractivePhrasesPage implements OnInit, OnDestroy {
 
   private paramSub?: Subscription;
   private dataSub?: Subscription;
-  private audioBlobUrls = new Map<string, string>();
-  private audioInflight = new Map<string, Promise<string | null>>();
+  private audioCache = new Map<string, LoadedMp3>();
+  private audioInflight = new Map<string, Promise<LoadedMp3 | null>>();
+  private audioCtx: AudioContext | null = null;
+  private webAudioSource: AudioBufferSourceNode | null = null;
 
   constructor(
     private route: ActivatedRoute,
@@ -887,6 +922,10 @@ export class InteractivePhrasesPage implements OnInit, OnDestroy {
 
   selectSet(id: string): void {
     this.router.navigate(['/interactive-phrases', id]);
+  }
+
+  openAudioHelp(): void {
+    this.router.navigate(['/audio-help']);
   }
 
   trackByViewId(_: number, v: PhraseViewItem): string {
@@ -1052,18 +1091,15 @@ export class InteractivePhrasesPage implements OnInit, OnDestroy {
 
   async toggleAudioPlayer(item: InteractivePhraseItem): Promise<void> {
     if (this.openAudioId() === item.id) {
-      const currentEl = document.querySelector<HTMLAudioElement>(
-        `audio[data-audio-id="${item.id}"]`
-      );
-      currentEl?.pause();
+      this.stopAllPlayback();
       this.openAudioId.set(null);
       return;
     }
 
-    // Pause any other open player
-    document.querySelectorAll<HTMLAudioElement>('audio.audio-player').forEach((el) => {
-      el.pause();
-    });
+    this.stopAllPlayback();
+    // Create/unlock AudioContext synchronously during the user click so Web Audio fallback
+    // is never blocked by Brave's autoplay policy.
+    this.unlockAudioContext();
 
     this.openAudioId.set(item.id);
     this.setAudioError(item.id, '');
@@ -1074,12 +1110,20 @@ export class InteractivePhrasesPage implements OnInit, OnDestroy {
       return;
     }
 
-    const blobUrl = await this.ensureAudioBlobUrl(item.id, item.audioUrl);
-    if (!blobUrl || this.openAudioId() !== item.id) {
+    const loaded = await this.ensureAudioLoaded(item.id, item.audioUrl);
+    if (!loaded || this.openAudioId() !== item.id) {
+      return;
+    }
+
+    if (this.audioFallbackIds()[item.id]) {
+      await this.playViaWebAudio(item.id);
       return;
     }
 
     setTimeout(() => {
+      if (this.openAudioId() !== item.id || this.audioFallbackIds()[item.id]) {
+        return;
+      }
       const audioEl = document.querySelector<HTMLAudioElement>(
         `audio[data-audio-id="${item.id}"]`
       );
@@ -1087,17 +1131,72 @@ export class InteractivePhrasesPage implements OnInit, OnDestroy {
         return;
       }
       audioEl.currentTime = 0;
-      audioEl.play().catch(() => {
-        this.setAudioNote(item.id, 'Press play on the audio bar above to listen.');
+      audioEl.play().catch((err) => {
+        if (this.audioFallbackIds()[item.id]) {
+          return;
+        }
+        // Only show the manual-play hint if the element has not errored out.
+        if (!audioEl.error && err?.name === 'NotAllowedError') {
+          this.setAudioNote(item.id, 'Press play on the audio bar above to listen.');
+        } else if (!audioEl.error) {
+          void this.playViaWebAudio(item.id, true);
+        }
       });
     }, 0);
+  }
+
+  async playViaWebAudio(itemId: string, isAutoFallback = false): Promise<void> {
+    if (!isAutoFallback && this.webAudioPlayingId() === itemId) {
+      this.stopWebAudio();
+      return;
+    }
+
+    const loaded = this.audioCache.get(itemId);
+    if (!loaded) {
+      return;
+    }
+
+    this.stopWebAudio();
+    this.unlockAudioContext();
+
+    try {
+      const ctx = this.audioCtx;
+      if (!ctx) {
+        this.setAudioError(itemId, 'Web Audio API is unavailable in this browser.');
+        return;
+      }
+      if (ctx.state === 'suspended') {
+        await ctx.resume();
+      }
+      const decoded = await ctx.decodeAudioData(loaded.buffer.slice(0));
+      const src = ctx.createBufferSource();
+      src.buffer = decoded;
+      src.connect(ctx.destination);
+      src.onended = () => {
+        if (this.webAudioPlayingId() === itemId) {
+          this.webAudioPlayingId.set(null);
+        }
+      };
+      this.webAudioSource = src;
+      this.webAudioPlayingId.set(itemId);
+      this.setAudioError(itemId, '');
+      this.setAudioNote(itemId, isAutoFallback ? 'Playing using built-in audio decoder.' : '');
+      src.start(0);
+    } catch (err) {
+      console.error('Web Audio playback failed:', err);
+      this.webAudioPlayingId.set(null);
+      this.setAudioError(
+        itemId,
+        `Could not decode MP3 in browser (${(err as Error)?.message || 'codec unsupported'}). Try Download MP3 ↓.`
+      );
+    }
   }
 
   async downloadAudio(item: InteractivePhraseItem): Promise<void> {
     if (!item.audioUrl) {
       return;
     }
-    const filename = this.getSafeAudioFilename(item.audioUrl);
+    const filename = getSafeAudioFilename(item.audioUrl);
     if (!filename) {
       this.openAudioId.set(item.id);
       this.setAudioError(item.id, 'Invalid audio file path.');
@@ -1107,18 +1206,13 @@ export class InteractivePhrasesPage implements OnInit, OnDestroy {
     this.audioDownloadingId.set(item.id);
     this.setAudioError(item.id, '');
     try {
-      const blobUrl = await this.ensureAudioBlobUrl(item.id, item.audioUrl);
-      if (!blobUrl) {
+      const loaded = await this.ensureAudioLoaded(item.id, item.audioUrl);
+      if (!loaded) {
         this.openAudioId.set(item.id);
         return;
       }
-      const link = document.createElement('a');
-      link.href = blobUrl;
-      link.download = filename;
-      link.style.display = 'none';
-      document.body.appendChild(link);
-      link.click();
-      link.remove();
+      triggerBlobDownload(loaded.blobUrl, loaded.filename);
+      this.setAudioNote(item.id, `Download requested: ${loaded.filename}`);
     } finally {
       if (this.audioDownloadingId() === item.id) {
         this.audioDownloadingId.set(null);
@@ -1126,12 +1220,17 @@ export class InteractivePhrasesPage implements OnInit, OnDestroy {
     }
   }
 
-  onAudioElementError(itemId: string): void {
-    this.setAudioError(itemId, 'Browser could not play this MP3. Try Download MP3 instead.');
+  onAudioElementError(itemId: string, event: Event): void {
+    const audioEl = event.target as HTMLAudioElement | null;
+    const reason = describeMediaError(audioEl);
+    console.warn(`HTMLAudioElement error for ${itemId}: ${reason}`);
+    this.setAudioNote(itemId, '');
+    this.audioFallbackIds.update((prev) => ({ ...prev, [itemId]: true }));
+    void this.playViaWebAudio(itemId, true);
   }
 
-  private async ensureAudioBlobUrl(itemId: string, audioUrl: string): Promise<string | null> {
-    const cached = this.audioBlobUrls.get(itemId);
+  private async ensureAudioLoaded(itemId: string, audioUrl: string): Promise<LoadedMp3 | null> {
+    const cached = this.audioCache.get(itemId);
     if (cached) {
       return cached;
     }
@@ -1141,38 +1240,22 @@ export class InteractivePhrasesPage implements OnInit, OnDestroy {
       return existing;
     }
 
-    const filename = this.getSafeAudioFilename(audioUrl);
-    if (!filename) {
-      this.setAudioError(itemId, 'Invalid audio file path.');
-      return null;
-    }
-
     this.audioLoadingId.set(itemId);
     const task = (async () => {
       try {
-        const res = await fetch(`/phrases/audio/${filename}`, {
-          credentials: 'same-origin',
-        });
-        if (!res.ok) {
-          this.setAudioError(itemId, `Could not load audio (HTTP ${res.status}).`);
-          return null;
-        }
-        const buffer = await res.arrayBuffer();
-        if (buffer.byteLength === 0) {
-          this.setAudioError(itemId, 'Audio file is empty.');
-          return null;
-        }
-        const blob = new Blob([buffer], { type: 'audio/mpeg' });
-        const blobUrl = URL.createObjectURL(blob);
-        this.audioBlobUrls.set(itemId, blobUrl);
+        const loaded = await fetchVerifiedMp3(audioUrl);
+        this.audioCache.set(itemId, loaded);
         this.activeAudioSrc.update((prev) => ({
           ...prev,
-          [itemId]: this.sanitizer.bypassSecurityTrustUrl(blobUrl),
+          [itemId]: this.sanitizer.bypassSecurityTrustUrl(loaded.dataUrl),
         }));
-        return blobUrl;
+        return loaded;
       } catch (err) {
         console.error('Failed to load audio:', err);
-        this.setAudioError(itemId, 'Could not load audio. Please try again.');
+        this.setAudioError(
+          itemId,
+          (err as Error)?.message || 'Could not load audio. Please try again.'
+        );
         return null;
       } finally {
         this.audioInflight.delete(itemId);
@@ -1186,13 +1269,43 @@ export class InteractivePhrasesPage implements OnInit, OnDestroy {
     return task;
   }
 
-  private getSafeAudioFilename(audioUrl: string): string | null {
-    const prefix = '/phrases/audio/';
-    if (!audioUrl.startsWith(prefix)) {
-      return null;
+  private unlockAudioContext(): void {
+    try {
+      const AudioCtx =
+        window.AudioContext ||
+        (window as unknown as { webkitAudioContext?: typeof AudioContext }).webkitAudioContext;
+      if (!AudioCtx) {
+        return;
+      }
+      if (!this.audioCtx) {
+        this.audioCtx = new AudioCtx();
+      }
+      if (this.audioCtx.state === 'suspended') {
+        void this.audioCtx.resume();
+      }
+    } catch {
+      // Ignore if AudioContext cannot be created here
     }
-    const name = audioUrl.slice(prefix.length);
-    return isSafeAssetFilename(name, ['.mp3']) ? name : null;
+  }
+
+  private stopWebAudio(): void {
+    if (this.webAudioSource) {
+      try {
+        this.webAudioSource.stop();
+      } catch {
+        // Ignore if already stopped
+      }
+      this.webAudioSource.disconnect();
+      this.webAudioSource = null;
+    }
+    this.webAudioPlayingId.set(null);
+  }
+
+  private stopAllPlayback(): void {
+    this.stopWebAudio();
+    document.querySelectorAll<HTMLAudioElement>('audio.audio-player').forEach((el) => {
+      el.pause();
+    });
   }
 
   private setAudioError(itemId: string, msg: string): void {
@@ -1226,15 +1339,14 @@ export class InteractivePhrasesPage implements OnInit, OnDestroy {
   }
 
   private clearAudioCache(): void {
-    document.querySelectorAll<HTMLAudioElement>('audio.audio-player').forEach((el) => {
-      el.pause();
-    });
-    for (const url of this.audioBlobUrls.values()) {
-      URL.revokeObjectURL(url);
+    this.stopAllPlayback();
+    for (const item of this.audioCache.values()) {
+      URL.revokeObjectURL(item.blobUrl);
     }
-    this.audioBlobUrls.clear();
+    this.audioCache.clear();
     this.audioInflight.clear();
     this.activeAudioSrc.set({});
+    this.audioFallbackIds.set({});
     this.audioErrors.set({});
     this.audioNotes.set({});
     this.audioLoadingId.set(null);
